@@ -1,7 +1,7 @@
-### Getting started with ADAL JavaScript
+### Getting started with MSAL JavaScript
 - [Home](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki)
-- [ADAL Basics](ADAL-basics)
-- [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications)
+- [MSAL Basics](MSAL-basics)
+- [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-v2-app-registration)
 - [SSO](sso)
 
 ### Configure, build, and test
@@ -25,4 +25,4 @@
 ### Other resources
 - [ADAL Reference Documentation]()
 - [Code Sample]()
-- [Azure AD Developer guide](https://aka.ms/aaddev)
+- [Azure AD Developer guide](https://aka.ms/aadv2)
