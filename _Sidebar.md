@@ -2,13 +2,11 @@
 - [Home](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki)
 - [MSAL Basics](MSAL-basics)
 - [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-v2-app-registration)
-- [SSO](sso)
+
 
 ### Configure, build, and test
-- [Build in Gradle](build-in-gradle)
-- [Build in Maven](Maven)
+- [Install and Build]()
 - [Running tests](Running-Tests)
-- [Fiddler](How-to-listen-to-httpUrlConnection-in-browser-app-from-Fiddler)
 
 ### Advanced topics
 - [Error Handling]()
