@@ -4,8 +4,7 @@ Before using MSAL JS, register your application  in Azure AD v2.0 on the Azure p
 
 ### In JavaScript
 You can use MSAL JS as follows in a plain JavaScript/Typescript application.
-
-1. Initialize MSAL authentication context by instantiating UserAgentApplication. The minimum required config to initialize MSAL is Client_ID.
+Initialize MSAL authentication context by instantiating UserAgentApplication. The minimum required config to initialize MSAL is Client_ID.
 
 `var userAgentApplication = new Msal.UserAgentApplication(<Your application's clientID>, null, authCallback, { logger: logger, cacheLocation: 'localStorage'}); `
 	
@@ -36,7 +35,7 @@ Default value is: "https://login.microsoftonline.com/common"
 
 **piiLoggingEnabled(Optional):** PII stands for Personal Identifiable Information. By default, MSAL does not capture or log any PII. By turning on PII, the app takes responsibility for safely handling highly-sensitive data and complying with any regulatory requirements. This Flag is to enable/disable logging of PII data. PII logs are never written to default outputs like Console, Logcat or NSLog. Default is set to false
 
-**4.6)loadFrameTimeout(Optional): **The number of milliseconds of inactivity before a token renewal response from AAD should be considered timed out. Default is 6 seconds.
+**4.6)loadFrameTimeout(Optional):** The number of milliseconds of inactivity before a token renewal response from AAD should be considered timed out. Default is 6 seconds.
 
 **4.7)navigateToLoginRequestUrl(Optional):** Ability to turn off default navigation to start page after login. Default is true. This is used only for redirect flows.
 
