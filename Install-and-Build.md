@@ -1,4 +1,5 @@
-Build and running tests
+**Build and running tests**
+
 If you want to build the library and run all the unit tests, you can do the following.
 
 First navigate to the root directory of the library and install the dependencies:
