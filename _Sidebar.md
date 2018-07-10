@@ -20,5 +20,4 @@
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases)
 
 ### Other resources
-- [MSAL Reference Documentation]()
 - [Azure AD Developer guide](https://aka.ms/aadv2)
