@@ -1,8 +1,9 @@
 You can enable logging in MSAL.js by passing a logger object when creating a UserAgentApplication instance as follows:
 
-var logger = new Msal.Logger(loggerCallback, { level: Msal.LogLevel.Verbose });
+`var logger = new Msal.Logger(loggerCallback, { level: Msal.LogLevel.Verbose });`
 
-var clientApplication = new Msal.UserAgentApplication(clientID, authority, authCallback, { logger: logger });
+`var clientApplication = new Msal.UserAgentApplication(clientID, authority, authCallback, { logger: logger });`
+
 Implement the loggerCallback method depending on how you want to redirect logs. The supported log levels are: Error, Warning, Info, Verbose
 
 Personal Identifiable Information (PII) & Organizational Identifiable Information (OII)
