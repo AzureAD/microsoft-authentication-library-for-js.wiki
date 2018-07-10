@@ -22,7 +22,4 @@ v2: scope = https://graph.microsoft.com/User.Read
 when you build your application using azure AD v1 and when you register your applications, you needed to say in that moment what kind of permissions that application is going to request and when the user signed in for the first time, they need to see the full set of permissions that the application was requesting and it had to be all or nothing at that moment .   In azure AD v2 endpoints, you can send the scope that you want at the time you want them, we call it a dynamic consent. So if at the beginning you just want the user to sign in to your application and you don’t need any kind of access you can do so. If later you need the ability to read the calendar of the user, you can do so at that time. We call this particular scenario incremental consent.
 
 
-# Frequent Asked Questions
-
-[Using-msal.js-with-Internet-Explorer](Using-msal.js-with-Internet-Explorer)
 
