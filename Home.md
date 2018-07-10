@@ -8,9 +8,10 @@ The identity management services that the library interacts with are Microsoft A
 
 MSAL.js works with the AzureAD V2 endpoint, whereas ADAL.js works with the AzureAD V1 endpoint. The V1 endpoint supports work accounts, but not personal accounts. The V2.0 endpoint is the unification of Microsoft personal accounts and work accounts into a single authentication system. Finally, with msal.js you can also get authentications for Azure AD B2C.
 
-**V1 versus V2 endpoint**
+**Key improvements V1 versus V2 endpoint**
 
-1)Scope instead of resource parameter for interop.
+**1)Scope instead of resource parameter for interop.**
+
 v1: resource=https://graph.microsoft.com
 v2: scope = https://graph.microsoft.com/User.Read
 
