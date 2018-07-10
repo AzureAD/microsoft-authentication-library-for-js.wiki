@@ -13,6 +13,7 @@ MSAL.js works with the AzureAD V2 endpoint, whereas ADAL.js works with the Azure
 **1)Scope instead of resource parameter for interop.**
 
 v1: resource=https://graph.microsoft.com
+
 v2: scope = https://graph.microsoft.com/User.Read
 
 **2) Dynamic instead of static consent for incremental consent.**
