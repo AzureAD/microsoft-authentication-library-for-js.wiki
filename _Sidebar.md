@@ -3,7 +3,7 @@
 - [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-v2-app-registration)
 - [Installation](MSAL-Installation)
 - [MSAL Basics](MSAL-basics)
-- [Public APIs] (Public-APIs)
+- [Public APIs](Public-APIs)
 
 ### Configure, build, and test
 - [Install and Build]()
