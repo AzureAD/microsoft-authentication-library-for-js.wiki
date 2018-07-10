@@ -1,4 +1,4 @@
-### Build and running tests
+### Install, build and running tests
 
 If you want to build the library and run all the unit tests, you can do the following.
 
