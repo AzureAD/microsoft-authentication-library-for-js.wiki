@@ -1,5 +1,6 @@
 ### Getting started with MSAL JavaScript
 - [Home](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki)
+- [Installation]
 - [MSAL Basics](MSAL-basics)
 - [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-v2-app-registration)
 
