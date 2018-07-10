@@ -11,8 +11,6 @@
 - [Running tests](Running-Tests)
 
 ### Advanced topics
-- [Error Handling]()
-- [Auth Telemetry](Telemetry)
 - [Logging](Logging)
 - [Microsoft Edge issues](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Using-msal.js-with-Internet-Explorer)
 
@@ -24,5 +22,4 @@
 
 ### Other resources
 - [MSAL Reference Documentation]()
-- [Code Sample]()
 - [Azure AD Developer guide](https://aka.ms/aadv2)
