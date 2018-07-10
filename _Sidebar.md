@@ -7,8 +7,8 @@
 - [Samples](Samples)
 
 ### Contribute
-- [Install and Build](Install-and-Build)
-- [Running tests](Running-Tests)
+- [Install, Build & Run Tests](Install-and-Build)
+- [Contribution guidelines](Contribution guidelines)
 
 ### Advanced topics
 - [Logging](Logging)
