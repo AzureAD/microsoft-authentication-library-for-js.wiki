@@ -1,23 +1,24 @@
 MSAL provides following public APIs for login and acquiring token:-
 
-**Login API**
+### # **Login API**
 
-1)` loginRedirect(scopes?: Array<string>, extraQueryParameters?: string) ` - Initiate the login process by redirecting the user to the STS authorization endpoint.
+1)`loginRedirect(scopes?: Array<string>, extraQueryParameters?: string) ` - Initiate the login process by redirecting the user to the STS authorization endpoint.
 
-**scopes** - Permissions you want to include in the access token.
+2)`loginPopup(scopes: Array<string>, extraQueryParameters?: string)` - Initiate the login process by opening a popup window.
 
-**extraQueryParameters** - Key-value pairs to pass to the authentication server during the interactive authentication flow.
+**scopes** (optional) - Permissions you want to include in the access token.
 
+**extraQueryParameters** (optional) - Key-value pairs to pass to the authentication server during the interactive authentication flow.
 
-`2)loginPopup(scopes: Array<string>, extraQueryParameters?: string)` - Initiate the login process by opening a popup window.
+3)`getUser(): User` - Returns the signed in user (received from a user object created at the time of login) or null.
 
-**scopes** - Permissions you want to include in the access token.
+### **Acquire Token APIs**
 
-**extraQueryParameters** - Key-value pairs to pass to the authentication server during the interactive authentication flow.
+4)`acquireTokenRedirect(scopes: Array<string>, authority?: string, user?: User, extraQueryParameters?: string): void` - Used to obtain an access_token by redirecting the user to the authorization endpoint.
+   
+5)`acquireTokenPopup(scopes: Array<string>, authority?: string, user?: User, extraQueryParameters?: string): Promise<string> ` - Used to acquire an access token for a new user using interactive authentication via a popup Window.
 
-**Acquire Token APIs**
-
-3)`acquireTokenRedirect(scopes: Array<string>, authority?: string, user?: User, extraQueryParameters?: string): void` - Used to obtain an access_token by redirecting the user to the authorization endpoint.
+6)`acquireTokenSilent(scopes: Array<string>, authority?: string, user?: User, extraQueryParameters?: string): Promise<string> ` -  Used to get the token from cache. MSAL will return the cached token if it is not expired Or it will send a request to the STS to obtain an access_token using a hidden iframe. To renew idToken, clientId should be passed as the only scope in the scopes array.
 
 **scopes** (optional)- Permissions you want included in the access token. Not all scopes are  guaranteed to be included in the access token. Scopes like "openid" and "profile" are sent with every request. To renew idToken, clientId should be passed as the only scope in the scopes array.
 
@@ -29,9 +30,5 @@ MSAL provides following public APIs for login and acquiring token:-
 **user** (optional) - The user for which the scopes are requested.The default user is the logged in user.
 
 **extraQueryParameters** (optional) - Key-value pairs to pass to the STS during the  authentication flow.
-   
-
-4) `acquireTokenPopup(scopes: Array<string>, authority?: string, user?: User, extraQueryParameters?: string): Promise<string> `
-
-5)acquireTokenSilent()
-6)getUser()
+ 
+  
