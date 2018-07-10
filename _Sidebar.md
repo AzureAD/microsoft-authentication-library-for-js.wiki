@@ -17,7 +17,7 @@
 - [Microsoft Edge issues](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Using-msal.js-with-Internet-Explorer)
 
 ### FAQ & Common Issues
-- [FAQS]()
+- [FAQS](FAQs)
 
 ### News
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases)
