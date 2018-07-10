@@ -11,7 +11,7 @@ You can use MSAL JS as follows in a plain JavaScript/Typescript application.
 
 1. Initialize MSAL authentication context by instantiating UserAgentApplication. The minimum required config to initialize MSAL is Client_ID.
 
-`var userAgentApplication = new Msal.UserAgentApplication(applicationConfig.clientID, null, authCallback, { logger: logger, cacheLocation: 'localStorage'}); `
+`var userAgentApplication = new Msal.UserAgentApplication(<Your application's clientID>, null, authCallback, { logger: logger, cacheLocation: 'localStorage'}); `
 	
 You can pass your config option to UserAgentApplication's constructor. The config options are defined below:-
 
