@@ -6,18 +6,18 @@ Before using MSAL JS, register your application  in Azure AD v2.0 on the Azure p
 You can use MSAL JS as follows in a plain JavaScript/Typescript application.
 Initialize MSAL authentication context by instantiating UserAgentApplication. The minimum required config to initialize MSAL is Client_ID.
 
-`var userAgentApplication = new Msal.UserAgentApplication(<Your application's clientID>, null, authCallback, { logger: logger, cacheLocation: 'localStorage'}); `
+`var userAgentApplication = new Msal.UserAgentApplication(<Your application's clientID>, <authority url>, <tokenReceivedCallBack>, { logger: logger, cacheLocation: 'localStorage'}); `
 	
 You can pass your config option to UserAgentApplication's constructor. The config options are defined below:-
 
-**1)clientID(Mandatory):** The clientID of your application, you should get this from the application registration portal.
+**1)clientID(Mandatory):** The clientID of your application, you should get this from the application registration portal(https://ms.portal.azure.com/ ).
 
 **2)authority(Optional):** A URL indicating a directory that MSAL can use to obtain tokens.
 In Azure AD, it is of the form https://<instance>/<tenant>, where <instance> is the directory host (e.g. https://login.microsoftonline.com) and <tenant> is a identifier within the directory itself (e.g. a domain associated to the tenant, such as contoso.onmicrosoft.com, or the GUID representing the TenantID property of the directory)
 In Azure B2C, it is of the form https://<instance>/tfp/<tenantId>/<policyName>/
 Default value is: "https://login.microsoftonline.com/common"
 
-**3) Token-received callback** : The function that will get the call back once this API is completed (either successfully or with a failure)
+**3) tokenReceivedCallBack** : The function that will get the call back once this API is completed (either successfully or with a failure)
 
 **4) Optional object which has more config options:-**
  
