@@ -6,7 +6,7 @@ The identity management services that the library interacts with are Microsoft A
 
 **ADAL vs MSAL**
 
-ADAL is designed to only work against Azure AD "classic" (e.g. - NOT B2C) and ADFS "3.0" onward. MSAL represents the new generation of Microsoft's authentication libraries, designed to work with Azure AD v2 endpoints, Microsoft Accounts (MSA) and Azure AD B2C.
+MSAL.js works with the AzureAD V2 endpoint, whereas ADAL.js works with the AzureAD V1 endpoint. The V1 endpoint supports work accounts, but not personal accounts. The V2.0 endpoint is the unification of Microsoft personal accounts and work accounts into a single authentication system. Finally, with msal.js you can also get authentications for Azure AD B2C.
 
 # Frequent Asked Questions
 
