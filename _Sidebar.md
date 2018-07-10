@@ -6,7 +6,7 @@
 - [Public APIs](Public-APIs)
 - [Samples](Samples)
 
-### Configure, build, and test
+### Contribute
 - [Install and Build]()
 - [Running tests](Running-Tests)
 
