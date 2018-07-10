@@ -4,6 +4,8 @@ The MSAL library preview for JavaScript enables your app to authorize enterprise
 
 The identity management services that the library interacts with are Microsoft Azure Active Directory, Microsoft Azure B2C and Microsoft Accounts.
 
+**ADAL vs MSAL**
+
 # Frequent Asked Questions
 
 [Using-msal.js-with-Internet-Explorer](Using-msal.js-with-Internet-Explorer)
