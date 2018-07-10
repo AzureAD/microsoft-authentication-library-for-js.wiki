@@ -4,6 +4,7 @@
 - [Installation](MSAL-Installation)
 - [MSAL Basics](MSAL-basics)
 - [Public APIs](Public-APIs)
+- [Samples](Samples)
 
 ### Configure, build, and test
 - [Install and Build]()
