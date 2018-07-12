@@ -1,13 +1,19 @@
+### Prerequisites
+
 Before using MSAL JS, register your application in Azure AD v2.0 on the portal https://apps.dev.microsoft.com/ to get your client_id. You will also need to add the Web platform, check the "Implicit Flow" checkbox, and add the redirectURI to your application.
 
-## Usage
 
-### In JavaScript
+### Installation
+
+Please refer [Installation](Installation)
+
+### Initialization of MSAL
 You can use MSAL JS as follows in a plain JavaScript/Typescript application.
 Initialize MSAL authentication context by instantiating UserAgentApplication. The minimum required config to initialize MSAL is Client_ID.
 
 `var userAgentApplication = new Msal.UserAgentApplication(<Your application's clientID>, <authority url>, <tokenReceivedCallBack>, { logger: logger, cacheLocation: 'localStorage'}); `
 	
+### Configuration options
 You can pass your config option to UserAgentApplication's constructor. The config options are defined below:-
 
 **1)clientID(Mandatory):** The clientID of your application, you should get this from the application registration portal.
