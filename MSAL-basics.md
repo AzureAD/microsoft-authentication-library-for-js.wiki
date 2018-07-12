@@ -5,7 +5,7 @@ Before using MSAL JS, register your application in Azure AD v2.0 on the portal h
 
 ### Installation
 
-Please refer [Installation](Installation)
+Please refer [Installation](MSAL-Installation)
 
 ### Initialization of MSAL
 You can use MSAL JS as follows in a plain JavaScript/Typescript application.
