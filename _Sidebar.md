@@ -5,7 +5,7 @@
 - [MSAL Basics](MSAL-basics)
 - [Public APIs](Public-APIs)
 - [Samples](Samples)
-
+- [Usage Scenarios](Usage-Scenarios)
 ### Contribute
 - [Install, Build & Run Tests](Install-and-Build)
 - [Contribution guidelines](Contribution-guidelines)
