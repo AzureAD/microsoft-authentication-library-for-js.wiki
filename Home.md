@@ -14,7 +14,7 @@ The identity management services that the library interacts with are Microsoft A
 
 5. Follow the **Advanced Topics** for building robust enterprise ready applications.
 
-6. Track new features and changes in MSAL JS under [Releases](https://github.com/AzureAD/azure-activedirectory-library-for-js/releases).
+6. Track new features and changes in MSAL JS under [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases).
 
 
 
