@@ -49,4 +49,6 @@ Default value is: "https://login.microsoftonline.com/common"
 
 **4.9) endPoints(Optional)**: This is a map of protected resources. Mapping of resources to scopes {"https://graph.microsoft.com/v1.0/me", ["user.read", "mail.send"]}. Used internally by the MSAL for automatically attaching tokens in webApi calls. This is required only for CORS calls.
 
+###Calling Login and acquire token APIS
+Please refer [Public APIs](Public-APIs)
 
