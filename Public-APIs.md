@@ -8,7 +8,10 @@ MSAL provides following public APIs for login and acquiring token:-
 
 **scopes** (optional) - Permissions you want to include in the access token.
 
-**extraQueryParameters** (optional) - Key-value pairs to pass to the authentication server during the interactive authentication flow.
+**extraQueryParameters** (optional) - Key-value pairs to pass to the authentication server during the interactive authentication flow. One of the example of extraQueryParameter is forcing locale. MKT is the parameter name and which takes the LanguageCode-CountryCode format (e.g.: en-US, fr-CA). User can pass the locale as an extraQueryParameter like this.
+
+`userAgentApplication.loginPopup(applicationConfig.graphScopes, "mkt=fr-CA")`
+
 
 3)`getUser(): User` - Returns the signed in user (received from a user object created at the time of login) or null.
 
