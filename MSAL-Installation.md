@@ -1,4 +1,4 @@
-**Installation via NPM**
+**Installation via NPM** (https://www.npmjs.com/package/msal)
 
 `npm install msal`
 
