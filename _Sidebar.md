@@ -15,6 +15,7 @@
 
 ### FAQ & Common Issues
 - [FAQS](FAQs)
+- [Microsoft Edge & IE issues](Edge-IE-issues)
 
 ### News
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases)
