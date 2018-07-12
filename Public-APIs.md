@@ -1,6 +1,6 @@
 MSAL provides following public APIs for login and acquiring token:-
 
-### # **Login API**
+###  Login API
 
 1)`loginRedirect(scopes?: Array<string>, extraQueryParameters?: string) ` - Initiate the login process by redirecting the user to the STS authorization endpoint.
 
@@ -19,7 +19,7 @@ MSAL provides following public APIs for login and acquiring token:-
 
 The default behavior is to redirect the user to window.location.href after logout. If a postLogoutRedirectUri value is set at the config time, the user will be redirected to that URI.
 
-### **Acquire Token APIs**
+### Acquire Token APIs
 
 4)`acquireTokenRedirect(scopes: Array<string>, authority?: string, user?: User, extraQueryParameters?: string): void` - Used to obtain an access_token by redirecting the user to the authorization endpoint.
    
