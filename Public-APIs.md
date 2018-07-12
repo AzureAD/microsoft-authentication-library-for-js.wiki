@@ -15,6 +15,10 @@ MSAL provides following public APIs for login and acquiring token:-
 
 3)`getUser(): User` - Returns the signed in user (received from a user object created at the time of login) or null.
 
+4)`logout()` - When the logout method is called, the library clears the application cache in the browser storage and sends a logout request to the Azure AD instance's logout endpoint.
+
+The default behavior is to redirect the user to window.location.href after logout. If a postLogoutRedirectUri value is set at the config time, the user will be redirected to that URI.
+
 ### **Acquire Token APIs**
 
 4)`acquireTokenRedirect(scopes: Array<string>, authority?: string, user?: User, extraQueryParameters?: string): void` - Used to obtain an access_token by redirecting the user to the authorization endpoint.
