@@ -8,7 +8,7 @@ The identity management services that the library interacts with are Microsoft A
 
  1. Learn about the basic usage and concepts in [MSAL Basics](MSAL-basics).
 
- 2. **Pre-requisite**: Before using MSAL JS you will have to [register your applications with Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications).
+ 2. **Pre-requisite**: Before using MSAL JS you will have to [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-v2-app-registration).
 
 3. Refer [FAQ](https://github.com/AzureAD/azure-activedirectory-library-for-js/wiki/FAQs) for common issues and known bugs.
 
