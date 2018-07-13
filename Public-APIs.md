@@ -8,10 +8,12 @@ MSAL provides following public APIs for login and acquiring token:-
 
 **scopes** (optional) - Permissions you want to include in the access token.
 
-**extraQueryParameters** (optional) - Key-value pairs to pass to the authentication server during the interactive authentication flow. One of the example of extraQueryParameter is forcing locale. MKT is the parameter name and which takes the LanguageCode-CountryCode format (e.g.: en-US, fr-CA). User can pass the locale as an extraQueryParameter like this.
+**extraQueryParameters** (optional) - Key-value pairs to pass to the authentication server during the interactive authentication flow. Few examples of extraQueryParameter:-
+a)One of the example of extraQueryParameter is forcing locale. MKT is the parameter name and which takes the LanguageCode-CountryCode format (e.g.: en-US, fr-CA). User can pass the locale as an extraQueryParameter like this.
 
 `userAgentApplication.loginPopup(applicationConfig.graphScopes, "mkt=fr-CA")`
 
+b)login_hint : You can use this parameter to pre-fill the username and email address field of the sign-in page for the user, if you know the username ahead of time. Often, apps use this parameter during reauthentication, after already extracting the username from an earlier sign-in by using the preferred_username claim.
 
 3)`getUser(): User` - Returns the signed in user (received from a user object created at the time of login) or null.
 
@@ -37,5 +39,7 @@ The default behavior is to redirect the user to window.location.href after logou
 **user** (optional) - The user for which the scopes are requested.The default user is the logged in user.
 
 **extraQueryParameters** (optional) - Key-value pairs to pass to the STS during the  authentication flow.
+
+If you are using MSAL to get access_tokens without using MSAL to signIn(id_token), you can pass the login_hint and domain_hint as the extraQueryParameters. login_hint can be found in the id_token you got during your sign in process. Look for upn or preferred_username there. For domain_hint, if it's a AAD account, you need to pass organizations and if it's a MSA account(consumer's account like live.com , hotmail.com etc) you will pass consumers.
  
   
