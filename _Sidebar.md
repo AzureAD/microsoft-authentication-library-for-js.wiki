@@ -5,9 +5,9 @@
 - [MSAL Basics](MSAL-basics)
 - [Public APIs](Public-APIs)
 - [Samples](Samples)
-- [Usage Scenarios](Usage-Scenarios)
+
 ### Contribute
-- [Install, Build & Run Tests](Install-and-Build)
+- [Build & Run Tests](Build-and-run-tests)
 - [Contribution guidelines](Contribution-guidelines)
 
 ### Advanced topics
@@ -16,7 +16,7 @@
 
 ### FAQ & Common Issues
 - [FAQS](FAQs)
-- [Microsoft Edge & IE issues](Edge-IE-issues)
+- [Microsoft Edge & IE issues](Known-issues-on-IE-and-Edge-Browser)
 
 ### News
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases)
