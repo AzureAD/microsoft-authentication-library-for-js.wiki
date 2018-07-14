@@ -7,7 +7,7 @@ Before using MSAL JS, register your application in [Azure AD v2 portal](https://
 
 Please refer [Installation](MSAL-Installation).
 
-### Initialization MSAL
+### Initialization of MSAL
 You can use MSAL JS as follows in a plain JavaScript/Typescript application.
 Initialize MSAL authentication context by instantiating UserAgentApplication. The minimum required config to initialize MSAL is Client ID.
 
