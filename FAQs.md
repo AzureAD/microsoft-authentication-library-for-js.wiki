@@ -1,12 +1,12 @@
 ## Q1. ADAL vs MSAL
 
-MSAL.js integrates with the Azure AD V2 endpoint, whereas ADAL.js integrates with the Azure AD v1.0 endpoint. The v1.0 endpoint supports work accounts, but not personal accounts. The V2 endpoint is the unification of Microsoft personal accounts and work accounts into a single authentication system. Additionally, with MSAL.js you can also get authentications for Azure AD B2C.
+MSAL.js integrates with the Azure AD v2.0 endpoint, whereas ADAL.js integrates with the Azure AD v1.0 endpoint. The v1.0 endpoint supports work accounts, but not personal accounts. The v2.0 endpoint is the unification of Microsoft personal accounts and work accounts into a single authentication system. Additionally, with MSAL.js you can also get authentications for Azure AD B2C.
 
-**Key differences in authentication with V1.0 versus v2.0 endpoint**
+**Key differences in authentication with v1.0 versus v2.0 endpoint**
 
 * **Scope instead of resource parameter in authentication requests**
 
-    Azure AD v2 protocol uses scopes instead of resource in the requests. In other words, when your application needs to request tokens with permissions for a resource such as MS Graph, the difference in values passed to the library methods is as follows:
+    Azure AD v2.0 protocol uses scopes instead of resource in the requests. In other words, when your application needs to request tokens with permissions for a resource such as MS Graph, the difference in values passed to the library methods is as follows:
 
     v1.0: resource=https://graph.microsoft.com
 
@@ -14,7 +14,7 @@ MSAL.js integrates with the Azure AD V2 endpoint, whereas ADAL.js integrates wit
 
 * **Dynamic scopes for incremental consent.**
 
-    When building applications using Azure AD v1.0, you needed to register the full set of permissions required by the application for the user to consent to at the time of login.  In Azure AD v2, you can use the scope parameter to request the permissions at the time you want them. These are called dynamic scopes. This allows the user to provide incremental consent to scopes. So if at the beginning you just want the user to sign in to your application and you don’t need any kind of access, you can do so. If later you need the ability to read the calendar of the user, you can then request the calendar scope and get the user's consent.
+    When building applications using Azure AD v1.0, you needed to register the full set of permissions required by the application for the user to consent to at the time of login.  In Azure AD v2.0, you can use the scope parameter to request the permissions at the time you want them. These are called dynamic scopes. This allows the user to provide incremental consent to scopes. So if at the beginning you just want the user to sign in to your application and you don’t need any kind of access, you can do so. If later you need the ability to read the calendar of the user, you can then request the calendar scope and get the user's consent.
 
 Refer [Azure AD v1.0 and v2.0 comparison](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-v2-compare) for more details.
 
