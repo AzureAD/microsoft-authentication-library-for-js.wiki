@@ -12,7 +12,6 @@
 
 ### Advanced topics
 - [Logging](Logging)
-- [Single Sign On](Single-sign-on)
 
 ### FAQ & Common Issues
 - [FAQS](FAQs)
