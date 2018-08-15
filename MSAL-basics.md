@@ -53,6 +53,7 @@ The config options are defined below:
 
 * **state(optional)**: User can pass a user state as input. This could be a url or number. This state would come back in the tokenReceivedCallback.
 
+ function authCallback(errorDesc, token, error, tokenType, state) {}
 
 ### Calling Login and acquire token APIS
 Please refer [Public APIs](Public-APIs)
