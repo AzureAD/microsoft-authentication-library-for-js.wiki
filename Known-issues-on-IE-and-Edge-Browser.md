@@ -20,7 +20,12 @@ Here are links to these issues in the Edge issue tracker:
 - [Bug 13861050](https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/13861050/)
 - [Bug 13861663](https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/13861663/)
 
-## Workarounds
+## Update: Fix available in MSAL.js 0.2.2
+A fix for these issues has been released in [MSAL.js 0.2.2](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases/tag/v0.2.2). Please enable the flag `storeAuthStateInCookie` in the MSAL.js config to take advantage of this fix. By default this flag is set to false.
+
+When the `storeAuthStateInCookie` flag is enabled, MSAL.js will store the auth request state required for validation of the auth flows in the browser cookies.
+
+### Previous Workarounds
 Please make sure to test that your issue is occurring only on the specific version of Edge browser and works on the other browsers before adopting these workarounds.  
 1. As a first step to get around these issues, please ensure that the application domain, `login.microsoftonline.com` and any other sites involved in the redirects of the authentication flow are added as trusted sites in the security settings of the browser, so that they belong to the same security zone.
 To do so, please follow these steps:
@@ -37,4 +42,4 @@ Please note, this will not solve the issue for InPrivate browsing since both ses
 
 There are cases when popups are blocked in IE or Edge, for example when a second popup occurs during multi-factor authentication. You will get an alert in the browser to allow for the popup once or always. If you choose to allow, the browser opens the popup window automatically and returns a `null` handle for it. As a result, the library does not have a handle for the window and there is no way to close the popup window. The same issue does not happen in Chrome when it prompts you to allow popups because it does not automatically open a popup window.
 
-As a workaround, developers will need to allow popups in IE and Edge before they start using their app to avoid this issue.
+As a **workaround**, developers will need to allow popups in IE and Edge before they start using their app to avoid this issue.
