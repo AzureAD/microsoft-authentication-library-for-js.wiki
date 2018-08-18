@@ -2,6 +2,11 @@
 
 `npm install msal`
 
+or
+
+`npm install @azure/msal`
+
+
 
 **Installation via CDN:**
 
