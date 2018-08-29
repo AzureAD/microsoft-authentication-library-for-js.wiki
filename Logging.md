@@ -4,6 +4,10 @@ You can enable logging in MSAL.js by passing a logger object when creating a Use
 var logger = new Msal.Logger(loggerCallback, { level: Msal.LogLevel.Verbose, correlationId: '1234' });
 
 var clientApplication = new Msal.UserAgentApplication(clientID, authority, authCallback, { logger: logger });
+
+function loggerCallback(logLevel, message, piiLoggingEnabled) {
+   console.log(message);
+}
 ```
 
 - **logger** is a Callback instance that can be provided by the developer to consume and publish logs in a custom manner.
