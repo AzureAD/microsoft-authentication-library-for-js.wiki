@@ -42,6 +42,8 @@ The config options are defined below:
 	* **level(Optional):** Configurable log level. Default value is Info.
 
 	* **piiLoggingEnabled(Optional):** PII stands for Personal Identifiable Information. By default, MSAL does not capture or log any PII. By turning on PII, the app takes responsibility for safely handling highly-sensitive data and complying with any regulatory requirements. This Flag is to enable/disable logging of PII data. PII logs are never written to default outputs like Console, Logcat or NSLog. Default is set to false.
+	* **correlationId(Optional):** Set this to a unique identifier used to map the request with the response for debugging purposes. Defaults to RFC4122 version 4 guid (128 bits).
+
 
 * **loadFrameTimeout(Optional):** The number of milliseconds of inactivity before a token renewal response from AAD should be considered timed out. Default is 6 seconds.
 
