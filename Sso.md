@@ -48,7 +48,7 @@ If you do not have SID claim configured or need to bypass the account selection 
 
 ```js
 
-userAgentApplication.loginRedirect(scopes, "login_hint=<preferred_username>&domain_hint=organizations");
+userAgentApplication.loginRedirect(scopes, "&login_hint=<preferred_username>&domain_hint=organizations");
 
 ```
 
@@ -77,6 +77,6 @@ Set the `sid` if available (or `login_hint` and optionally `domain_hint`) as `ex
 
 ```js
 
-userAgentApplication.acquireTokenSilent(scopes, "login_hint=<preferred_username>&domain_hint=organizations");
+userAgentApplication.acquireTokenSilent(scopes, "&login_hint=<preferred_username>&domain_hint=organizations");
 
 ```
