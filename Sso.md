@@ -36,7 +36,7 @@ In certain cases, the application has access to the user's context and wants to 
 
 **Using Session ID (SID)**
 
-Session ID is an [optional claim](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-optional-claims) that can be configured for the ID tokens. This claim allows the application to identify the user’s Azure AD session independent of the user’s account name or username. You can pass the SID as `extraQueryParameters` in the MSAL.js config. This will allow Azure AD to bypass the account selection.  
+Session ID is an [optional claim](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-optional-claims) that can be configured for the ID tokens. This claim allows the application to identify the user’s Azure AD session independent of the user’s account name or username. You can pass the SID as `extraQueryParameters` in the MSAL.js config. This will allow Azure AD to bypass the account selection.  SID is bound to the session cookie and will not cross browser contexts.
 
 > Note:
 SID can be used only with silent authentication requests i.e acquireTokenSilent call in MSAL.js.
