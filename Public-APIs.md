@@ -29,7 +29,7 @@ The default behavior is to redirect the user to window.location.href after logou
 
 `acquireTokenSilent(scopes: Array<string>, authority?: string, user?: User, extraQueryParameters?: string): Promise<string> ` -  Used to get the token from cache. MSAL will return the cached token if it is not expired Or it will send a request to the STS to obtain an access token using a hidden iframe. To renew an idToken, the clientId should be passed as the only scope in the scopes array.
 
-* **scopes** (optional)- Permissions you want included in the access token. Not all scopes are guaranteed to be included in the access token. Scopes like "openid" and "profile" are sent with every request. To renew idToken, clientId should be passed as the only scope in the scopes array.
+* **scopes** (optional)- Permissions you want included in the access token. Not all scopes are guaranteed to be included in the access token. Scopes like "openid" and "profile" are sent with every request. To renew idToken, clientId should be passed as the only scope in the scopes array. Refer this [FAQ](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q1-adal-vs-msal) for more details on scopes.
 
 * **authority** (optional)- A URL indicating a directory that MSAL can use to obtain tokens.
     - In Azure AD, it is of the form https://&lt;instance&gt;/&lt;tenant&gt;, where &lt;instance&gt; is the directory host (e.g. https://login.microsoftonline.com) and &lt;tenant&gt; is a identifier within the directory itself (e.g. a domain associated to the tenant, such as contoso.onmicrosoft.com, or the GUID representing the TenantID property of the directory)

@@ -12,6 +12,8 @@
 
 ### Advanced topics
 - [Logging](Logging)
+- [SSO](Sso)
+- [Handle Conditional Access](Conditional-access)
 
 ### FAQ & Common Issues
 - [FAQS](FAQs)
