@@ -19,3 +19,9 @@ this.acquireTokenSilent(applicationConfig.graphScopes).then(function (accessToke
 ```
 
 This prompts the user and gives them the opportunity to satisfy the required CA policy.
+
+In certain cases when calling an API requiring Conditional Access, you can receive a claims challenge in the error from the API. In this case, you can pass the claims as extraQueryParameters in the acquireToken call so that the user is prompted to satisfy the appropriate policy as follows:
+
+```js
+acquireTokenPopup(applicationConfig.graphScopes, null, null, "&claims=" + claims);
+```
