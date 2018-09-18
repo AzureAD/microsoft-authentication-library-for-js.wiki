@@ -21,9 +21,11 @@ Here are links to these issues in the Edge issue tracker:
 - [Bug 13861663](https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/13861663/)
 
 ## Update: Fix available in MSAL.js 0.2.2
-A fix for these issues has been released in [MSAL.js 0.2.2](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases/tag/v0.2.2). Please enable the flag `storeAuthStateInCookie` in the MSAL.js config to take advantage of this fix. By default this flag is set to false.
+A fix for the authentication loop issues has been released in [MSAL.js 0.2.2](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases/tag/v0.2.2). Please enable the flag `storeAuthStateInCookie` in the MSAL.js config to take advantage of this fix. By default this flag is set to false.
 
 When the `storeAuthStateInCookie` flag is enabled, MSAL.js will store the auth request state required for validation of the auth flows in the browser cookies.
+
+Note this still does not fix the Popup window issue.
 
 ### Previous Workarounds
 Please make sure to test that your issue is occurring only on the specific version of Edge browser and works on the other browsers before adopting these workarounds.  
