@@ -55,9 +55,9 @@ The config options are defined below:
 
 * **endPoints(Optional)**: This is a map of protected resources. Mapping of resources to scopes {"https://graph.microsoft.com/v1.0/me", ["user.read", "mail.send"]}. Used internally by MSAL for automatically attaching tokens in web api calls. This is required only for CORS calls.
 
-* **state(optional)**: User can pass a user state as input. This could be a url or number. This state would come back in the tokenReceivedCallback.
+* **state(optional)**: User can pass a user state as input. This could be a url or number. This state would come back in the tokenReceivedCallback as follows.
 
-      `function authCallback(errorDesc, token, error, tokenType, state) {}`
+   `function authCallback(errorDesc, token, error, tokenType, state) {}`
 
 ### Calling Login and acquire token APIS
 Please refer [Public APIs](Public-APIs)
