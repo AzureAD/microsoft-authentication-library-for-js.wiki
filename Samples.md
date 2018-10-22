@@ -12,3 +12,7 @@ https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/
 https://github.com/Azure-Samples/active-directory-javascript-singlepageapp-dotnet-webapi-v2
 
 
+MSAL angular 4.3+ sample
+https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angular/samples/MSALAngularDemoApp
+
+MSAL angularjs (1.7) sample
