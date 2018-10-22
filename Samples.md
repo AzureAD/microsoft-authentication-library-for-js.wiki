@@ -17,3 +17,6 @@ MSAL angular 4.3+ sample
 https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angular/samples/MSALAngularDemoApp
 
 MSAL angularjs (1.7) sample
+
+https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angularjs/samples/MsalAngularjsDemoApp
+
