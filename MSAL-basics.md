@@ -1,6 +1,6 @@
 ### Prerequisites
 
-Before using MSAL JS, register your application in [Azure AD v2.0 portal](https://apps.dev.microsoft.com/) to get your client_id. As part of the registration, you will also need to add the Web platform, check the "Implicit Flow" checkbox, and add the redirectURI to your application.
+Before using MSAL JS, register your application in [Azure portal](https://portal.azure.com/) to get your client_id. As part of the registration, you will also need to add the Web platform, check the "Implicit Flow" checkbox, and add the redirectURI to your application. You can follow the steps to register on the Preview app registration experience [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-v2-javascript#register-your-application-and-download-your-quickstart-app).
 
 
 ### Installation
