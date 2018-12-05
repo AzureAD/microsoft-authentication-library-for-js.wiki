@@ -35,3 +35,9 @@ Refer [Azure AD v1.0 and v2.0 comparison](https://docs.microsoft.com/en-us/azure
 
 ## Q2. MSAL with Internet Explorer
 Refer [Using-msal.js-with-Internet-Explorer](Using-msal.js-with-Internet-Explorer)
+
+## Q3. How to renew tokens with MSAL.js
+
+MSAL.js provides the `acquireTokenSilent` method which handles token renewal by making silent token requests without prompting user. The method first looks for a valid cached token in the browser storage. If it does not find one, the library makes the silent request to AAD and if there is an active user session a fresh token is returned. Therefore, in your app you should call `acquireTokenSilent` before making an API call to get the valid token.
+
+Certain events such as an expired user session with AAD or a password change, etc. will require user interaction and cause the silent request to fail. In this case, you will need to call one of the interactive acquire token methods.(acquireTokenPopup or acquireTokenRedirect).
