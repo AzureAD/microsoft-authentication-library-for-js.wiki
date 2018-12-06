@@ -41,3 +41,12 @@ Refer [Using-msal.js-with-Internet-Explorer](Using-msal.js-with-Internet-Explore
 MSAL.js provides the `acquireTokenSilent` method which handles token renewal by making silent token requests without prompting user. The method first looks for a valid cached token in the browser storage. If it does not find one, the library makes the silent request to AAD and if there is an active user session a fresh token is returned. Therefore, in your app you should call `acquireTokenSilent` before making an API call to get the valid token.
 
 Certain events such as an expired user session with AAD or a password change, etc. will require user interaction and cause the silent request to fail. In this case, you will need to call one of the interactive acquire token methods.(acquireTokenPopup or acquireTokenRedirect).
+
+## Q4. What browsers is MSAL.js supported on?
+
+MSAL.js has been tested with the following browsers:
+
+IE 11, Edge, Chrome, Firefox and Safari
+
+Keep these steps in mind when [using MSAL.js with IE](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Using-msal.js-with-Internet-Explorer).
+There are certain known issues and mitigations documented for IE and Edge. Please check this [article](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Known-issues-on-IE-and-Edge-Browser).
