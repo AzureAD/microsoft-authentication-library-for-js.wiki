@@ -20,14 +20,17 @@ Here are links to these issues in the Edge issue tracker:
 - [Bug 13861050](https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/13861050/)
 - [Bug 13861663](https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/13861663/)
 
-## Update: Fix available in MSAL.js 0.2.2
-A fix for the authentication loop issues has been released in [MSAL.js 0.2.2](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases/tag/v0.2.2). Please enable the flag `storeAuthStateInCookie` in the MSAL.js config to take advantage of this fix. By default this flag is set to false.
+## Update: Fix available in MSAL.js 0.2.3
+Fixes for the authentication redirect loop issues have been released in [MSAL.js 0.2.3](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases). Please enable the flag `storeAuthStateInCookie` in the MSAL.js config to take advantage of this fix. By default this flag is set to false.
 
-When the `storeAuthStateInCookie` flag is enabled, MSAL.js will store the auth request state required for validation of the auth flows in the browser cookies.
+When the `storeAuthStateInCookie` flag is enabled, MSAL.js will use the browser cookies to store the request state required for validation of the auth flows.
 
-Note this still does not fix the Popup window issue.
+**Note**: 
+* This fix is not yet available for the msal-angular and msal-angularjs wrappers. 
+* This fix does not address the issue with Popup windows.
 
-### Previous Workarounds
+Please use workarounds below.
+### Other workarounds
 Please make sure to test that your issue is occurring only on the specific version of Edge browser and works on the other browsers before adopting these workarounds.  
 1. As a first step to get around these issues, please ensure that the application domain, `login.microsoftonline.com` and any other sites involved in the redirects of the authentication flow are added as trusted sites in the security settings of the browser, so that they belong to the same security zone.
 To do so, please follow these steps:
