@@ -51,9 +51,10 @@ The config options are defined below:
 
 * **navigateToLoginRequestUrl(Optional):** Ability to turn off default navigation to start page after login. Default is true. This is used only for redirect flows.
 
-* **anonymousEndpoints(Optional):** Array of URI's which are unprotected resources. MSAL will not attach a token to outgoing requests that have these URI. Defaults to 'null'.
+* **unprotectedResources(Optional):** Array of URI's which are unprotected resources. MSAL will not attach a token to outgoing requests that have these URI. Defaults to 'null'.
 
-* **endPoints(Optional)**: This is a map of protected resources. Mapping of resources to scopes {"https://graph.microsoft.com/v1.0/me", ["user.read", "mail.send"]}. Used internally by MSAL for automatically attaching tokens in web api calls. This is required only for CORS calls.
+* **protectedResourceMap(Optional)**: This is mapping of resources to scopes used by MSAL for automatically attaching access tokens in web API calls. A single access token is obtained for the resource. So you can map a specific resource path as follows: {"https://graph.microsoft.com/v1.0/me", ["user.read"]}, or the app URL of the resource as: {"https://graph.microsoft.com/", ["user.read", "mail.send"]}. This is required for CORS calls.
+ 
 
 * **state(optional)**: User can pass a user state as input. This could be a url or number. This state would come back in the tokenReceivedCallback as follows.
 
