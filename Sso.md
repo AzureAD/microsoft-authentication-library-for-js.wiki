@@ -30,7 +30,7 @@ When applications are hosted on different domains, the tokens cached on domain A
 
 This means that when users signed in on domain A navigate to an application on domain B, they will be redirected or prompted with the AAD page. Since Azure AD still has the user session cookie, it will only prompt the user to select the account and user will not have to re-enter the credentials. If the same user has multiple user accounts in session with Azure AD, the user will have a chance to pick the relevant account to login with.
 
-#### Avoiding select account prompt on Azure AD
+#### Automatically select account on Azure AD
 
 In certain cases, the application has access to the user's context and wants to avoid the AAD account selection prompt.  This can be done a few different ways:
 
@@ -62,8 +62,7 @@ Read this [document](https://docs.microsoft.com/en-us/azure/active-directory/dev
 
 > Note that you cannot pass SID and login_hint at the same time.
 
-
-**SSO to an app without MSAL.js login**
+#### SSO to an app without MSAL.js login
 
 By design, MSAL.js requires that the login method is called to establish a user context before getting tokens for APIs. Since login methods are interactive, the user gets the above account selection experience when navigating between apps.
 
@@ -80,3 +79,27 @@ Set the `sid` if available (or `login_hint` and optionally `domain_hint`) as `ex
 userAgentApplication.acquireTokenSilent(scopes, "&login_hint=<preferred_username>&domain_hint=organizations");
 
 ```
+
+#### SSO when updating from ADAL.js to MSAL.js
+
+MSAL.js v0.2.4 brings feature parity with ADAL.js for Azure AD authentication scenarios. To make the migration from ADAL.js to MSAL.js easy and to not force your users to sign-in again, we take advantage of user’s session in ADAL.js cache, and seamlessly log in the user in MSAL.js.  
+
+To take advantage of the single sign-on (SSO) behavior when updating from ADAL.js, you will need to ensure the libraries are using localStorage for caching tokens. Set the `cacheLocation` to `localStorage` in both the MSAL.js and ADAL.js configuration at initialization as follows:
+
+
+```js
+
+// In ADAL.js
+window.config = {
+   clientId: 'g075edef-0efa-453b-997b-de1337c29185',
+   cacheLocation: ‘localStorage’
+};
+
+var authContext = new AuthenticationContext(config);
+
+
+// In MSAL.js
+var userAgentApplication = new Msal.UserAgentApplication(clientId, authority, tokenReceivedCallBack, {cacheLocation: 'localStorage'});
+```
+
+Once this is configured, MSAL.js will be able to read the cached state of the authenticated user in ADAL.js and use that to provide SSO in MSAL.js.
