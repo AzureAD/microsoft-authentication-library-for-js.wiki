@@ -13,6 +13,7 @@
 ### Advanced topics
 - [Logging](Logging)
 - [SSO](Sso)
+- [Prompt Behavior](Prompt-behavior)
 - [Handle Conditional Access](Conditional-access)
 
 ### FAQ & Common Issues
