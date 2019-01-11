@@ -7,7 +7,14 @@ Before using MSAL JS, register your application in [Azure portal](https://portal
 
 Please refer [Installation](MSAL-Installation).
 
+### Importing in ES6
+
+You can import the Msal module in ES6 using the following syntax:
+
+`import * as Msal from 'msal'; `
+
 ### Initialization of MSAL
+
 You can use MSAL JS as follows in a plain JavaScript/Typescript application.
 Initialize MSAL authentication context by instantiating UserAgentApplication. The minimum required config to initialize MSAL is Client ID.
 
