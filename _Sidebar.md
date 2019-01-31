@@ -22,7 +22,8 @@
 - [Safari issues](Known-issue-on-Safari)
 
 ### News
-- [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases)
+- [Roadmap](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki#Roadmap)
+- [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki#Releases)
 
 ### Other resources
 - [Azure AD Developer guide](https://aka.ms/aadv2)

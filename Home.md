@@ -8,10 +8,27 @@ The identity management services that the library interacts with are Microsoft A
 
 1. **Pre-requisite**: Before using MSAL JS you will have to [Register your app with Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app).
 
-2. Learn about the basic usage and concepts in [MSAL Basics](MSAL-basics).
+1. Learn about the basic usage and concepts in [MSAL Basics](MSAL-basics).
 
-3. Refer [FAQS](FAQs) for common issues and known bugs.
+1. Refer [FAQS](FAQs) for common issues and known bugs.
 
-5. Follow the **Advanced Topics** for building robust enterprise ready applications.
+1. Follow the **Advanced Topics** for building robust enterprise ready applications.
 
-6. Track new features and changes in MSAL JS under [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases).
+1. Track new features and changes in MSAL JS under [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases).
+
+## Roadmap
+
+Status | Release | Main features
+------| ------- | ---------
+In Progress | MSAL.js 0.3.0 |  <li> API changes to support Request, Response, Error, Configuration object models to provide more control and access to parameters during token requests. <br> <li> Improvements to the core library based on feedback.
+*(Upcoming)* | *MSAL Angular, MSAL AngularJS TBD* | Improvements and feature enhancements for MSAL Angular and Angular JS wrapper based on preview feedback. Please refer list of [known issues and requests](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues?q=is%3Aopen+is%3Aissue+label%3Aangular).
+
+## Releases
+
+Date | Release | Announcement | Main features
+------| ------- | ---------| ---------
+January 4th 2019  | MSAL.js 0.2.4  | [Release notes](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases/tag/v0.2.4) | <li> Support single sign on by removing default prompt parameter. See [prompt behavior](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Prompt-behavior) for details. <br> <li> Support shared cache format to allow migration from ADAL.js to MSAL.js without sign in prompts. Read [more here](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Sso).
+September 11th 2018 | MSAL.js 0.2.3 | [Release notes](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases/tag/v0.2.3) | <li> Fix for redirect flow issues on IE and Edge browsers. Read [more here](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Known-issues-on-IE-and-Edge-Browser). <br><li> Support single sign on when not logged in with MSAL.js. Read [SSO wiki](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Sso).
+September 10th 2018 | MSAL Angular 0.1.2 | [Readme](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angular) | Preview version of wrapper library for Angular (4.3 to 5) framework.
+August 14th 2018 | MSAL AngularJS 0.1.1 | [Readme](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angularjs) | Preview version of wrapper library for AngularJS framework.
+Previous releases | MSAL.js 0.1.0 - 0.2.2 | [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases) | |

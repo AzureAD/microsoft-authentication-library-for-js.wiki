@@ -49,4 +49,6 @@ MSAL.js has been tested with the following browsers:
 IE 11, Edge, Chrome, Firefox and Safari
 
 Keep these steps in mind when [using MSAL.js with IE](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Using-msal.js-with-Internet-Explorer).
-There are certain known issues and mitigations documented for IE and Edge. Please check this [article](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Known-issues-on-IE-and-Edge-Browser).
+There are certain known issues and mitigations documented for Safari, IE and Edge. Please check out:
+* [Known issues on IE and Edge](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Known-issues-on-IE-and-Edge-Browser)
+* [Known issue on Safari](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Known-issue-on-Safari)
