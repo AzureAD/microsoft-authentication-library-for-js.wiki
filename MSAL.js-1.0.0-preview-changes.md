@@ -7,7 +7,9 @@ We are excited to share our plans for the [core MSAL JavaScript](https://github.
 
 This public preview will be a major version bump and will contain breaking changes in the API. You will be required to update your application’s usage of MSAL.js when you decide to move from version 0.2.4 to version 1.0.0-preview.  
 
-Here is an overview of the upcoming changes that you can expect in version **1.0.0-preview**. Please note the object and parameter names used here are for demonstration purpose and are not final.
+Here is an overview of the upcoming changes that you can expect in version **1.0.0-preview**. Please note the object and parameter names used here are for demonstration purpose and are not final. 
+
+We would like to hear your feedback and comments on these changes through this GitHub issue: [Request for comment: Upcoming API changes in MSAL.js 1.0.0-preview](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues/599).
 
 ### Configuration of MSAL.js gets more intuitive
 
