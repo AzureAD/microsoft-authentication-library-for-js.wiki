@@ -20,7 +20,7 @@ The identity management services that the library interacts with are Microsoft A
 
 Status | Release | Main features
 ------| ------- | ---------
-In Progress | MSAL.js 1.0.0-preview |  <li> API changes to support Request, Response, Error, Configuration object models to provide more control and access to parameters during token requests. <br> <li> Improvements to the core library based on feedback.
+In Progress | MSAL.js 1.0.0-preview |  <li> API changes to support Request, Response, Error, Configuration object models to provide more control and access to parameters during token requests. Read [Upcoming changes in MSAL.js 1.0.0-preview](MSAL.js-1.0.0-preview-changes) for more details. <br> <li> Improvements to the core library based on feedback.
 *(Upcoming)* | *MSAL Angular, MSAL AngularJS TBD* | Improvements and feature enhancements for MSAL Angular and Angular JS wrapper based on preview feedback. Please refer list of [known issues and requests](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues?q=is%3Aopen+is%3Aissue+label%3Aangular).
 
 ## Releases
