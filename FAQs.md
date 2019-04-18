@@ -12,7 +12,7 @@ MSAL.js integrates with the Azure AD v2.0 endpoint, whereas ADAL.js integrates w
 
     v2.0: scope = https://graph.microsoft.com/User.Read
 
-You can request scopes for any resource API using URI of the API in this format: appidURI/scope 
+You can request scopes for any resource API using URI of the API in this format: appidURI/scope
 For example: https://mytenant.onmicrosoft.com/myapi/api.read
 
 > Note: For the MS Graph API, a scope value user.read maps to https://graph.microsoft.com/User.Read and can be used interchangeably.
@@ -68,6 +68,10 @@ In other cases, if navigating to the app's root page requires authentication, it
 Since, MSAL.js cannot dismiss the 302 issued by Azure AD and is required to process the returned token, it cannot prevent the `redirect_uri` from getting loaded in the iframe.
 
 To avoid the entire app reloading again or other errors caused due to this, please follow these workarounds:
+
+* **Specify a different html for the iframe:**
+
+    Set `redirect_uri` property on config to a simple page, that does not require authentication. You have to make sure that it matches with the `redirect_uri` registered in Azure portal. This will not affect user's login experience as MSAL saves the start page when user begins the login process and redirects back to the exact location after login is completed.
 
 * **Conditional initialization in your main app file:**
 
@@ -179,3 +183,24 @@ To avoid the entire app reloading again or other errors caused due to this, plea
       }
     }
     ```
+
+## Q6. I get this error "Refused to display ... in a frame because it set 'X-Frame-Options' to 'DENY'.
+
+The root cause for this is same as [Q5](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q5-how-to-avoid-page-reloads-when-acquiring-and-renewing-tokens-silently). Please try one of the solutions suggested in the answer.
+
+## Q7. MSAL goes into infinite loop when renewing token and creates nested iframes.
+
+The root cause for this is same as [Q5](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q5-how-to-avoid-page-reloads-when-acquiring-and-renewing-tokens-silently). Please try one of the solutions suggested in the answer.
+
+## Q8. AADSTS50058: A silent sign-in request was sent but no user is signed in.
+
+**Cause**: This error can occur when MSAL.js sends a silent request(`acquireTokenSilent`) to Azure AD to get a new access_token or id_token but there is no valid authentication cookie representing a user session sent along with the request. As a result, Azure AD cannot identify the user and returns the above error. One of the following might be the reason for the cookie not being present:
+
+* **Cookie Expired**: If the authentication cookie set by Azure AD in the browser when user logged in is expired or deleted. Usually, the cookie is valid until browsing session is valid which means closing the browser or leaving the browser idle for extended time can delete/expire the cookie.  
+**Solution:** User needs to check the "Keep Me Signed In" checkbox if the authentication session should be persisted for longer period of time. Otherwise, application needs to log back the user in to create a new session.
+
+* **Using IE/Edge**: The silent token acquisition in MSAL.js happens using hidden iframe. IE/Edge have security zones that prevent sending cookies in an iframe if the iframe's and main app's domains are in different security zones. This means if your app's domain and Azure AD authority url are in different security zones, browser will not send the Azure AD cookie in the iframe request.  
+**Solution:** Both app and Azure AD authority url need to be added in the same security zone in the browser settings.
+
+* **3rd Party Cookies Blocked**: If the 3rd party cookies are blocked by the browser, then cookies will not be sent along in the token request.  
+**Solution:** User (or admin) needs to allow the 3rd party cookies for MSAL.JS silent request to work as expected.
