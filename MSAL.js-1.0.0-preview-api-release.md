@@ -39,8 +39,7 @@ const myMSALObj = new UserAgentApplication(
                       storeAuthStateInCookie: true,
                       cacheLocation: "localStorage",
                       redirectUri: "https://myapp.com"
-                    }
-                  );
+                    });
 
 ```
 
