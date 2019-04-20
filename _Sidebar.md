@@ -4,6 +4,7 @@
 - [Installation](MSAL-Installation)
 - [MSAL Basics](MSAL-basics)
 - [Public APIs](Public-APIs)
+- [Scopes when acquiring tokens for APIs](api-scopes)
 - [Samples](Samples)
 
 ### Contribute
