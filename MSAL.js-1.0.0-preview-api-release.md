@@ -31,9 +31,16 @@ Instead of passing the configuration as separate parameters, you can now pass a 
 **Before (<=0.2.4)**
 
 ```javascript
-const myMSALObj = new UserAgentApplication(applicationConfig.clientID, applicationConfig.authority, 
-    acquireTokenRedirectCallBack, { storeAuthStateInCookie: true, cacheLocation: "localStorage", redirectUri: 
-    "https://myapp.com"});
+const myMSALObj = new UserAgentApplication(
+    applicationConfig.clientID, 
+    applicationConfig.authority, 
+    acquireTokenRedirectCallBack,
+    { 
+        storeAuthStateInCookie: true, 
+        cacheLocation: "localStorage",
+        redirectUri: "https://myapp.com"
+    }
+);
 
 ```
 
