@@ -30,22 +30,22 @@ Instead of passing the configuration as separate parameters, you can now pass a 
 
 **Before (<=0.2.4)**
 
-```js
+```javascript
 const myMSALObj = new UserAgentApplication(
                     applicationConfig.clientID,
                     applicationConfig.authority,
                     acquireTokenRedirectCallBack,
                     {
-                    storeAuthStateInCookie: true,
-                    cacheLocation: "localStorage",
-                    redirectUri: "https://myapp.com"
+                      storeAuthStateInCookie: true,
+                      cacheLocation: "localStorage",
+                      redirectUri: "https://myapp.com"
                     }
-                );
+                  );
 
 ```
 
 **Using new API (>= 1.0.0-preview)**
-```js
+```javascript
     // Configuration object constructed
     const config = {
         auth: {
@@ -118,8 +118,27 @@ Below is the total set of configurable options that are supported currently in t
 Before, the MSAL.js library was taking multiple request parameters in the login and acquireToken APIs which resulted in long list of parameters, many of which were optional and causing a confusing experience for setting the right parameters.  
 
 * MSAL.js 1.0.0-preview provides a **Request object** with a clean interface and typed parameters to help you create authentication requests with the required settings. Now you can pass one parameter- the request object, to the login and acquireToken calls.
-
+   
 * Additionally, the Request object also surfaces optional attributes (that were previously nested under extraQueryParameters) needed in certain advanced scenarios, such as prompt.
+
+```javascript
+        export type QPDict = {[key: string]: string};
+
+        // Request type
+	export type AuthenticationParameters = {
+        scopes?: Array<string>;
+        extraScopesToConsent?: Array<string>;
+        prompt?: string;
+        extraQueryParameters?: QPDict;
+        claimsRequest?: null;
+        authority?: string;
+        correlationId?: string;
+        account?: Account;
+        sid?: string;
+        loginHint?: string;
+    };
+```
+
 
 Before MSAL.js returned the token or error in callbacks based on the success or failure of a request.  
 
@@ -159,7 +178,7 @@ myMSALObj.loginPopup(graphScopes).then(function (idToken) {
 
 **Using new API (>= 1.0.0-preview)**
 
-```js  
+```javascript
 let loginRequest = {
     scopes: ["user.read", "user.write"],
     prompt: “select_account”,
@@ -182,7 +201,7 @@ myMSALObj.loginPopup(loginRequest).then(function (loginResponse) {
 
 The MSAL SDKs have supported the notion of authenticating multiple user accounts. To align with this model, MSAL.js 1.0.0-preview replaces the User object with **Account object**. The object will surface the information about the authenticated user account.
 
-```js
+```javascript
 // Account Class
 export class Account {
 
@@ -199,7 +218,7 @@ export class Account {
 #### Example usage:
 
 **Before (<= 0.2.4)**
-```js
+```javascript
 //after user account is authenticated by calling login methods
 const user = myMSALObj.getUser();
 console.log(user.displayableId);
@@ -208,7 +227,7 @@ console.log(user.userIdentifier);
 
 **Using new API (>= 1.0.0-preview)**
 
-```js
+```javascript
 //after user account is authenticated by calling login methods
 const account = myMSALObj.getAccount();
 console.log(account.userName);
@@ -221,7 +240,7 @@ To make error handling simpler and more flexible, MSAL.js 1.0.0-preview introduc
 
 **Error object**
 
-```js                                
+```javascript                                
 export class AuthError extends Error {
     // This is a short code describing the error
     errorCode: string;
