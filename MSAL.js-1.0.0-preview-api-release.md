@@ -9,13 +9,13 @@ This public preview will be a major version bump and contains breaking changes i
 
 Here is an overview of the changes in version **1.0.0-preview** and the code changes required to update your app from MSAL.js v0.2.4 to MSAL.js v1.0.0-preview.
 
-### Install MSAL.js 1.0.0-preview
+### Install MSAL.js 1.0.0-preview.1
 
 You can download and install MSAL.js 1.0.0-preview from NPM as follows:
 
 **NPM:**
 
-`npm install --save msal@1.0.0-preview`
+`npm install --save msal@1.0.0-preview.1`
 
 ### Configuration of MSAL.js
 
