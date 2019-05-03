@@ -60,7 +60,8 @@ You can get the values for login_hint and domain_hint by reading the claims retu
 
 Read this [document](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-implicit-grant-flow) for more information on the values for login_hint and domain_hint.
 
-> Note that you cannot pass SID and login_hint at the same time.
+> Note:
+> SID is mutually exclusive from login_hint and domain_hint. You cannot pass a combination of SID with login_hint and/or domain_hint at the same time. This will result in errors from the Azure AD server.
 
 #### SSO to an app without MSAL.js login
 

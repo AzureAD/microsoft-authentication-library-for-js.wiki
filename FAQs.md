@@ -44,11 +44,17 @@ Refer [Using-msal.js-with-Internet-Explorer](Using-msal.js-with-Internet-Explore
 
 ## Q3. How to renew tokens with MSAL.js
 
-MSAL.js provides the `acquireTokenSilent` method which handles token renewal by making silent token requests without prompting user. The method first looks for a valid cached token in the browser storage. If it does not find one, the library makes the silent request to AAD and if there is an active user session a fresh token is returned. Therefore, in your app you should call `acquireTokenSilent` before making an API call to get the valid token.
+MSAL.js provides the `acquireTokenSilent` method which handles token renewal by making silent token requests without prompting the user. The method first looks for a valid cached token in the browser storage. If it does not find one, the library makes the silent request to Azure AD and if there is an active user session (determined by a cookie set in browser on the Azure AD domain), a fresh token is returned. The library does not automatically invoke the `acquireTokenSilent` method. It is recommended that you call `acquireTokenSilent` in your app before making an API call to get the valid token.
 
-Certain events such as an expired user session with AAD or a password change, etc. will require user interaction and cause the silent request to fail. In this case, you will need to call one of the interactive acquire token methods.(acquireTokenPopup or acquireTokenRedirect).
+In certain cases, the `acquireTokenSilent` method's attempt to get the token silently fails. Some examples of this are when there is an expired user session with Azure AD or a password change by the user, etc. which requires user interaction. When the `acquireTokenSilent` fails, you will need to call one of the interactive acquire token methods.(`acquireTokenPopup` or `acquireTokenRedirect`).
 
-## Q4. What browsers is MSAL.js supported on?
+The tokens returned by Azure AD have a default lifetime of 1 hour. However, as long as the user is active on your application and a valid Azure AD session exists in the browser, the acquireTokenSilent method can be used to renew tokens. The Azure AD session is valid for 24 hours and can be extended by the user by choosing "Keep me signed in" at sign-in time. For more details, read the [token and session lifetimes](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-configurable-token-lifetimes) document.
+
+## Q4. How to get single sign-on in my application with MSAL.js
+
+Please read [Single sign-on](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Sso) page for the different scenarios in which MSAL.js enables single sign-on.
+
+## Q5. What browsers is MSAL.js supported on?
 
 MSAL.js has been tested with the following browsers:
 
@@ -59,7 +65,7 @@ There are certain known issues and mitigations documented for Safari, IE and Edg
 * [Known issues on IE and Edge](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Known-issues-on-IE-and-Edge-Browser)
 * [Known issue on Safari](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Known-issue-on-Safari)
 
-## Q5. How to avoid page reloads when acquiring and renewing tokens silently?
+## Q6. How to avoid page reloads when acquiring and renewing tokens silently?
 
 MSAL.js uses hidden iframes to acquire and renew tokens silently in the background. Azure AD returns the token back to the registered `redirect_uri` specified in the token request(by default this is the app's root page). Since the response is a 302, it results in the HTML corresponding to the `redirect_uri` getting loaded in the iframe. Usually the app's redirect_uri is the root page and this causes it to reload.
 
@@ -184,15 +190,15 @@ To avoid the entire app reloading again or other errors caused due to this, plea
     }
     ```
 
-## Q6. I get this error "Refused to display ... in a frame because it set 'X-Frame-Options' to 'DENY'.
+## Q7. I get this error "Refused to display ... in a frame because it set 'X-Frame-Options' to 'DENY'.
 
 The root cause for this is same as [Q5](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q5-how-to-avoid-page-reloads-when-acquiring-and-renewing-tokens-silently). Please try one of the solutions suggested in the answer.
 
-## Q7. MSAL goes into infinite loop when renewing token and creates nested iframes.
+## Q8. MSAL goes into infinite loop when renewing token and creates nested iframes.
 
 The root cause for this is same as [Q5](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q5-how-to-avoid-page-reloads-when-acquiring-and-renewing-tokens-silently). Please try one of the solutions suggested in the answer.
 
-## Q8. AADSTS50058: A silent sign-in request was sent but no user is signed in.
+## Q9. AADSTS50058: A silent sign-in request was sent but no user is signed in.
 
 **Cause**: This error can occur when MSAL.js sends a silent request(`acquireTokenSilent`) to Azure AD to get a new access_token or id_token but there is no valid authentication cookie representing a user session sent along with the request. As a result, Azure AD cannot identify the user and returns the above error. One of the following might be the reason for the cookie not being present:
 
