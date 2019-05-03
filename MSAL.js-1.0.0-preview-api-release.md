@@ -24,7 +24,7 @@ In MSAL.js 1.0.0-preview, we introduce a **Configuration object** that provides 
 * The UserAgentApplication constructor takes a configuration object during initialization.
 Instead of passing the configuration as separate parameters, you can now pass a single config object.
 
-* For authentication methods with redirect flows (`loginRedirect` and `acquireTokenRedirect`), you will need to  explicitly register success and error callbacks through `handleRedirectCallbacks()` method. This is needed since redirect flows do not return promises as the popup methods do.
+* For authentication methods with redirect flows (`loginRedirect` and `acquireTokenRedirect`), you will need to  explicitly register a callback through the `handleRedirectCallback()` method. This is needed since redirect flows do not return promises as the popup methods do.
 
 #### Example usage:
 
@@ -61,10 +61,13 @@ const myMSALObj = new UserAgentApplication(
     // create UserAgentApplication instance
     const myMSALObj = new UserAgentApplication(config);
 
+    // create callback for redirect function
+    let authCallback = function (error, response) {
+        // handle error or response
+    }
+
     // register redirect call backs for Success and Error
-    myMSALObj.handleRedirectCallbacks(
-        acquireTokenRedirectCallBack, acquireTokenErrorRedirectCallBack
-    );
+    myMSALObj.handleRedirectCallback(authCallBack);
 ```
 
 #### Configuration Options
@@ -81,7 +84,6 @@ Below is the total set of configurable options that are supported currently in t
         validateAuthority?: boolean;
         redirectUri?: string | (() => string);
         postLogoutRedirectUri?: string | (() => string);
-        state?: string;
         navigateToLoginRequestUrl?: boolean;
     };
 
@@ -96,6 +98,7 @@ Below is the total set of configurable options that are supported currently in t
         logger?: Logger;
         loadFrameTimeout?: number;
         tokenRenewalOffsetSeconds?: number;
+        navigateFrameWait?: number;
     };
 
     // Developer App Environment Support
@@ -122,16 +125,17 @@ Before, the MSAL.js library was taking multiple request parameters in the login 
 * Additionally, the Request object also surfaces optional attributes (that were previously nested under extraQueryParameters) needed in certain advanced scenarios, such as prompt.
 
 ```javascript
-        export type QPDict = {[key: string]: string};
+    export type QPDict = {[key: string]: string};
 
-        // Request type
-	export type AuthenticationParameters = {
+    // Request type
+    export type AuthenticationParameters = {
         scopes?: Array<string>;
         extraScopesToConsent?: Array<string>;
         prompt?: string;
         extraQueryParameters?: QPDict;
-        claimsRequest?: null;
+        claimsRequest?: string;
         authority?: string;
+        state?: string;
         correlationId?: string;
         account?: Account;
         sid?: string;
@@ -147,15 +151,15 @@ Below are the **response attributes** available in the response object:
 
     ```javascript
     	export type AuthResponse = {
-    		uniqueId: string;
-    		tenantId: string;
-    		tokenType: string;
-    		idToken: IdToken;
-    		accessToken: string;
-    		scopes: Array<string>;
-    		expiresOn: Date;
-    		account: Account;
-    		accountState: string;
+            uniqueId: string;
+    	    tenantId: string;
+    	    tokenType: string;
+    	    idToken: IdToken;
+            accessToken: string;
+    	    scopes: Array<string>;
+    	    expiresOn: Date;
+    	    account: Account;
+    	    accountState: string;
         };
     ```
 
@@ -170,8 +174,8 @@ myMSALObj.loginPopup(graphScopes).then(function (idToken) {
     //Login Success
     myMSALObj.acquireTokenSilent(graphScopes).then(function (accessToken) {
         //AcquireTokenSilent Success
-        }
-    }).catch(function (error) {
+    });
+}, function (error) {
     //handle error
 });
 ```
@@ -189,11 +193,11 @@ let accessTokenRequest = {
 }
 
 myMSALObj.loginPopup(loginRequest).then(function (loginResponse) {               
-    myMSALObj.acquireTokenSilent(accessTokenRequest).then(function (accessTokenResponse) {
-        const token = accessTokenResponse.accessToken
-    }
-).catch(function (error) {  
-        //handle error
+    return myMSALObj.acquireTokenSilent(accessTokenRequest);
+}).then(function (accessTokenResponse) {
+    const token = accessTokenResponse.accessToken;
+}).catch(function (error) {  
+    //handle error
 });
 ```
 
@@ -269,8 +273,7 @@ The following error types are available:
 
 * *InteractionRequiredAuthError:* Error class extending ServerError to represent server errors which require an interactive call. This is thrown by `acquireTokenSilent` if the user is required to interact with the server to provide credentials or consent for authentication/authorization. Error codes include "interaction_required", "login_required", "consent_required".
 
-
-For simpler error handling in authentication flows with redirect methods (loginRedirect, acquireTokenRedirect), MSAL.js 1.0.0-preview allows you to register the success and failure callbacks to be called after the redirect. As shown in configuration, you will need to explicitly register these callbacks through `handleRedirectCallbacks()` method.
+For simpler error handling in authentication flows with redirect methods (loginRedirect, acquireTokenRedirect), MSAL.js 1.0.0-preview allows you to register a callback to be called after the redirect. As shown in configuration, you will need to explicitly register this callback through the `handleRedirectCallback()` method.
 
 The popup methods (loginPopup, acquireTokenPopup) return promises, so you can use the promise pattern (.then and .catch) to handle them.
 
@@ -307,7 +310,7 @@ myMSALObj.acquireTokenSilent(accessTokenRequest).then(function (accessTokenRespo
 }).catch( function (error) {
     // call acquireTokenPopup in case of acquireTokenSilent failure
     // due to consent or interaction required
-    if (error.InteractionRequiredAuthError) {
+    if (error.name === "InteractionRequiredAuthError") {
         myMSALObj.acquireTokenPopup(accessTokenRequest).then(
             function (accessTokenResponse) {
                 // call API
