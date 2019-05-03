@@ -143,13 +143,13 @@ function redirectResponseCallback(response) {
 
 
 function redirectErrorCallback(error) {
-    if (error.ClientConfigurationError) {
+    if (error.name === "ClientConfigurationError") {
         // Error with configuration, please check your parameters.
 
-    } else if (error instanceof ClientAuthError) {
+    } else if (error.name === "ClientAuthError") {
         // authentication could not be completed due to protocol error or browser error
 
-    } else if (error instanceof ServerError) {
+    } else if (error.name === "ServerError") {
         // server may be temporarily unavailable, or the request is invalid. Please check error returned and retry.
 
     } else {
