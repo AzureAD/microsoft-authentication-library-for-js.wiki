@@ -1,25 +1,25 @@
-# MSAL.js 1.0.0-preview with API changes released
+# MSAL.js 1.0.0 with API changes released
 
-We are excited to announce the preview release of API changes in the [core MSAL JavaScript](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-core) library! Based on feedback we received from all of you on the usability of the library, we made improvements and changes to the API surface. These changes are intended to improve the API in the following ways:
+We are excited to announce the release of API changes in the [core MSAL JavaScript](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-core) library! Based on feedback we received from all of you on the usability of the library, we made improvements and changes to the API surface. These changes are intended to improve the API in the following ways:
 
 * Make the API more modular, extensible and intuitive
 * Improve the consistency of the interface with MSAL SDKs on other platforms
 
-This public preview will be a major version bump and contains breaking changes in the API.
+This release will be a major version bump and contains breaking changes in the API.
 
-Here is an overview of the changes in version **1.0.0-preview** and the code changes required to update your app from MSAL.js v0.2.4 to MSAL.js v1.0.0-preview.
+Here is an overview of the changes in version **1.0.0** and the code changes required to update your app from MSAL.js v0.2.4 to MSAL.js v1.0.0.
 
-### Install latest MSAL.js 1.0.0-preview
+### Install latest MSAL.js 1.0.0
 
-You can download and install MSAL.js 1.0.0-preview from NPM as follows:
+You can download and install MSAL.js 1.0.0 from NPM as follows:
 
 **NPM:**
 
-`npm install --save msal@preview`
+`npm install --save msal`
 
 ### Configuration of MSAL.js
 
-In MSAL.js 1.0.0-preview, we introduce a **Configuration object** that provides a grouping of configurable options available for creating an instance of MSAL.js.
+In MSAL.js 1.0.0, we introduce a **Configuration object** that provides a grouping of configurable options available for creating an instance of MSAL.js.
 
 * The UserAgentApplication constructor takes a configuration object during initialization.
 Instead of passing the configuration as separate parameters, you can now pass a single config object.
@@ -32,11 +32,11 @@ Instead of passing the configuration as separate parameters, you can now pass a 
 
 ```javascript
 const myMSALObj = new UserAgentApplication(
-    applicationConfig.clientID, 
-    applicationConfig.authority, 
+    applicationConfig.clientID,
+    applicationConfig.authority,
     acquireTokenRedirectCallBack,
-    { 
-        storeAuthStateInCookie: true, 
+    {
+        storeAuthStateInCookie: true,
         cacheLocation: "localStorage",
         redirectUri: "https://myapp.com"
     }
@@ -44,7 +44,7 @@ const myMSALObj = new UserAgentApplication(
 
 ```
 
-**Using new API (>= 1.0.0-preview)**
+**Using new API (>= 1.0.0)**
 ```javascript
     // Configuration object constructed
     const config = {
@@ -120,8 +120,8 @@ Below is the total set of configurable options that are supported currently in t
 
 Before, the MSAL.js library was taking multiple request parameters in the login and acquireToken APIs which resulted in long list of parameters, many of which were optional and causing a confusing experience for setting the right parameters.  
 
-* MSAL.js 1.0.0-preview provides a **Request object** with a clean interface and typed parameters to help you create authentication requests with the required settings. Now you can pass one parameter- the request object, to the login and acquireToken calls.
-   
+* MSAL.js 1.0.0 provides a **Request object** with a clean interface and typed parameters to help you create authentication requests with the required settings. Now you can pass one parameter- the request object, to the login and acquireToken calls.
+
 * Additionally, the Request object also surfaces optional attributes (that were previously nested under extraQueryParameters) needed in certain advanced scenarios, such as prompt.
 
 ```javascript
@@ -146,7 +146,7 @@ Before, the MSAL.js library was taking multiple request parameters in the login 
 
 Before MSAL.js returned the token or error in callbacks based on the success or failure of a request.  
 
-* To make it easier to handle application flow outcomes in code, we have introduced a **Response object** in MSAL.js 1.0.0-preview. It encapsulates the tokens returned in the success callbacks of login and acquireToken methods as well as aggregated consented scopes and additional useful attributes of the token such as token expiration, authenticated account, etc.
+* To make it easier to handle application flow outcomes in code, we have introduced a **Response object** in MSAL.js 1.0.0. It encapsulates the tokens returned in the success callbacks of login and acquireToken methods as well as aggregated consented scopes and additional useful attributes of the token such as token expiration, authenticated account, etc.
 Below are the **response attributes** available in the response object:
 
     ```javascript
@@ -180,7 +180,7 @@ myMSALObj.loginPopup(graphScopes).then(function (idToken) {
 });
 ```
 
-**Using new API (>= 1.0.0-preview)**
+**Using new API (>= 1.0.0)**
 
 ```javascript
 let loginRequest = {
@@ -203,7 +203,7 @@ myMSALObj.loginPopup(loginRequest).then(function (loginResponse) {
 
 ### Accounts instead of User
 
-The MSAL SDKs have supported the notion of authenticating multiple user accounts. To align with this model, MSAL.js 1.0.0-preview replaces the User object with **Account object**. The object will surface the information about the authenticated user account.
+The MSAL SDKs have supported the notion of authenticating multiple user accounts. To align with this model, MSAL.js 1.0.0 replaces the User object with **Account object**. The object will surface the information about the authenticated user account.
 
 ```javascript
 // Account Class
@@ -229,7 +229,7 @@ console.log(user.displayableId);
 console.log(user.userIdentifier);
 ```
 
-**Using new API (>= 1.0.0-preview)**
+**Using new API (>= 1.0.0)**
 
 ```javascript
 //after user account is authenticated by calling login methods
@@ -240,7 +240,7 @@ console.log(account.accountIdentifier);
 
 ### Error Handling in MSAL.js
 
-To make error handling simpler and more flexible, MSAL.js 1.0.0-preview introduces **Error objects** that abstract and classify the different types of errors and provide an interface for specific details of the errors such as error messages to handle them appropriately.
+To make error handling simpler and more flexible, MSAL.js 1.0.0 introduces **Error objects** that abstract and classify the different types of errors and provide an interface for specific details of the errors such as error messages to handle them appropriately.
 
 **Error object**
 
@@ -273,7 +273,7 @@ The following error types are available:
 
 * *InteractionRequiredAuthError:* Error class extending ServerError to represent server errors which require an interactive call. This is thrown by `acquireTokenSilent` if the user is required to interact with the server to provide credentials or consent for authentication/authorization. Error codes include "interaction_required", "login_required", "consent_required".
 
-For simpler error handling in authentication flows with redirect methods (loginRedirect, acquireTokenRedirect), MSAL.js 1.0.0-preview allows you to register a callback to be called after the redirect. As shown in configuration, you will need to explicitly register this callback through the `handleRedirectCallback()` method.
+For simpler error handling in authentication flows with redirect methods (loginRedirect, acquireTokenRedirect), MSAL.js 1.0.0 allows you to register a callback to be called after the redirect. As shown in configuration, you will need to explicitly register this callback through the `handleRedirectCallback()` method.
 
 The popup methods (loginPopup, acquireTokenPopup) return promises, so you can use the promise pattern (.then and .catch) to handle them.
 
@@ -301,7 +301,7 @@ myMSALObj.acquireTokenSilent(applicationConfig.graphScopes).then(function (acces
 });
 ```
 
-**Using new API (>= 1.0.0-preview)**
+**Using new API (>= 1.0.0)**
 
 ```javascript
 // Request for Access Token

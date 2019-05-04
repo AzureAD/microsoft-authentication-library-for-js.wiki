@@ -24,7 +24,7 @@
 
 ### News
 - [Roadmap](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki#Roadmap)
-- [MSAL.js 1.0.0-preview release](MSAL.js-1.0.0-preview-api-release)
+- [MSAL.js 1.0.0 release](MSAL.js-1.0.0-api-release)
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki#Releases)
 
 ### Other resources
