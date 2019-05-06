@@ -210,3 +210,54 @@ The root cause for this is same as [Q5](https://github.com/AzureAD/microsoft-aut
 
 * **3rd Party Cookies Blocked**: If the 3rd party cookies are blocked by the browser, then cookies will not be sent along in the token request.  
 **Solution:** User (or admin) needs to allow the 3rd party cookies for MSAL.JS silent request to work as expected.
+
+## Q10. How to pass custom state parameter value in MSAL.js authentication request? For example: When you want to pass the page the user is on or custom info to your redirect uri.
+
+The state parameter as defined by OAuth 2.0 is a value included in the request that will also be returned in the token response typically used for preventing cross-site request forgery attacks. By default, MSAL.js passes a randomly generated unique value for this purpose in the authentication requests.
+
+This parameter can also be used to encode information of the app's state before redirect. You can pass the user's state in the app, such as the page or view they were on as input to this parameter.
+The MSAL.js library allows you to pass your custom state as `state` parameter in the Request object.
+
+```javascript
+// Request type
+export type AuthenticationParameters = {
+    scopes?: Array<string>;
+    extraScopesToConsent?: Array<string>;
+    prompt?: string;
+    extraQueryParameters?: QPDict;
+    claimsRequest?: string;
+    authority?: string;
+    state?: string;
+    correlationId?: string;
+    account?: Account;
+    sid?: string;
+    loginHint?: string;
+};
+```
+
+For example:
+
+```javascript
+let loginRequest = {
+    scopes: ["user.read", "user.write"],
+    state: “page_url”
+}
+
+myMSALObj.loginPopup(loginRequest);
+```
+
+The passed in state is appended to the unique guid set by MSAL.js when sending the request. When the response is returned, MSAL.js checks for a state match and then returns the custom passed in state in the Response object as `accountState`.
+
+```javascript
+export type AuthResponse = {
+    uniqueId: string;
+    tenantId: string;
+    tokenType: string;
+    idToken: IdToken;
+    accessToken: string;
+    scopes: Array<string>;
+    expiresOn: Date;
+    account: Account;
+    accountState: string;
+};
+```
