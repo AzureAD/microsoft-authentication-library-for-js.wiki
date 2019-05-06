@@ -52,7 +52,7 @@ The tokens returned by Azure AD have a default lifetime of 1 hour. However, as l
 
 ## Q4. How to get single sign-on in my application with MSAL.js
 
-Please read [Single sign-on](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Sso) page for the different scenarios in which MSAL.js enables single sign-on.
+Please read [Single sign-on](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-js-sso) page for the different scenarios in which MSAL.js enables single sign-on.
 
 ## Q5. What browsers is MSAL.js supported on?
 
