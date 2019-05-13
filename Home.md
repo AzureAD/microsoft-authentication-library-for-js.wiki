@@ -16,16 +16,22 @@ The identity management services that the library interacts with are Microsoft [
 
 1. Track announcements of new features, releases and upcoming changes in MSAL JS under **News** and the [Roadmap](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases) below.
 
+
 ## Roadmap
+First and foremeost we want to listen to our users, and work on the things that are the highest leverage for the most people. We strive to be able communicate openly and regularly about what we are working on and what we are prioritizing. Getting to a high level of detail and accuracy on our roadmap will be a work in progress. Hearing your feedback, challenges, and requests will absolutley factor into the work we do.
 
-Status | Release | Main features
-------| ------- | ---------
-In Progress | MSAL.js 1.0.0 |  Improvements and fixes to the core MSAL.js library to target GA release.
-*(Upcoming)* | *MSAL Angular TBD* | Improvements and feature enhancements for MSAL Angular wrapper based on preview feedback. Please refer to list of [known issues and requests](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues?q=is%3Aopen+is%3Aissue+label%3Aangular).
-*(Upcoming)* | MSAL.js version TBD |  Enhancements to usage of MSAL.js with Azure AD B2C. Please refer to list of [known issues and requests](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues?q=is%3Aopen+is%3Aissue+label%3AB2C).
-
+Timeline | Status | Release | Main features
+------ | ------| ------- | ---------
+May-Jun 2019| In Progress | MSAL.js 1.0.x |  Post GA release we are focussing on addressing any bugs or feedback we hear. Improving tests.
+Jun 2019 | Planning | MSAL.js 1.1.0 | Add support for telemetry, conditional access, sovereign clouds, and other GA fast follow features.
+July-Sep 2019 | Not Started |  MSAL Angular 1.0.0 | Brining MSAL-Angular up to date with msal core 1.0.0 and ready to GA. Improvements and feature enhancements for MSAL Angular wrapper based on preview feedback. Please refer to list of [known issues and requests](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues?q=is%3Aopen+is%3Aissue+label%3Aangular).
+TBD | Not Started | MSAL.js B2C Enhancements |  Enhancements to usage of MSAL.js with Azure AD B2C. Please refer to list of [known issues and requests](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues?q=is%3Aopen+is%3Aissue+label%3AB2C).
+TBD | Not Started | MSAL Node.js Preview | Preview version of a server side authentication library for node.js.  Support of Oauth2 auth-code and device-code flow.
+TBD | Not Started | MSAL React Preview | Preview version of a client side library for adding authentication to React applications.
 
 ## Releases
+
+*Expect us to detail our major and minor releases moving forward, while leaving out our patch releases.  Patch release notes can be found in our changelog.*
 
 Date | Release | Announcement | Main features
 ------| ------- | ---------| ---------
