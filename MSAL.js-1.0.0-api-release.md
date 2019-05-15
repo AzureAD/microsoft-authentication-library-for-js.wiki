@@ -149,19 +149,19 @@ Before MSAL.js returned the token or error in callbacks based on the success or 
 * To make it easier to handle application flow outcomes in code, we have introduced a **Response object** in MSAL.js 1.0.0. It encapsulates the tokens returned in the success callbacks of login and acquireToken methods as well as aggregated consented scopes and additional useful attributes of the token such as token expiration, authenticated account, etc.
 Below are the **response attributes** available in the response object:
 
-    ```javascript
-    	export type AuthResponse = {
-            uniqueId: string;
-    	    tenantId: string;
-    	    tokenType: string;
-    	    idToken: IdToken;
-            accessToken: string;
-    	    scopes: Array<string>;
-    	    expiresOn: Date;
-    	    account: Account;
-    	    accountState: string;
-        };
-    ```
+```javascript
+export type AuthResponse = {
+    uniqueId: string;
+    tenantId: string;
+    tokenType: string;
+    idToken: IdToken;
+    accessToken: string;
+    scopes: Array<string>;
+    expiresOn: Date;
+    account: Account;
+    accountState: string;
+};
+```
 
 #### Example usage:
 
