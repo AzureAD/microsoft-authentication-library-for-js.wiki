@@ -1,37 +1,44 @@
-Welcome to the Microsoft Authentication Library For JavaScript wiki!
+The MSAL.JS library for JavaScript is a token based authentication library for Single Page Applications. MSAL.JS enables you to acquire token from [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/) to authenticate users and access Microsoft APIs such as [Microsoft Graph](https://developer.microsoft.com/en-us/graph) or any API registered with Azure AD. MSAL.JS authenticate users with work or school accounts in Azure AD(AAD), Microsoft personal accounts (MSA) and accounts with social identity providers like Facebook, Google, Micosoft Accounts, etc. through [Azure AD B2C](https://docs.microsoft.com/en-us/azure/active-directory-b2c/active-directory-b2c-overview#identity-providers).service. 
 
-The MSAL library for JavaScript enables browser-based client-side Single Page Applications to authenticate users with work or school accounts in Azure Active Directory (AAD), personal Microsoft accounts (MSA) through Azure AD service as well as accounts in social identity providers like Facebook, Google, Micosoft Accounts, etc. through Azure AD B2C service. It also enables your app to get tokens to access Microsoft APIs such as [Microsoft Graph](https://developer.microsoft.com/en-us/graph) and any API registered with Azure AD.
+* [Getting started with MSAL.js ](#getting-started-with-msaljs)
+* [Implicit grant](#implicit-flow)
+* [Advanced topics](#advanced-topics)
+* [Roadmap](#roadmap)
+* [Release](#release)
+* [Samples](#samples)
+* [FAQ](#faq)
 
-The identity management services that the library interacts with are Microsoft [Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/) and Microsoft [Azure AD B2C](https://docs.microsoft.com/en-us/azure/active-directory-b2c/active-directory-b2c-overview#identity-providers).
 
-## Overview
+## Getting started with MSAL.js 
+1. Understand [Single Page Application scenarios](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-spa-overview)
+1. Pre-requisite: you need to [Register your app with Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
+1. Acquiring Tokens to [access Web APIs](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-spa-acquire-token )
 
-1. **Pre-requisite**: Before using MSAL JS you will have to [Register your app with Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app).
 
-1. Learn about the [scenario](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-spa-overview) where MSAL.js is used and the basic steps to integrate MSAL.js in [MSAL Basics](MSAL-basics).
+## Implicit Flow
+To sign-in users and acquire an access token, MSAL.JS follows [Implicit Grant](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-implicit-grant-flow) Oauth flow.
 
-1. Refer [FAQS](FAQs) for common issues and known bugs.
+## Advanced topics
+* How to enable [logging](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-logging#logging-in-msaljs)
+* How to implement [error handling](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-handling-exceptions#javascript-errors)
+* Implement [Single Sign On](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-js-sso) in your Single Page Application
 
-1. Follow the **Advanced Topics** for building robust enterprise ready applications.
-
-1. Track announcements of new features, releases and upcoming changes in MSAL JS under **News** and the [Roadmap](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases) below.
 
 
 ## Roadmap
-First and foremeost we want to listen to our users, and work on the things that are the highest leverage for the most people. We strive to be able communicate openly and regularly about what we are working on and what we are prioritizing. Getting to a high level of detail and accuracy on our roadmap will be a work in progress. Hearing your feedback, challenges, and requests will absolutley factor into the work we do.
-
 Timeline | Status | Release | Main features
 ------ | ------| ------- | ---------
-May-Jun 2019| In Progress | MSAL.js 1.0.x |  Post GA release we are focussing on addressing any bugs or feedback we hear. Improving tests.
-Jun 2019 | In Progress| MSAL.js 1.1.0 | Add support for telemetry, conditional access, sovereign clouds, and other GA fast follow features.
-July-Sep 2019 | Planning |  MSAL Angular 1.0.0 | Brining MSAL-Angular up to date with msal core 1.0.0 and ready to GA. Improvements and feature enhancements for MSAL Angular wrapper based on preview feedback. Please refer to list of [known issues and requests](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues?q=is%3Aopen+is%3Aissue+label%3Aangular).
+Jul-Sep 2019 | In Progress| MSAL.js 1.1.0 | Add support for telemetry, conditional access and sovereign clouds. 
+Jul-Sep 2019 | In Progress| MSAL.js 1.1.X| Authentication support for nested iframes 
+Jul-Sep 2019 | In Progress| MSAL.js 1.1.X| Integration / Unit testing improvements 
+Oct-Dec 2019 | Planning |  MSAL Angular 1.0.0 | Brining MSAL-Angular up to date with msal core 1.0.0 and ready to GA. Improvements and feature enhancements for MSAL Angular wrapper based on preview feedback. Please refer to list of [known issues and requests](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues?q=is%3Aopen+is%3Aissue+label%3Aangular). 
 TBD | Not Started | MSAL.js B2C Enhancements |  Enhancements to usage of MSAL.js with Azure AD B2C. Please refer to list of [known issues and requests](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues?q=is%3Aopen+is%3Aissue+label%3AB2C).
 TBD | Not Started | MSAL Node.js Preview | Preview version of a server side authentication library for node.js.  Support of Oauth2 auth-code and device-code flow.
 TBD | Not Started | MSAL React Preview | Preview version of a client side library for adding authentication to React applications.
 
 ## Releases
 
-*Expect us to detail our major and minor releases moving forward, while leaving out our patch releases.  Patch release notes can be found in our changelog.*
+*Expect us to detail our major and minor releases moving forward, while leaving out our patch releases.  Patch release notes can be found in our change log.*
 
 Date | Release | Announcement | Main features
 ------| ------- | ---------| ---------
@@ -41,3 +48,19 @@ September 11th 2018 | MSAL.js 0.2.3 | [Release notes](https://github.com/AzureAD
 September 10th 2018 | MSAL Angular 0.1.2 | [Readme](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angular) | Preview version of wrapper library for Angular (4.3 to 5) framework.
 August 14th 2018 | MSAL AngularJS 0.1.1 | [Readme](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angularjs) | Preview version of wrapper library for AngularJS framework.
 Previous releases | MSAL.js 0.1.0 - 0.2.2 | [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases) | |
+
+## Samples
+
+* [MSAL JS quickstart sample (calling MS Graph API)](https://github.com/Azure-Samples/active-directory-javascript-graphapi-v2 )
+
+* [MSAL JS sample calling a web API](https://github.com/Azure-Samples/active-directory-javascript-singlepageapp-dotnet-webapi-v2 )
+
+* [MSAL JS sample for B2C](https://github.com/Azure-Samples/active-directory-b2c-javascript-msal-singlepageapp )
+
+* [MSAL Angular 4.3+ sample](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angular/samples/MSALAngularDemoApp )
+
+* [MSAL AngularJS (1.7) sample](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angularjs/samples/MsalAngularjsDemoApp )
+
+## [FAQ](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs)
+* Learn about [ADAL v/s MSAL](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q1-adal-vs-msal)
+* How to [renew tokens in MSAL.JS](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q3-how-to-renew-tokens-with-msaljs)?
