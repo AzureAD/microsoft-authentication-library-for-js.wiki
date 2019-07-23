@@ -87,18 +87,19 @@ Below is the total set of configurable options that are supported currently in t
         navigateToLoginRequestUrl?: boolean;
     };
 
-    // Cache Support
     export type CacheOptions = {
         cacheLocation?: CacheLocation;
         storeAuthStateInCookie?: boolean;
     };
 
     // Library support
+    // note: Telemetry is not yet instrumented, will be a part of future release
     export type SystemOptions = {
         logger?: Logger;
         loadFrameTimeout?: number;
         tokenRenewalOffsetSeconds?: number;
         navigateFrameWait?: number;
+        telemetry?: TelemetryOptions
     };
 
     // Developer App Environment Support
@@ -132,7 +133,7 @@ Before, the MSAL.js library was taking multiple request parameters in the login 
         scopes?: Array<string>;
         extraScopesToConsent?: Array<string>;
         prompt?: string;
-        extraQueryParameters?: QPDict;
+        extraQueryParameters?: StringDict;
         claimsRequest?: string;
         authority?: string;
         state?: string;
@@ -140,7 +141,8 @@ Before, the MSAL.js library was taking multiple request parameters in the login 
         account?: Account;
         sid?: string;
         loginHint?: string;
-    };
+        forceRefresh?: boolean;
+     };
 ```
 
 
@@ -155,6 +157,7 @@ export type AuthResponse = {
     tenantId: string;
     tokenType: string;
     idToken: IdToken;
+    idTokenClaims: StringDict;
     accessToken: string;
     scopes: Array<string>;
     expiresOn: Date;
@@ -213,7 +216,9 @@ export class Account {
     homeAccountIdentifier: string;
     userName: string;
     name: string;
-    idToken: Object;
+    // will be deprecated soon
+    idToken: StringDict;
+    idTokenClaims: StringDict;
     sid: string;
     environment: string;
 }
