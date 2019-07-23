@@ -8,7 +8,7 @@ We are excited to announce MSAL JS 1.1.0 release, an incremental update making i
 - [Release Issue](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL/_edit#release-issue)
 
 ## ID Token Claims
-In this release we deprecated the current parameter 'idToken' in the 'Account' class and have added a more developer friendly parameter called 'idTokenClaims'. For backward compatibility until 1.1.0 both the parameters are supported, since both the parameters are same. 
+In this release we have added a more developer friendly parameter called 'idTokenClaims' in place of 'idToken' in the 'Account' class. For backward compatibility until 1.1.0 both the parameters are supported, since both the parameters are same. 
 
 You can access the claims populated inside the IdToken using ‘idTokenClaims’ parameter. ‘idTokenClaims’ is introduced in the ‘AuthResponse’ to map the claims within a request-response cycle. This parameter is also added in the ‘Account’ object. 
 
