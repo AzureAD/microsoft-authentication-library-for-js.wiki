@@ -1,6 +1,6 @@
 # MSAL JS 1.1.1 released
 
-We are excited to announce MSAL JS 1.1.1 release, an incremental update to MSAL JS library making it even more easier to integrate with. 
+We are excited to announce MSAL JS 1.1.1 release, an incremental update to MSAL JS library with two minor features: forceRefresh and idTokenClaims.
 
 **Note:** We also fixed a regression in this release, introduced in 1.1.0. You should only use MSAL JS 1.1.1.
 
@@ -10,20 +10,33 @@ We are excited to announce MSAL JS 1.1.1 release, an incremental update to MSAL 
 - [Regression Fix](#regression-fix)
 - [Other Updates](#other-updates)
 ## ID Token Claims
-In this release we have added a more developer friendly parameter called 'idTokenClaims' in place of 'idToken' in the 'Account' class. For backward compatibility until 1.1.0 both the parameters are supported, since both the parameters are same. 
+In this release we added 'idTokenClaims' as a part of the 'Response' sent to the developer after the token acquisition, this would facilitate the developers to access the claims in a given idToken without opening up the token. The 'Account' class parameter 'idToken' is replaced by 'idTokenClaims' for nomenclature clarity. Existing parameter 'idToken' is still retained for backward compatibility until the next major release. 
 
-You can access the claims populated inside the IdToken using ‘idTokenClaims’ parameter. ‘idTokenClaims’ is introduced in the ‘AuthResponse’ to map the claims within a request-response cycle. This parameter is also added in the ‘Account’ object. 
+‘idTokenClaims’ is introduced in the ‘AuthResponse’ to map the claims within a request-response cycle. 
 
 **Important** 
 * As stated above, the ‘idToken’ parameter in ‘Account’ will be soon deprecated. Therefore, developers are encouraged to read the claims from Account.idTokenClaims
-* Current support for ‘idToken’ as an object in the ‘AuthResponse’ will be deprecated in the next major release. It will be replaced by  idToken:string which will be the raw idToken.
-
+* Current support for ‘idToken’ as an object in the ‘AuthResponse’ will be deprecated in the next major release. It will be replaced by idToken: string which will be the raw idToken.
 
 
 ```javascript
+// AuthResponse type
+export type AuthResponse = {
+    uniqueId: string;
+    tenantId: string;
+    tokenType: string;
+    idToken: IdToken;
+    idTokenClaims: StringDict;
+    accessToken: string;
+    scopes: Array<string>;
+    expiresOn: Date;
+    account: Account;
+    accountState: string;
+};
+
 // Account Class
 export class Account {
-accountIdentifier: string;
+    accountIdentifier: string;
     homeAccountIdentifier: string;
     userName: string;
     name: string;
@@ -37,28 +50,29 @@ accountIdentifier: string;
 ## Token Cache: Use `forceRefresh` to skip cache
 If you would like to skip a cached token and go to the server, please pass in the boolean forceRefresh into the AuthenticationParameters object used to make a login / token request.
 
-**WARNING:** `forceRefresh` should not be used by default, because of the performance impact on your application. Relying on the cache will give your users a better experience. Skipping cache should only be used in scenarios where you know the current cached data does not have up to date information. Example: Admin tool to add roles to a user that needs to get a new token with updated roles.
+**WARNING:** `forceRefresh` should not be used by default, because of the performance impact on your application. Relying on the cache will give your users a better experience. Skipping cache should only be used in scenarios where you know the currently cached data does not have up to date information.
+Example: Admin tool to add roles to a user that needs to get a new token with updated roles.
 
 ```javascript
-    // Request type
-    export type AuthenticationParameters = {
-        scopes?: Array<string>;
-        extraScopesToConsent?: Array<string>;
-        prompt?: string;
-        extraQueryParameters?: StringDict;
-        claimsRequest?: string;
-        authority?: string;
-        state?: string;
-        correlationId?: string;
-        account?: Account;
-        sid?: string;
-        loginHint?: string;
-        forceRefresh?: boolean;
-     };
+// Request type
+export type AuthenticationParameters = {
+    scopes?: Array<string>;
+    extraScopesToConsent?: Array<string>;
+    prompt?: string;
+    extraQueryParameters?: StringDict;
+    claimsRequest?: string;
+    authority?: string;
+    state?: string;
+    correlationId?: string;
+    account?: Account;
+    sid?: string;
+    loginHint?: string;
+    forceRefresh?: boolean;
+};
 ```
 
 ## Bug Fixes
- *  MSAL JS throws a server error for the below usecases with this fix:
+ *  MSAL JS throws a server error for the below use cases with this fix: [(#811)](https://github.com/AzureAD/microsoft-authentication-library-for-js/pull/811)
        *  When the user chooses not to grant consent; The Popup has an option to “Return to the application without granting consent”. 
        *  The user clicks “Back” when the multi-account selection tile appears in acquireTokenPopup();
 
