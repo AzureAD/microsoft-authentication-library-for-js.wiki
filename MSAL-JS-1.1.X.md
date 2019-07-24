@@ -10,10 +10,10 @@ We are excited to announce MSAL JS 1.1.1 release, an incremental update to MSAL 
 - [Regression Fix](#regression-fix)
 - [Other Updates](#other-updates)
 ## ID Token Claims
-**In this release we added**
-* The 'idTokenClaims' parameter as a part of the 'AuthResponse' sent to the developer after the token acquisition.
+**In this release**
+* The 'idTokenClaims' parameter is added to the 'AuthResponse' sent to the developer after the token acquisition.
 * The 'Account' class parameter 'idToken' is replaced by 'idTokenClaims' for nomenclature clarity. Existing parameter 'idToken' is still retained for backward compatibility until the next major release. 
-* This feature is added to facilitate the developers access the claims in a given idToken without opening up the token. 
+* This feature facilitates the developers to access the claims in a given idToken without opening up the token. 
 
 **Important** 
 * As stated above, the ‘idToken’ parameter in ‘Account’ will be soon deprecated. Therefore, developers are encouraged to read the claims from Account.idTokenClaims
