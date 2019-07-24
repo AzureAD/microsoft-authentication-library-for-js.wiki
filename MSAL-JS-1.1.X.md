@@ -1,12 +1,12 @@
-# MSAL JS 1.1.0 released
+# MSAL JS 1.1.1 released
 
-We are excited to announce MSAL JS 1.1.0 release, an incremental update making it even more easier to integrate with MSAL JS
+We are excited to announce MSAL JS 1.1.1 release, an incremental update to MSAL JS library making it even more easier to integrate with. We also fixed a regression in this release, introduced in 1.1.0. You should only use MSAL JS 1.1.1. 
 
-- [ID Token Claims](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL/_edit#id-token-claims)
-- [Token Cache: Use forceRefresh to skip cache](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL/_edit#token-cache-use-forcerefresh-to-skip-cache)
-- [Bug Fixes](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL/_edit#bug-fixes)
-- [Release Issue](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL/_edit#release-issue)
-
+- [ID Token Claims](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-1.1.0-released/_edit#id-token-claims)
+- [Token Cache: Use forceRefresh to skip cache](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-1.1.0-released/_edit#token-cache-use-forcerefresh-to-skip-cache)
+- [Bug Fixes](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-1.1.0-released/_edit#bug-fixes)
+- [Regression Fix](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-1.1.0-released/_edit#regression-fix)
+- [Other Updates](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-1.1.0-released/_edit#other-updates)
 ## ID Token Claims
 In this release we have added a more developer friendly parameter called 'idTokenClaims' in place of 'idToken' in the 'Account' class. For backward compatibility until 1.1.0 both the parameters are supported, since both the parameters are same. 
 
@@ -80,11 +80,13 @@ If you would like to skip a cached token and go to the server, please pass in th
  * Removed dependency on base64-js package due to incompatability with ES modules, removed unused encoding functions [(#826)](https://github.com/AzureAD/microsoft-authentication-library-for-js/pull/826)
 
  * Refactoring [(#792)](https://github.com/AzureAD/microsoft-authentication-library-for-js/pull/792)
- 
+
+## Regression Fix
+We had a regression in this release where developers couldn't set a custom `cacheLocation`. The 'cacheLocation` parameter was changed to an enum which wasn't exported. We have fixed this issue in [MSAL JS 1.1.1](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases/tag/v1.1.1), therefore you should use that only. 
+
 ## Other Updates
  * Fixed issues with [Angular](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angular/samples/MSALAngularDemoApp)and [Angular JS](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angularjs/samples/MsalAngularjsDemoApp) samples. [(#813)](https://github.com/AzureAD/microsoft-authentication-library-for-js/pull/813)
 
-## Release Issue
-We had a regression in this release where developers couldn't set a custom `cacheLocation`. The 'cacheLocation` parameter was changed to an enum which wasn't exported. We have fixed this issue in MSAL JS 1.1.1, therefore we recommend using MSAL JS 1.1.1. 
+
 
 
