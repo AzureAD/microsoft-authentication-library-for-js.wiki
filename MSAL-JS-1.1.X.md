@@ -84,10 +84,10 @@ If you would like to skip a cached token and go to the server, please pass in th
  * Refactoring [(#792)](https://github.com/AzureAD/microsoft-authentication-library-for-js/pull/792)
 
 ## Regression Fix
-We had a regression in this release where developers couldn't set a custom `cacheLocation`. The 'cacheLocation` parameter was changed to an enum which wasn't exported. We have fixed this issue in [MSAL JS 1.1.1](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases/tag/v1.1.1), therefore you should use that only. 
+We had a regression in MSAL.js 1.1.0 where developers couldn't set a custom `cacheLocation`. The 'cacheLocation` parameter was changed to an enum which wasn't exported. We have fixed this issue in [MSAL JS 1.1.1](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases/tag/v1.1.1), therefore you should use that only. 
 
 ## Other Updates
- * Fixed issues with [Angular](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angular/samples/MSALAngularDemoApp)and [Angular JS](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angularjs/samples/MsalAngularjsDemoApp) samples. [(#813)](https://github.com/AzureAD/microsoft-authentication-library-for-js/pull/813)
+ * Fixed issues with [Angular](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angular/samples/MSALAngularDemoApp) and [Angular JS](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angularjs/samples/MsalAngularjsDemoApp) samples. [(#813)](https://github.com/AzureAD/microsoft-authentication-library-for-js/pull/813)
 
 
 
