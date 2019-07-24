@@ -4,11 +4,11 @@ We are excited to announce MSAL JS 1.1.1 release, an incremental update to MSAL 
 
 **Note:** We also fixed a regression in this release, introduced in 1.1.0. You should only use MSAL JS 1.1.1.
 
-- [ID Token Claims](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-1.1.X/_edit#id-token-claims)
-- [Token Cache: Use forceRefresh to skip cache](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-1.1.X/_edit#token-cache-use-forcerefresh-to-skip-cache)
-- [Bug Fixes](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-1.1.X/_edit#bug-fixes)
-- [Regression Fix](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-1.1.X/_edit#regression-fix)
-- [Other Updates](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-1.1.X/_edit#other-updates)
+- [ID Token Claims](#id-token-claims)
+- [Token Cache: Use forceRefresh to skip cache](#token-cache-use-forcerefresh-to-skip-cache)
+- [Bug Fixes](#bug-fixes)
+- [Regression Fix](#regression-fix)
+- [Other Updates](#other-updates)
 ## ID Token Claims
 In this release we have added a more developer friendly parameter called 'idTokenClaims' in place of 'idToken' in the 'Account' class. For backward compatibility until 1.1.0 both the parameters are supported, since both the parameters are same. 
 
