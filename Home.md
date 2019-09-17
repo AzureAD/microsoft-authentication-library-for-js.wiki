@@ -58,9 +58,9 @@ Previous releases | MSAL.js 0.1.0 - 0.2.2 | [Releases](https://github.com/AzureA
 
 * [MSAL JS sample for B2C](https://github.com/Azure-Samples/active-directory-b2c-javascript-msal-singlepageapp )
 
-* [MSAL Angular 4.3+ sample](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angular/samples/MSALAngularDemoApp )
+* [MSAL Angular 4.3+ sample](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/samples/MSALAngularDemoApp)
 
-* [MSAL AngularJS (1.7) sample](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angularjs/samples/MsalAngularjsDemoApp )
+* [MSAL AngularJS (1.7) sample](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/samples/MsalAngularjsDemoApp)
 
 ## [FAQ](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs)
 * Learn about [ADAL v/s MSAL](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q1-adal-vs-msal)
