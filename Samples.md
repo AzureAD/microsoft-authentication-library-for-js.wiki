@@ -14,8 +14,12 @@ https://github.com/Azure-Samples/active-directory-javascript-singlepageapp-dotne
 
 **MSAL Angular 4.3+ sample**
 
-https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angular/samples/MSALAngularDemoApp
+https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/samples/MSALAngularDemoApp
 
 **MSAL AngularJS (1.7) sample**
 
-https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angularjs/samples/MsalAngularjsDemoApp
+https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/samples/MsalAngularjsDemoApp
+
+**React sample application with MSAL**
+
+https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/samples/react-sample-app
