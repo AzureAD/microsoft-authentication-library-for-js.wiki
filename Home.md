@@ -50,20 +50,6 @@ September 10th 2018 | MSAL Angular 0.1.2 | [Readme](https://github.com/AzureAD/m
 August 14th 2018 | MSAL AngularJS 0.1.1 | [Readme](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angularjs) | Preview version of wrapper library for AngularJS framework.
 Previous releases | MSAL.js 0.1.0 - 0.2.2 | [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases) | |
 
-## Samples
-
-* [MSAL JS quickstart sample (calling MS Graph API)](https://github.com/Azure-Samples/active-directory-javascript-graphapi-v2 )
-
-* [MSAL JS sample calling a web API](https://github.com/Azure-Samples/active-directory-javascript-singlepageapp-dotnet-webapi-v2 )
-
-* [MSAL JS sample for B2C](https://github.com/Azure-Samples/active-directory-b2c-javascript-msal-singlepageapp )
-
-* [MSAL JS sample for React](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/samples/react-sample-app)
-
-* [MSAL Angular 4.3+ sample](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/samples/MSALAngularDemoApp)
-
-* [MSAL AngularJS (1.7) sample](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/samples/MsalAngularjsDemoApp)
-
 ## [FAQ](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs)
 * Learn about [ADAL v/s MSAL](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q1-adal-vs-msal)
 * How to [renew tokens in MSAL.JS](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q3-how-to-renew-tokens-with-msaljs)?
