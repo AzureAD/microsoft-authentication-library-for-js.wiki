@@ -41,3 +41,6 @@ This new release `msal js`: `1.2.0-beta.0` will now enable the below popular web
 - Teams tabs in full browser scenarios
 - Office AddIns
 - Apps in any SPA embedded in iframes
+
+**Note:**
+CDN release for this beta will be made available early next week. Our CDN links are changing, we will have a blog post explaining the changes around the same time.
