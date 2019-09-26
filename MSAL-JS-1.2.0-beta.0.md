@@ -1,3 +1,4 @@
+# MSAL JS: 1.2.0-beta.0 release:
 As many of you increasingly write embedded SPA applications in iframes hosted by other applications (e.g: Sharepoint, Teams, Office and other platforms), it became imperative for MSAL.js to support this scenario.
 This release includes two features to unblock these scenarios:
 
