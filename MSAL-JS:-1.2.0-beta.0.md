@@ -1,5 +1,6 @@
 # MSAL JS: `1.2.0-beta.0` release:
 As many of you increasingly write embedded SPA applications in iframes hosted by other applications (e.g: Sharepoint, Teams, Office and other platforms), it became imperative for MSAL.js to support this scenario.
+
 This release includes support for authentication in applications embedded in iframes. Our solution also improves performance, which is especially visible for heavy SPAs which reload on redirect as we no longer run scripts on the service redirect.
 
 ## Previous vs Current release:
