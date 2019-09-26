@@ -7,7 +7,6 @@ This release includes support for authentication in applications embedded in ifr
 Previously `msal js` did not support `acquireTokenSilent()` inside any iframe by blocking token resolution when silent calls are made.
 - With this new release of `msal js`: `1.2.0-beta.0` you can now use `acquireTokenSilent()` when your app is embedded in an iframe.
 - The library also avoids reloading the entire page for silent/popup calls (in the hidden iframe or the popup window respectively) which results in improved performance and better user experience.
-- The library now supports multiple instances.
 
 ### Feature: Iframes Support and Performance enhacements
 
