@@ -38,6 +38,7 @@
 - [Contribution guidelines](Contribution-guidelines)
 
 ### News
+- [MSAL.js 1.2.0-beta.x release](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS:-1.2.0-beta.0)
 - [MSAL.js 1.1.X release](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-1.1.X)
 - [MSAL.js 1.0.0 release](MSAL.js-1.0.0-api-release)
 - [Roadmap](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki#Roadmap)
