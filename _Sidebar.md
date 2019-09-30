@@ -2,7 +2,6 @@
 - [Home](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki)
 - [Scenario](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-spa-overview)
 - [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
-- [Installation](MSAL-Installation)
 - [MSAL.js CDN URL and SRI hashes](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-CDN-URL-and-SRI-Hash)
 - [MSAL.js Basics](MSAL-basics)
 - [Using MSAL.js with B2C](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-b2c-overview)
