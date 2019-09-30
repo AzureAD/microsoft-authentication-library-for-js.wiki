@@ -1,4 +1,4 @@
-## Release CDN URLs and HRI Hash
+## Release CDN URLs and SRI Hash
 
 Version | CDN URL | SRI Hash
 --------------- | ------- | ---------------------------
