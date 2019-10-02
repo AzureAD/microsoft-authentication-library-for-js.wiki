@@ -21,7 +21,7 @@ Version | CDN URL | SRI Hash
 1.0.2 | https://alcdn.msauth.net/lib/1.0.2/js/msal.js | sha384-+k01G9iZEvDJV+pT6/HBWt3sPtAzmO2Np96PfJcLalUAuAIDsXAs5BGmtESC+sLL
 1.1.0 | https://alcdn.msauth.net/lib/1.1.0/js/msal.js | sha384-53AIYbe0k1eWy4fjgOhYSb8AlZQXWK1FRnrXsdiH8DG6SDDF/TRQmBh9vx99l+rV
 1.1.1 | https://alcdn.msauth.net/lib/1.1.1/js/msal.js | sha384-lhlN+mWnVW/0gtymN2LvVNcVCqEkUZ7bEGJ6/S310LrK23y+BIC/ZWEv9i3BCfrp
-1.1.2 | https://alcdn.msftauth.net/lib/1.1.2/js/msal.js | 7Tfmyt6LHvfAaFOyMO+xB2LNlizyoOqOjTpE5TozyuKLeLJCY+aeG8jTPUU/a/eu |
-1.1.3 | https://alcdn.msftauth.net/lib/1.1.3/js/msal.js | 
+1.1.2 | https://alcdn.msftauth.net/lib/1.1.2/js/msal.js | sha384-7Tfmyt6LHvfAaFOyMO+xB2LNlizyoOqOjTpE5TozyuKLeLJCY+aeG8jTPUU/a/eu |
+1.1.3 | https://alcdn.msftauth.net/lib/1.1.3/js/msal.js |
 
 ** Note: The MSAL versions at these URLs are only available through NPM, not the Microsoft CDN. Until this can be resolved, developers must use third-party CDNs with the above SRI Hashes to serve them.
