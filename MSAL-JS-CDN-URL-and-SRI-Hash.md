@@ -2,7 +2,7 @@
 
 Version | CDN URL | SRI Hash
 --------------- | ------- | ---------------------------
-0.1.1 | https://alcdn.msauth.net/lib/0.1.0/js/msal.js | sha384-bzGfjWVfU/wbUCkSOkshyxkxu3T3GgLZ4h6a/BAS5domaRxtf/2PbuiFI48PNjt+
+0.1.0 | https://alcdn.msauth.net/lib/0.1.0/js/msal.js | sha384-bzGfjWVfU/wbUCkSOkshyxkxu3T3GgLZ4h6a/BAS5domaRxtf/2PbuiFI48PNjt+
 0.1.1 |**https://unpkg.com/msal@0.1.1/dist/msal.js | sha384-G9oGzmBfvHfoVFxcFJEDI7Qgxx3CKgrvRs+SQ7dg4YMx3dT84umrczmuJtdmxN5S
 0.1.2 | https://alcdn.msauth.net/lib/0.1.2/js/msal.js | sha384-WU4HUYQCGQ264Sip5uczU5yCoizGy8F6l20Vw4+k1i+CjPXvPt/7BHsCSywsZmXQ
 0.1.3 | https://alcdn.msauth.net/lib/0.1.3/js/msal.js | sha384-L893gVjbtwElcL0/wshC+nfZoT6u9mj1rHjRfiJlW4rXWSaXjhObY/0ifLdN8AjJ
