@@ -24,4 +24,4 @@ Version | CDN URL | SRI Hash
 1.1.2 | |
 1.1.3 | https://alcdn.msftauth.net/lib/1.1.3/js/msal.js | 
 
-** Note: The MSAL versions at these URLs are only available through NPM, not the Microsoft CDN. Until this can be resolved, developers can trust the UnPkg CDN with the above SRI Hashes to serve this.
+** Note: The MSAL versions at these URLs are only available through NPM, not the Microsoft CDN. Until this can be resolved, developers must use third-party CDNs with the above SRI Hashes to serve them.
