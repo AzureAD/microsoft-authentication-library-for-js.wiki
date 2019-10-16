@@ -38,4 +38,6 @@ This new release `msal js`: `1.2.0-beta.0` will now enable the below popular web
 - Apps in any SPA embedded in iframes
 
 **Note:**
-CDN release for this beta will be made available early next week. Our CDN links are changing, we will have a blog post explaining the changes around the same time.
+CDN release links:
+- https://alcdn.msftauth.net/lib-preview/1.2.0.0/js/msal.js
+- https://alcdn.msauth.net/lib-preview/1.2.0.0/js/msal.js
