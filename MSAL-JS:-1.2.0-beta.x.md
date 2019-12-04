@@ -1,7 +1,7 @@
 
 
 # MSAL JS: `1.2.0-beta.5` release:
-The betas are released based on the feedback we received from the community. These are the features that are supported in this beta:
+The betas are released based on the feedback we received from the community. These are the key features that are supported in this beta:
 
 ### Feature: Concurrent requests for `acquireTokenSilent()`
 Users can now make concurrent requests to get tokens calling `acquireTokenSilent()`, the cache design now implements the necessary changes to facilitate this.
