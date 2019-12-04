@@ -1,0 +1,60 @@
+
+
+# MSAL JS: `1.2.0-beta.5` release:
+The betas are released based on the feedback we received from the community. These are the features that are supported in this beta:
+
+### Feature: Concurrent requests for `acquireTokenSilent()`
+Users can now make concurrent requests to get tokens calling `acquireTokenSilent()`, the cache design now implements the necessary changes to facilitate this.
+
+### Feature: Multiple instances of `msal js` are supported
+`msal js` now supports multiple instances in a given app environment, however we recommend the user to understand the cache model before opting for this, as this would lead to token sharing for shared cache scenarios.
+
+## Changes from `1.2.0-beta.0`:
+
+We are now allowing scripts in the sandboxed iframes for silent calls, as the service end mandates scripts:
+
+`ifr.setAttribute("sandbox", "allow-scripts allow-same-origin");`
+
+# MSAL JS: `1.2.0-beta.0` release:
+As many of you increasingly write embedded SPA applications in iframes hosted by other applications (e.g: Sharepoint, Teams, Office and other platforms), it became imperative for MSAL.js to support this scenario.
+
+This release includes support for authentication in applications embedded in iframes. Our solution also improves performance, which is especially visible for heavy SPAs which reload on redirect as we no longer run scripts on the service redirect.
+
+## Previous vs Current release:
+Previously `msal js` did not support `acquireTokenSilent()` inside any iframe by blocking token resolution when silent calls are made.
+- With this new release of `msal js`: `1.2.0-beta.0` you can now use `acquireTokenSilent()` when your app is embedded in an iframe.
+- The library also avoids reloading the entire page for silent/popup calls (in the hidden iframe or the popup window respectively) which results in improved performance and better user experience.
+
+### Feature: Iframes Support and Performance enhancements
+
+**Details:**
+
+- Previously, any page configured as the `redirectUrl` (at app registration in the azure portal) is required to run `msal js` to successfully resolve a token after the server redirect(302). With the enhancements in this release, it is not longer the case.
+- As a result of the work, you will observe performance improvements, especially for heavy SPAs. We are blocking any scripts from running in the hidden iframes created by the `acquireTokenSilent()` calls, preventing the reload. We also added monitoring to the popups and iframes created by `msal js` during token acquisition to reduce the wait time for processing the response.
+- To further enhance your SPA's performance, you can now set an empty page for the application to redirect to (Say auth.html) during authentication. Specifically, the `redirectUri` set in app portal can be an empty page: https://yourhost/auth.html instead of the SPA's homepage.
+- If there are any scripts running in the redirect page, since msal.js will block them, you will observe console logs as below:
+
+![Annotation 2019-08-20 142338](https://user-images.githubusercontent.com/443409/63385980-df272880-c356-11e9-8c00-dc8ea83978c6.png)
+
+**What does this mean for the Public APIs:**
+
+**`acquireTokenSilent()`, `loginPopup()`, `acquireTokenPopup()`:** 
+- There is no change in the public API. Calling `acquireTokenSilent()`, `loginPopup()` or `acquireTokenPopup()` in an iframe remains similar to calling them in a full browser window.
+
+**`acquireTokenRedirect()`, `loginRedirect()`:**
+- In order to prevent [clickjacking](https://www.owasp.org/index.php/Clickjacking), any interaction is blocked in an iframe by the Microsoft Identity. Hence if you try to call `acquireTokenRedirect()`/`loginRedirect()` in an app embedded in an iframe, it wouldn't work.
+- To solve this scenario and provide support for certain app architectures to use these APIs, we have architected a solution which allows the top-framed application to implement the redirect flow on behalf of the embedded (in an iframe) application.
+- More details on this will be available in the upcoming beta release.
+
+**Supported Applications:**
+
+This new release `msal js`: `1.2.0-beta.0` will now enable the below popular web app scenarios:
+- SharePoint web and the embedded applications in the SPO environment
+- Teams tabs in full browser scenarios
+- Office AddIns
+- Apps in any SPA embedded in iframes
+
+**Note:**
+CDN release links:
+- https://alcdn.msftauth.net/lib-preview/1.2.0.0/js/msal.js
+- https://alcdn.msauth.net/lib-preview/1.2.0.0/js/msal.js
