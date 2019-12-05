@@ -3,17 +3,25 @@
 # MSAL JS: `1.2.0-beta.5` release:
 The betas are released based on the feedback we received from the community. These are the key features that are supported in this beta:
 
-### Feature: Concurrent requests for `acquireTokenSilent()`
+## Features:
+#### Concurrent requests for `acquireTokenSilent()`
+
 Users can now make concurrent requests to get tokens calling `acquireTokenSilent()`, the cache design now implements the necessary changes to facilitate this.
 
-### Feature: Multiple instances of `msal js` are supported
+#### Multiple instances of `msal js` are supported
+
 `msal js` now supports multiple instances in a given app environment, however we recommend the user to understand the cache model before opting for this, as this would lead to token sharing for shared cache scenarios.
+
+#### Allow user to set request specific `redirectUri`
+
 
 ## Changes from `1.2.0-beta.0`:
 
 We are now allowing scripts in the sandboxed iframes for silent calls, as the service end mandates scripts:
 
 `ifr.setAttribute("sandbox", "allow-scripts allow-same-origin");`
+
+
 
 # MSAL JS: `1.2.0-beta.0` release:
 As many of you increasingly write embedded SPA applications in iframes hosted by other applications (e.g: Sharepoint, Teams, Office and other platforms), it became imperative for MSAL.js to support this scenario.
