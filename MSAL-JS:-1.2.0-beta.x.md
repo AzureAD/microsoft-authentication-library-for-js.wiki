@@ -14,14 +14,18 @@ Users can now make concurrent requests to get tokens calling `acquireTokenSilent
 
 #### Allow user to set request specific `redirectUri`
 
+Users can now set a 'redirectUri` for a given request. This feature retains the performance enhancement mentioned below in `beta.0` and gives the application flexibility to design silent and interactive redirects separately.
 
 ## Changes from `1.2.0-beta.0`:
 
-We are now allowing scripts in the sandboxed iframes for silent calls, as the service end mandates scripts:
-
+- We are now allowing scripts in the sandboxed iframes for silent calls, as the service end mandates scripts:
 `ifr.setAttribute("sandbox", "allow-scripts allow-same-origin");`
 
+- If there are any scripts running in the redirect page, msal.js will now only block token requests and you will observe console logs as below:
 
+![BlockedTokenRequests](https://user-images.githubusercontent.com/21958742/70196182-c439b380-16bc-11ea-906d-6e4429e63c16.jpg)
+
+To avoid this, it is recommended to set the `redirectUri` for the silent calls to a blank page, say https://yourhost/auth.html instead of the SPA's homepage.
 
 # MSAL JS: `1.2.0-beta.0` release:
 As many of you increasingly write embedded SPA applications in iframes hosted by other applications (e.g: Sharepoint, Teams, Office and other platforms), it became imperative for MSAL.js to support this scenario.
