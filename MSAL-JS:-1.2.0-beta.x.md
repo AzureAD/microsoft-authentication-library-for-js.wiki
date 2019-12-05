@@ -23,7 +23,7 @@ Users can now set a 'redirectUri` for a given request. This feature retains the 
 
 - If there are any scripts running in the redirect page, msal.js will now only block token requests and you will observe console logs as below:
 
-![BlockedTokenRequests](https://user-images.githubusercontent.com/21958742/70196182-c439b380-16bc-11ea-906d-6e4429e63c16.jpg)
+![BlockTokenRequestsError](https://user-images.githubusercontent.com/21958742/70196329-42965580-16bd-11ea-869b-8f1b4d048e6d.jpg)
 
 To avoid this, it is recommended to set the `redirectUri` for the silent calls to a blank page, say https://yourhost/auth.html instead of the SPA's homepage.
 
