@@ -7,8 +7,6 @@ This release includes support for authentication in applications embedded in ifr
 ## Features:
 ### Iframes Support and Performance enhancements
 
-**Details:**
-
 - Previously, any page configured as the `redirectUrl` (at app registration in the azure portal) is required to run `msal js` to successfully resolve a token after the server redirect(302). With the enhancements in this release, it is not longer the case.
 - As a result of the work, you will observe performance improvements, especially for heavy SPAs. We are blocking any scripts from running in the hidden iframes created by the `acquireTokenSilent()` calls, preventing the reload. We also added monitoring to the popups and iframes created by `msal js` during token acquisition to reduce the wait time for processing the response.
 - To further enhance your SPA's performance, you can now set an empty page for the application to redirect to (Say auth.html) during authentication. Specifically, the `redirectUri` set in app portal can be an empty page: https://yourhost/auth.html instead of the SPA's homepage.#### Allow user to set request specific `redirectUri`
