@@ -19,7 +19,7 @@ Hence if there are any scripts running in the redirect page, msal.js will now on
 
 ![BlockTokenRequestsError](https://user-images.githubusercontent.com/21958742/70196329-42965580-16bd-11ea-869b-8f1b4d048e6d.jpg)
 
-To avoid this, it is recommended to set the `redirectUri` for the silent calls to a blank page, say https://yourhost/auth.html instead of the SPA's homepage.
+To avoid this, it is recommended to set the `redirectUri` for the silent calls to a blank page, say https://yourhost/auth.html instead of the SPA's homepage. Please check the sample [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/pull/1150/) for the usage.
 
 ### Concurrent requests for `acquireTokenSilent()`
 
