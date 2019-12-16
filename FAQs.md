@@ -36,6 +36,10 @@ For example: https://mytenant.onmicrosoft.com/myapi/api.read
     acquireTokenPopup(scopes);
     ```
 
+* **Token versions**
+
+    You can acquire both v1.0 and v2.0 tokens and use V1.0 tokens against the V1.0 APIs with MSAL.js.
+
 
 Refer [Azure AD v1.0 and v2.0 comparison](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-v2-compare) for more details.
 
