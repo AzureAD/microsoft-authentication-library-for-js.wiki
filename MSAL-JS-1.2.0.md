@@ -51,6 +51,8 @@ This new release `msal js`: `1.2.0` will now enable the below popular web app sc
 
 Note: 
 - Please find the beta release notes [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS:-1.2.0-beta.x)
+
+## CDN Release
 - CDN release and SRI hashes are available [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-CDN-URL-and-SRI-Hash)
 
 
