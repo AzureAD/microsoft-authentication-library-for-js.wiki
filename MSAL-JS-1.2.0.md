@@ -49,11 +49,5 @@ This new release `msal js`: `1.2.0` will now enable the below popular web app sc
 - To solve this scenario and provide support for certain app architectures to use these APIs, we have architected a solution which allows the top-framed application to implement the redirect flow on behalf of the embedded (in an iframe) application.
 - Samples for this use case will be announced soon, we are working on a specific scenario for `Teams` which requires supporting redirect APIs in popups.
 
-Note: 
-- Please find the beta release notes [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS:-1.2.0-beta.x)
-
 ## CDN Release
 - CDN release and SRI hashes are available [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-CDN-URL-and-SRI-Hash)
-
-
-
