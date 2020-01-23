@@ -3,6 +3,7 @@
 ### Javascript Release Files
 Version | CDN URL | SRI Hash
 --------------- | ------- | ---------------------------
+1.2.1 | https://alcdn.msftauth.net/lib/1.2.1/js/msal.js | sha384-9TV1245fz+BaI+VvCjMYL0YDMElLBwNS84v3mY57pXNOt6xcUYch2QLImaTahcOP
 1.2.0 | https://alcdn.msftauth.net/lib/1.2.0/js/msal.js | sha384-LSjD9o5MhT3UejOHZ5BJrlAp3TxNM6z68DPYw3o7Q3ApJviS9kOGP0oQyTaJJd9O
 1.1.3 | https://alcdn.msftauth.net/lib/1.1.3/js/msal.js | sha384-m/3NDUcz4krpIIiHgpeO0O8uxSghb+lfBTngquAo2Zuy2fEF+YgFeP08PWFo5FiJ
 1.1.2 | https://alcdn.msftauth.net/lib/1.1.2/js/msal.js | sha384-7Tfmyt6LHvfAaFOyMO+xB2LNlizyoOqOjTpE5TozyuKLeLJCY+aeG8jTPUU/a/eu
@@ -28,6 +29,7 @@ Version | CDN URL | SRI Hash
 ### Minified Javascript Release Files
 Version | CDN URL | SRI Hash
 --------------- | ------- | ---------------------------
+1.2.1 | https://alcdn.msftauth.net/lib/1.2.1/js/msal.min.js | sha384-Z4L5heyGO9VZ/MBCDx9GRtQW50Hrmp32ByIKuqwFesWyB+MDNy9ueVgclolfwj1Q
 1.2.0 | https://alcdn.msftauth.net/lib/1.2.0/js/msal.min.js | sha384-bUAfT3zjpyf+nuTqeGYWk7ZKN6E89ouvkiXth6G45RG55uQERls6TtStVOBM6v4O
 1.1.3 | https://alcdn.msftauth.net/lib/1.1.3/js/msal.min.js | sha384-dA0Vw9s8Y8YiIYiE44WOORFrt3cwi0rYXwpetCRnFYziAtXEZ4miG8TMSGo8BIyL
 1.1.2 | https://alcdn.msftauth.net/lib/1.1.2/js/msal.min.js | sha384-P7DiH/MUUHD1d41S0b9x5aPAVjW9uikNHFkeERTC7JzltKCx0E7VjZeRFiFL/4Wn
