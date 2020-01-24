@@ -4,7 +4,7 @@ The Microsoft Authentication Library of JavaScript (MSAL.JS) is a token based au
 * [Implicit grant](#implicit-flow)
 * [Advanced topics](#advanced-topics)
 * [Roadmap](#roadmap)
-* [Release](#release)
+* [Release](#releases)
 * [Samples](#samples)
 * [FAQ](#faq)
 
