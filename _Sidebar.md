@@ -8,12 +8,14 @@
 
 ### Advanced topics
 
-- [Logging](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-logging#logging-in-msaljs)
-- [Error handling](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-handling-exceptions#javascript-errors)
-- [SSO](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-js-sso)
+- [Logging](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-logging?tabs=javascript)
+- [Error handling](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-handling-exceptions?tabs=javascript)
+- [Single Sign-on (SSO)](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-js-sso)
 - [Prompt Behavior](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-js-prompt-behavior)
-- [Handle conditional access](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-handling-exceptions#javascript)
-- [Using MSAL.js in National clouds](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-national-cloud#javascript)
+- [Tenancy in Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/single-and-multi-tenant-apps)
+- [Scopes, Permissions and Consent](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-permissions-and-consent)
+- [Handle conditional access](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-handling-exceptions?tabs=javascript#javascript-1)
+- [Using MSAL.js in National clouds](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-national-cloud?tabs=javascript)
 
 ### FAQ & Common Issues
 
