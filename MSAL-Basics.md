@@ -21,5 +21,5 @@ Learn more about [sign-in audience types](https://docs.microsoft.com/en-us/azure
 
 Please read about the patterns to [sign-in with MSAL.js](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-spa-sign-in), [acquire tokens to call web APIs](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-spa-acquire-token) and [call web APIs with tokens](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-spa-call-api).
 
-## Follow samples
+### Follow samples
 To see MSAL.js in action, please refer to [Samples](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Samples).
