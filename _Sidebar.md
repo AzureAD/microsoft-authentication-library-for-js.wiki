@@ -1,9 +1,7 @@
-### Getting started with MSAL JavaScript
+### Getting started
 - [Home](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki)
-- [Scenario](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-spa-overview)
-- [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
 - [MSAL.js CDN URL and SRI hashes](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-CDN-URL-and-SRI-Hash)
-- [MSAL.js Basics](MSAL-basics)
+- [MSAL.js Basics](MSAL-Basics)
 - [Using MSAL.js with B2C](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-b2c-overview)
 - [MSAL.js API reference](https://azuread.github.io/microsoft-authentication-library-for-js/docs/msal/)
 - [Samples](Samples)
@@ -38,12 +36,8 @@
 - [Contribution guidelines](Contribution-guidelines)
 
 ### News
-- [MSAL.js 2.X.X release](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-2.X.X)
-- [MSAL.js 1.2.X release](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-1.2.X)
-- [MSAL.js 1.1.X release](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-1.1.X)
-- [MSAL.js 1.0.0 release](MSAL.js-1.0.0-api-release)
-- [Roadmap](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki#Roadmap)
-- [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki#Releases)
+- [Blog on token configuration in Azure AD app registrations](https://developer.microsoft.com/en-us/identity/blogs/token-configuration-in-azure-ad-app-registrations-now-generally-available/)
+- [Blog on the impact on Authentication from SameSite changes in Chrome](https://developer.microsoft.com/en-us/identity/blogs/impact-on-authentication-from-samesite-changes-in-chrome/)
 - [Blog on implicit grant with Microsoft Identity](https://developer.microsoft.com/en-us/identity/blogs/our-thoughts-on-implicit-grant-with-microsoft-identity/)
 
 ### Other resources
