@@ -1,25 +1,20 @@
-**MSAL JS quickstart sample (calling MS Graph API)**
-
-https://github.com/Azure-Samples/active-directory-javascript-graphapi-v2
-
-**MSAL JS sample for B2C**
-
-https://github.com/Azure-Samples/active-directory-b2c-javascript-msal-singlepageapp
+## Dev Samples
+These samples showcase the most up-to-date usage of MSAL.js, while lacking detailed walkthroughs that might be necessary for new users. To review them, please refer to the [/samples directory](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/samples).
 
 
-**MSAL JS sample calling own web API**
+## Featured Samples
+Samples here provide a more friendly introduction for setup and running, as well as explanation about how the code works.
 
-https://github.com/Azure-Samples/active-directory-javascript-singlepageapp-dotnet-webapi-v2
+Sample | Features | Level | Description 
+| ------- | ------- | ----- | -------
+[javascript-graphapi-v2](https://github.com/Azure-Samples/active-directory-javascript-graphapi-v2) | msal-core | Basic | VanillaJS single-page application calling the Microsoft Graph using msal.js (Azure AD V2 endpoint).
+[javascript-v2](https://github.com/Azure-Samples/ms-identity-javascript-v2) | msal-browser | Basic | VanillaJS single-page application using MSAL.js v2.x and OAuth 2.0 Authorization Code Flow with PKCE on Microsoft identity platform.
+[b2c-javascript-msal-singlepageapp](https://github.com/Azure-Samples/active-directory-b2c-javascript-msal-singlepageapp)| msal-core | Basic | B2C single-page application calling a web API protected by Azure AD B2C.
+[javascript-singlepageapp-angular](https://github.com/Azure-Samples/active-directory-javascript-singlepageapp-angular)| msal-angular | Basic | Angular single-page application demonstrating how to login, logout, protect a route, and acquire an access token for a protected resource such as Microsoft Graph.
+[b2c-javascript-angular-spa](https://github.com/Azure-Samples/active-directory-javascript-singlepageapp-angular)| msal-angular | Basic | B2C Angular single-page application calling a web API protected by Azure AD B2C.
+[javascript-angular-spa-aspnetcore-webapi](https://github.com/Azure-Samples/ms-identity-javascript-angular-spa-aspnetcore-webapi)| msal-angular | Intermediate| Angular single-page application which authenticates users with Azure AD and calls a protected ASP.NET Core web API.
+[javascript-react-spa-dotnetcore-webapi-obo](https://github.com/Azure-Samples/ms-identity-javascript-react-spa-dotnetcore-webapi-obo)| msal-core | Intermediate| React single-page application which authorizes an ASP.NET Core web API to call MS Graph API on its behalf.
 
+## Other Featured Samples
+For a full list MSAL code samples targeting JavaScript, .NET, Java, Python, Node, iOS, Android and other platforms, please refer to [Microsoft identity platform code samples](https://docs.microsoft.com/en-us/azure/active-directory/develop/sample-v2-code).
 
-**MSAL Angular 4.3+ sample**
-
-https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/samples/MSALAngularDemoApp
-
-**MSAL AngularJS (1.7) sample**
-
-https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/samples/MsalAngularjsDemoApp
-
-**React sample application with MSAL**
-
-https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/samples/react-sample-app
