@@ -1,10 +1,10 @@
 ### Getting started
 - [Home](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki)
-- [MSAL.js CDN URL and SRI hashes](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-CDN-URL-and-SRI-Hash)
 - [MSAL.js Basics](MSAL-Basics)
 - [Using MSAL.js with B2C](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-b2c-overview)
+- [MSAL.js Samples](Samples)
 - [MSAL.js API reference](https://azuread.github.io/microsoft-authentication-library-for-js/docs/msal/)
-- [Samples](Samples)
+- [MSAL.js CDN URL and SRI hashes](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-CDN-URL-and-SRI-Hash)
 
 ### Advanced topics
 
@@ -36,9 +36,9 @@
 - [Contribution guidelines](Contribution-guidelines)
 
 ### News
-- [Blog on token configuration in Azure AD app registrations](https://developer.microsoft.com/en-us/identity/blogs/token-configuration-in-azure-ad-app-registrations-now-generally-available/)
-- [Blog on the impact on Authentication from SameSite changes in Chrome](https://developer.microsoft.com/en-us/identity/blogs/impact-on-authentication-from-samesite-changes-in-chrome/)
-- [Blog on implicit grant with Microsoft Identity](https://developer.microsoft.com/en-us/identity/blogs/our-thoughts-on-implicit-grant-with-microsoft-identity/)
+- [Token configuration in Azure AD app registrations](https://developer.microsoft.com/en-us/identity/blogs/token-configuration-in-azure-ad-app-registrations-now-generally-available/)
+- [Impact on Authentication from SameSite changes in Chrome](https://developer.microsoft.com/en-us/identity/blogs/impact-on-authentication-from-samesite-changes-in-chrome/)
+- [Implicit grant with Microsoft Identity](https://developer.microsoft.com/en-us/identity/blogs/our-thoughts-on-implicit-grant-with-microsoft-identity/)
 
 ### Other resources
 
