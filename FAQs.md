@@ -1,3 +1,13 @@
+# FREQUENTLY ASKED QUESTIONS
+
+***
+I am moving from ADAL.js to MSAL.js. What should I know?
+[]()
+[]()
+[]()
+
+***
+
 ## I am moving from ADAL.js to MSAL.js. What should I know?
 
 MSAL.js integrates with the Azure AD v2.0 endpoint, whereas ADAL.js integrates with the Azure AD v1.0 endpoint. The v1.0 endpoint supports work and school accounts, but not personal Microsoft accounts. The v2.0 endpoint combines work, school and personal Microsoft accounts into a single authentication system. Additionally, with MSAL.js you can also achieve authentication for Azure AD B2C.
@@ -189,15 +199,15 @@ To avoid the entire app reloading again or other errors caused due to this, plea
     }
     ```
 
-## I get this error "Refused to display ... in a frame because it set 'X-Frame-Options' to 'DENY'".
+## I get this error "Refused to display ... in a frame because it set 'X-Frame-Options' to 'DENY'"
 
 The root cause for this is same as [Q5](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q5-how-to-avoid-page-reloads-when-acquiring-and-renewing-tokens-silently). Please try one of the solutions suggested in the answer.
 
-## Q8. MSAL goes into infinite loop when renewing token and creates nested iframes.
+## How do I prevent MSAL from going into infinite loop when renewing token and creates nested iframes?
 
 The root cause for this is same as [Q5](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q5-how-to-avoid-page-reloads-when-acquiring-and-renewing-tokens-silently). Please try one of the solutions suggested in the answer.
 
-## Q9. I get this error "AADSTS50058: A silent sign-in request was sent but no user is signed in".
+## I get this error "AADSTS50058: A silent sign-in request was sent but no user is signed in"
 
 **Cause**: This error can occur when MSAL.js sends a silent request (`acquireTokenSilent`) to Azure AD to get a new `access_token` or `id_token` but there is no valid authentication cookie representing a user session sent along with the request. As a result, Azure AD cannot identify the user and returns the above error. One of the following might be the reason for the cookie not being present:
 
