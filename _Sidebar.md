@@ -19,7 +19,7 @@
 
 ### FAQ & Common Issues
 
-- [FAQS](FAQs)
+- [FAQ](FAQ)
 - [ADAL.js and MSAL.js differences](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-compare-msal-js-and-adal-js)
 - [Scopes when acquiring tokens for APIs](api-scopes)
 - [Token renewal pattern](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q3-how-to-renew-tokens-with-msaljs)
