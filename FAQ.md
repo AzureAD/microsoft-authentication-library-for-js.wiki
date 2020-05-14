@@ -2,7 +2,7 @@
 
 ***
 
-1. [What browsers are supported by MSAL.js?]()
+1. [What browsers are supported by MSAL.js?](#what-browsers-are-supported-by-msaljs)
 1. [I am moving from ADAL.js to MSAL.js. What should I know?](#i-am-moving-from-adaljs-to-msaljs-what-should-i-know)
 1. [How do I renew tokens with MSAL.js?](#how-do-i-renew-tokens-with-msaljs)
 1. [How to get single sign-on in my application with MSAL.js?](#how-to-get-single-sign-on-in-my-application-with-msaljs)
