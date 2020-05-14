@@ -1,4 +1,4 @@
-# FREQUENTLY ASKED QUESTIONS
+# Table of Contents
 
 ***
 
@@ -206,11 +206,11 @@ To avoid the entire app reloading again or other errors caused due to this, plea
 
 ## I get this error "Refused to display ... in a frame because it set 'X-Frame-Options' to 'DENY'"
 
-The root cause for this is same as [Q5](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q5-how-to-avoid-page-reloads-when-acquiring-and-renewing-tokens-silently). Please try one of the solutions suggested in the answer.
+The root cause for this is same as [this question](#how-to-avoid-page-reloads-when-acquiring-and-renewing-tokens-silently). Please try one of the solutions suggested in the answer.
 
 ## How do I prevent MSAL from going into infinite loop when renewing token and creates nested iframes?
 
-The root cause for this is same as [Q5](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q5-how-to-avoid-page-reloads-when-acquiring-and-renewing-tokens-silently). Please try one of the solutions suggested in the answer.
+The root cause for this is same as [this question](#how-to-avoid-page-reloads-when-acquiring-and-renewing-tokens-silently). Please try one of the solutions suggested in the answer.
 
 ## I get this error "AADSTS50058: A silent sign-in request was sent but no user is signed in"
 
