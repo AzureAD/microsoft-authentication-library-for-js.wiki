@@ -296,3 +296,16 @@ export type AuthResponse = {
     accountState: string;
 };
 ```
+
+## My application has multiple resources it needs to access to. How should I handle scopes for access tokens?
+
+Access tokens are issued per resource (e.g. https://graph.microsoft.com). As such, you cannot use an access token issued for MS Graph API on your custom web API.
+
+During login calls (`loginPopup`, `loginRedirect` etc.), you can provide scopes that span multiple resources, however, when requesting a token (by calling `acquireTokenSilent` for instance), you need to make separate calls for each set of scopes per resource.
+
+For example:
+
+```JavaScript
+    const graphToken = await msalInstance.acquireTokenSilent({ scopes: [ "user.read" ] });
+    const customApiToken = await msalInstance.acquireTokenSilent({ scopes: ["api://<myCustomApiClientId>/My.Scope"] });
+```
