@@ -297,6 +297,18 @@ export type AuthResponse = {
 };
 ```
 
+
+
+## I don't understand the redirect flow. How does the HandleRedirectCallback function works?
+
+The redirect flow can be confusing, as redirecting away from the page means you are creating a whole new instance of the application when you return. This means that calling a redirect method cannot return anything. Rather what happens is, the page is redirected away, you do your sign-in and you are redirected back to your application with the response in the url hash.
+
+Before MSAL.js v1.3 In order to process this hash and cache it, the developer needed to call `handleRedirectCallback()` which kicks off the processing and then calls the user defined function that was passed. However, if `navigateToRequestUrl` property in MSAL configuration parameters was set to **true**, another redirect would be kicked off while processing the hash, meaning that the user-defined function was run on a previous instance of the application, the results of which has now been lost. If you find this is happening to you, try setting `navigateToRequestUrl` to **false**. The downside of doing this is that you need to have every page (that might acquire a token) registered in the app portal as a `redirect_uri`.
+
+In version 1.3.0 we made some changes to this behavior. Now processing of the hash is done on initialization of msal and it is done on the final page after all redirects are complete. Calling `handleRedirectCallback()` now just reaches into MSAL to return the result/error that occurred while processing the hash to the function you defined. In the `handleRedirectCallback` you should do the same things you would have done in the `.then` clause of your popup promise if a result was returned. If an error was returned execute your `.catch` logic. 
+
+Please review one of our samples ([for instance](https://github.com/Azure-Samples/ms-identity-javascript-v2)) to see the redirect flow in action.
+
 ## My application has multiple resources it needs to access to. How should I handle scopes for access tokens?
 
 Access tokens are issued per resource (e.g. https://graph.microsoft.com). As such, you cannot use an access token issued for MS Graph API on your custom web API.
