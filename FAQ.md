@@ -11,7 +11,7 @@
 1. [How do I prevent MSAL from going into infinite loop when renewing token and creates nested iframes?](#how-do-i-prevent-msal-from-going-into-infinite-loop-when-renewing-token-and-creates-nested-iframes)
 1. [I get this error "AADSTS50058: A silent sign-in request was sent but no user is signed in"](#i-get-this-error-aadsts50058-a-silent-sign-in-request-was-sent-but-no-user-is-signed-in)
 1. [How do I pass custom state parameter value in MSAL.js authentication request? For example: When you want to pass the page the user is on or custom info to your redirect_uri](#how-do-i-pass-custom-state-parameter-value-in-msaljs-authentication-request-for-example-when-you-want-to-pass-the-page-the-user-is-on-or-custom-info-to-your-redirect_uri)
-1. [I don't understand the redirect flow. How does the `HandleRedirectCallback` function works?](i-dont-understand-the-redirect-flow-how-does-the-handleredirectcallback-function-works)
+1. [I don't understand the redirect flow. How does the handleRedirectCallback function works?](i-dont-understand-the-redirect-flow-how-does-the-handleredirectcallback-function-works)
 1. [My application has multiple resources it needs to access to. How should I handle scopes for access tokens?](#my-application-has-multiple-resources-it-needs-to-access-to-how-should-i-handle-scopes-for-access-tokens)
 1. [How can my application recognize a user after sign-in? How do I correlate users between applications?]()
 
@@ -298,9 +298,7 @@ export type AuthResponse = {
 };
 ```
 
-
-
-## I don't understand the redirect flow. How does the HandleRedirectCallback function works?
+## I don't understand the redirect flow. How does the `handleRedirectCallback` function works?
 
 The redirect flow can be confusing, as redirecting away from the page means you are creating a whole new instance of the application when you return. This means that calling a redirect method cannot return anything. Rather what happens is, the page is redirected away, you do your sign-in and you are redirected back to your application with the response in the url hash.
 
