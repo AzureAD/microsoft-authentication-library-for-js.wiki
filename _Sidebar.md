@@ -24,6 +24,7 @@
 - [Token renewal pattern](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q3-how-to-renew-tokens-with-msaljs)
 - [Microsoft Edge & IE issues](Known-issues-on-IE-and-Edge-Browser)
 - [Safari issues](Known-issue-on-Safari)
+- [Azure AD Error Codes](https://docs.microsoft.com/azure/active-directory/develop/reference-aadsts-error-codes)
 
 ### Support
 
