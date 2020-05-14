@@ -2,6 +2,7 @@
 
 ***
 
+1. [What browsers are supported by MSAL.js?]()
 1. [I am moving from ADAL.js to MSAL.js. What should I know?](#i-am-moving-from-adaljs-to-msaljs-what-should-i-know)
 1. [How do I renew tokens with MSAL.js?](#how-do-i-renew-tokens-with-msaljs)
 1. [How to get single sign-on in my application with MSAL.js?](#how-to-get-single-sign-on-in-my-application-with-msaljs)
@@ -10,8 +11,24 @@
 1. [How do I prevent MSAL from going into infinite loop when renewing token and creates nested iframes?](#how-do-i-prevent-msal-from-going-into-infinite-loop-when-renewing-token-and-creates-nested-iframes)
 1. [I get this error "AADSTS50058: A silent sign-in request was sent but no user is signed in"](#i-get-this-error-aadsts50058-a-silent-sign-in-request-was-sent-but-no-user-is-signed-in)
 1. [How do I pass custom state parameter value in MSAL.js authentication request? For example: When you want to pass the page the user is on or custom info to your redirect_uri](#how-do-i-pass-custom-state-parameter-value-in-msaljs-authentication-request-for-example-when-you-want-to-pass-the-page-the-user-is-on-or-custom-info-to-your-redirect_uri)
-
+1. [How can my application recognize a user after sign-in? How do I correlate users between applications?]()
+1. [I don't understand the redirect flow. How does the HandleRedirectCallback function works?]()
+1. [My application has multiple resources it needs to access to. How should I handle scopes for access tokens?]()
 ***
+
+
+## What browsers are supported by MSAL.js?
+
+MSAL.js has been tested with the following browsers:
+
+IE 11, Edge, Chrome, Firefox and Safari
+
+Keep these steps in mind when [using MSAL.js with IE](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Using-msal.js-with-Internet-Explorer).
+
+There are certain known issues and mitigations documented for Safari, IE and Edge. Please check out:
+* [Known issues on IE and Edge](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Known-issues-on-IE-and-Edge-Browser)
+* [Known issue on Safari](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/Known-issue-on-Safari)
+
 
 ## I am moving from ADAL.js to MSAL.js. What should I know?
 
