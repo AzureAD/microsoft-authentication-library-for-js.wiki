@@ -13,7 +13,7 @@
 1. [How do I pass custom state parameter value in MSAL.js authentication request? For example: When you want to pass the page the user is on or custom info to your redirect_uri](#how-do-i-pass-custom-state-parameter-value-in-msaljs-authentication-request-for-example-when-you-want-to-pass-the-page-the-user-is-on-or-custom-info-to-your-redirect_uri)
 1. [I don't understand the redirect flow. How does the handleRedirectCallback function works?](i-dont-understand-the-redirect-flow-how-does-the-handleredirectcallback-function-works)
 1. [My application has multiple resources it needs to access to. How should I handle scopes for access tokens?](#my-application-has-multiple-resources-it-needs-to-access-to-how-should-i-handle-scopes-for-access-tokens)
-1. [How can my application recognize a user after sign-in? How do I correlate users between applications?]()
+1. [How can my application recognize a user after sign-in? How do I correlate users between applications?](#how-can-my-application-recognize-a-user-after-sign-in-how-do-i-correlate-users-between-applications)
 
 ***
 
