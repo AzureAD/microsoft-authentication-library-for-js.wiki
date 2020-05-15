@@ -14,6 +14,7 @@
 1. [I don't understand the redirect flow. How does the handleRedirectCallback function works?](i-dont-understand-the-redirect-flow-how-does-the-handleredirectcallback-function-works)
 1. [My application has multiple resources it needs to access to. How should I handle scopes for access tokens?](#my-application-has-multiple-resources-it-needs-to-access-to-how-should-i-handle-scopes-for-access-tokens)
 1. [How can my application recognize a user after sign-in? How do I correlate users between applications?](#how-can-my-application-recognize-a-user-after-sign-in-how-do-i-correlate-users-between-applications)
+1. [My B2C application has more than one user-flow/policy. How do I work with multiple policies in MSAL.js?]()
 
 ***
 
@@ -337,3 +338,8 @@ There are two claims in `id_token` that might be useful in this regard: `oid`and
 * `sub`
 
 > The principal about which the token asserts information, such as the user of an app. This value is immutable and cannot be reassigned or reused. The subject is a pairwise identifier - it is unique to a particular application ID. If a single user signs into two different apps using two different client IDs, those apps will receive two different values for the `sub` claim. This may or may not be wanted depending on your architecture and privacy requirements.
+
+
+## My B2C application has more than one user-flow/policy. How do I work with multiple policies in MSAL.js?
+
+Unfortunately, MSAL.js does not support multiple B2C policies _out-of-the-box_ at this moment. Nevertheless, you can still utilize the library to workaround this limitation. For instance, review our sample [here](https://github.com/Azure-Samples/active-directory-b2c-javascript-msal-singlepageapp) to see how to implement **sign-up/sign-in** and **password reset** user flows.
