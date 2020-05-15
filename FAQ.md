@@ -325,3 +325,15 @@ For example:
          scopes: ["api://<myCustomApiClientId>/My.Scope"] 
     });
 ```
+
+## How can my application recognize a user after sign-in? How do I correlate users between applications?
+
+There are two claims in `id_token` that might be useful in this regard: `oid`and `sub` (for a full list of claims, [see](https://docs.microsoft.com/azure/active-directory/develop/id-tokens#payload-claims)).
+
+* `oid`
+
+> The immutable identifier for an object in the Microsoft identity system, in this case, a user account. This ID uniquely identifies the user across applications - two different applications signing in the same user will receive the same value in the oid claim. The Microsoft Graph will return this ID as the id property for a given user account. Because the `oid` allows multiple apps to correlate users, the `profile` scope is required to receive this claim. Note that if a single user exists in multiple tenants, the user will contain a different object ID in each tenant - they're considered different accounts, even though the user logs into each account with the same credentials. The `oid` claim is a **GUID** and cannot be reused.
+
+* `sub`
+
+> The principal about which the token asserts information, such as the user of an app. This value is immutable and cannot be reassigned or reused. The subject is a pairwise identifier - it is unique to a particular application ID. If a single user signs into two different apps using two different client IDs, those apps will receive two different values for the `sub` claim. This may or may not be wanted depending on your architecture and privacy requirements.
