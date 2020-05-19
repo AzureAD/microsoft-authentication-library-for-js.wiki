@@ -19,6 +19,7 @@
 1. [How can I implement password reset user flow in my B2C application with MSAL.js?](#how-can-i-implement-password-reset-user-flow-in-my-b2c-application-with-msaljs)
 1. [I'm using one of your samples on Internet Explorer and I get the error "SignIn() is not defined"](#im-using-one-of-your-samples-on-internet-explorer-and-it-get-the-error-signin-is-not-defined)
 1. [In the samples, I see scopes passed in `loginRequest` and `tokenRequest` objects. What is the difference between passing scopes during login vs. passing scopes during token acquisition?](#in-the-samples-i-see-scopes-passed-in-loginrequest-and-tokenrequest-objects-what-is-the-difference-between-passing-scopes-during-login-vs-passing-scopes-during-token-acquisition)
+1. [I'm seeing scopes `openid`, `profile`, `email`, `offline_access` in my tokens, even though I haven't requested them. What are they?]()
 
 ***
 
@@ -398,3 +399,10 @@ msalInstance.acquireTokenSilent(tokenRequest);
 In the above code snippet, the user will consent to `User.Read` scope once s/he authenticates. Later, if s/he requests an `access_token` for `User.Read`, s/he will not be asked for consent again (in other words, s/he can acquire a token **silently**). On the other hand, the user did not consented to `Mail.Read` at the authentication stage. As such, s/he will be asked for consent when s/he requests an `access_token` for that scope. 
 
 See the documentation on [Permissions and Consent](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-permissions-and-consent) for a longer treatment of this subject
+
+
+## I'm seeing scopes `openid`, `profile`, `email`, `offline_access` and `User.Read` in my tokens, even though I haven't requested them. What are they?
+
+The first four (`openid`, `profile`, `email` and `offline_access`) are called **default scopes**. They are added to Azure AD as part of Azure AD - OAuth 2.0/OpenID Connect compliance. They are **not** part of any particular API. You can read more about them [here](https://openid.net/specs/openid-connect-core-1_0.html#5.4-requesting-claims-using-scope-values). 
+
+The scope `User.Read`, on the other hand, is an MS Graph API scope. It is also added by default to every app registration. However if your application is not calling MS Graph API, you can simply ignore it.
