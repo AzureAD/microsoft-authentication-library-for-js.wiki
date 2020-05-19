@@ -17,6 +17,7 @@
 1. [My B2C application has more than one user-flow/policy. How do I work with multiple policies in MSAL.js?](#my-b2c-application-has-more-than-one-user-flowpolicy-how-do-i-work-with-multiple-policies-in-msaljs)
 1. [I get this error "Access to fetch at [url] has been blocked by CORS policy"](#i-get-this-error-access-to-fetch-at-url-has-been-blocked-by-cors-policy)
 1. [How can I implement password reset user flow in my B2C application with MSAL.js?](#how-can-i-implement-password-reset-user-flow-in-my-b2c-application-with-msaljs)
+1. [I'm using one of your samples on Internet Explorer and it get the error "SignIn() is not defined"]()
 
 ***
 
@@ -354,3 +355,19 @@ This error occurs with MSAL.js v2.x and is due to improper configuration during 
 ## How can I implement password reset user flow in my B2C application with MSAL.js?
 
 Please review our sample [here](https://github.com/Azure-Samples/active-directory-b2c-javascript-msal-singlepageapp) to see how to implement the **password reset** user flow.
+
+
+## I'm using one of your samples on Internet Explorer and it get the error "SignIn() is not defined"
+
+Our samples use [ES6](http://www.ecma-international.org/ecma-262/6.0/) conventions, in particular **promises**, **arrow functions** and **template literals**. As such, they will **not** work on Internet Explorer out-of-the-box. For **promises**, you need to add a polyfill, i.e.:
+
+```html
+<head>
+   <!-- adding pollyfil for promises on IE11  -->
+      <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/js-polyfills/0.1.42/polyfill.min.js"> 
+   </script>
+</head>
+```
+
+For **arrow functions** and **template literals**, you need to transpile them to old JavaScript. You can use [this tool](https://babeljs.io/repl) to help with the process.
+
