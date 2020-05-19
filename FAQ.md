@@ -10,7 +10,7 @@
 1. [I get this error "Refused to display ... in a frame because it set 'X-Frame-Options' to 'DENY'"](#i-get-this-error-refused-to-display--in-a-frame-because-it-set-x-frame-options-to-deny)
 1. [How do I prevent MSAL from going into infinite loop when renewing token and creates nested iframes?](#how-do-i-prevent-msal-from-going-into-infinite-loop-when-renewing-token-and-creates-nested-iframes)
 1. [I get this error "AADSTS50058: A silent sign-in request was sent but no user is signed in"](#i-get-this-error-aadsts50058-a-silent-sign-in-request-was-sent-but-no-user-is-signed-in)
-1. [How do I pass custom state parameter value in MSAL.js authentication request? For example: When you want to pass the page the user is on or custom info to your redirect_uri](#how-do-i-pass-custom-state-parameter-value-in-msaljs-authentication-request-for-example-when-you-want-to-pass-the-page-the-user-is-on-or-custom-info-to-your-redirect_uri)
+1. [How do I pass custom state parameter value in MSAL.js authentication request? For example: When you want to pass the page the user is on or custom info to your `redirect_uri`](#how-do-i-pass-custom-state-parameter-value-in-msaljs-authentication-request-for-example-when-you-want-to-pass-the-page-the-user-is-on-or-custom-info-to-your-redirect_uri)
 1. [I don't understand the redirect flow. How does the handleRedirectCallback function works?](i-dont-understand-the-redirect-flow-how-does-the-handleredirectcallback-function-works)
 1. [My application has multiple resources it needs to access to. How should I handle scopes for access tokens?](#my-application-has-multiple-resources-it-needs-to-access-to-how-should-i-handle-scopes-for-access-tokens)
 1. [How can my application recognize a user after sign-in? How do I correlate users between applications?](#how-can-my-application-recognize-a-user-after-sign-in-how-do-i-correlate-users-between-applications)
@@ -18,7 +18,7 @@
 1. [I get this error "Access to fetch at [url] has been blocked by CORS policy"](#i-get-this-error-access-to-fetch-at-url-has-been-blocked-by-cors-policy)
 1. [How can I implement password reset user flow in my B2C application with MSAL.js?](#how-can-i-implement-password-reset-user-flow-in-my-b2c-application-with-msaljs)
 1. [I'm using one of your samples on Internet Explorer and I get the error "SignIn() is not defined"](#im-using-one-of-your-samples-on-internet-explorer-and-it-get-the-error-signin-is-not-defined)
-1. [In the samples, I see scopes passed in `loginRequest` and `tokenRequest` objects. What is the difference between passing scopes during login vs. passing scopes during token acquisition?]()
+1. [In the samples, I see scopes passed in `loginRequest` and `tokenRequest` objects. What is the difference between passing scopes during login vs. passing scopes during token acquisition?](#in-the-samples-i-see-scopes-passed-in-loginrequest-and-tokenrequest-objects-what-is-the-difference-between-passing-scopes-during-login-vs-passing-scopes-during-token-acquisition)
 
 ***
 
@@ -375,3 +375,26 @@ For **arrow functions** and **template literals**, you need to transpile them to
 
 ## In the samples, I see scopes passed in `loginRequest` and `tokenRequest` objects. What is the difference between passing scopes during login vs. passing scopes during token acquisition?
 
+The difference is about at which stage the user will be asked for consent.
+
+Consider this:
+
+```JavaScript
+const loginRequest = {
+  scopes: ["User.Read"]
+};
+
+const tokenRequest = {
+  scopes: ["Mail.Read"]
+};
+
+msalInstance.loginPopup(loginRequest);
+// ...
+
+msalInstance.acquireTokenSilent(tokenRequest);
+// ...
+```
+
+In the above code snippet, the user will consent to `User.Read` scope once s/he authenticates. Later, if s/he requests an `access_token` for `User.Read`, s/he will not be asked for consent again (in other words, s/he can acquire a token **silently**). On the other hand, the user did not consented to `Mail.Read` at the authentication stage. As such, s/he will be asked for consent when s/he requests an `access_token` for that scope. 
+
+See the documentation on [Permissions and Consent](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-permissions-and-consent) for a longer treatment of this subject
