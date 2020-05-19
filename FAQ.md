@@ -15,7 +15,8 @@
 1. [My application has multiple resources it needs to access to. How should I handle scopes for access tokens?](#my-application-has-multiple-resources-it-needs-to-access-to-how-should-i-handle-scopes-for-access-tokens)
 1. [How can my application recognize a user after sign-in? How do I correlate users between applications?](#how-can-my-application-recognize-a-user-after-sign-in-how-do-i-correlate-users-between-applications)
 1. [My B2C application has more than one user-flow/policy. How do I work with multiple policies in MSAL.js?](#my-b2c-application-has-more-than-one-user-flowpolicy-how-do-i-work-with-multiple-policies-in-msaljs)
-1. [I get this error "Access to fetch at [url] has been blocked by CORS policy"]()
+1. [I get this error "Access to fetch at [url] has been blocked by CORS policy"](#i-get-this-error-access-to-fetch-at-url-has-been-blocked-by-cors-policy)
+1. [How can I implement password reset user flow in my B2C application with MSAL.js?]()
 
 ***
 
@@ -348,3 +349,7 @@ Unfortunately, MSAL.js does not support multiple B2C policies _out-of-the-box_ a
 
 ## I get this error "Access to fetch at [url] has been blocked by CORS policy"
 This error occurs with MSAL.js v2.x and is due to improper configuration during **App Registration** on **Azure Portal**. In particular, you should not have both `Web` and `Single-page application` added as a platform under the **Authentication** blade in your App Registration.
+
+## How can I implement password reset user flow in my B2C application with MSAL.js?
+
+Please review our sample [here](https://github.com/Azure-Samples/active-directory-b2c-javascript-msal-singlepageapp) to see how to implement the **password reset** user flow.
