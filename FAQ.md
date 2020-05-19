@@ -16,7 +16,7 @@
 1. [How can my application recognize a user after sign-in? How do I correlate users between applications?](#how-can-my-application-recognize-a-user-after-sign-in-how-do-i-correlate-users-between-applications)
 1. [My B2C application has more than one user-flow/policy. How do I work with multiple policies in MSAL.js?](#my-b2c-application-has-more-than-one-user-flowpolicy-how-do-i-work-with-multiple-policies-in-msaljs)
 1. [I get this error "Access to fetch at [url] has been blocked by CORS policy"](#i-get-this-error-access-to-fetch-at-url-has-been-blocked-by-cors-policy)
-1. [How can I implement password reset user flow in my B2C application with MSAL.js?]()
+1. [How can I implement password reset user flow in my B2C application with MSAL.js?](#how-can-i-implement-password-reset-user-flow-in-my-b2c-application-with-msaljs)
 
 ***
 
@@ -341,6 +341,7 @@ There are two claims in `id_token` that might be useful in this regard: `oid`and
 
 > The principal about which the token asserts information, such as the user of an app. This value is immutable and cannot be reassigned or reused. The subject is a pairwise identifier - it is unique to a particular application ID. If a single user signs into two different apps using two different client IDs, those apps will receive two different values for the `sub` claim. This may or may not be wanted depending on your architecture and privacy requirements.
 
+You can review our sample [here](https://github.com/Azure-Samples/ms-identity-javascript-react-spa-dotnetcore-webapi-obo) to see the `oid` claim in action. 
 
 ## My B2C application has more than one user-flow/policy. How do I work with multiple policies in MSAL.js?
 
