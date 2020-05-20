@@ -17,7 +17,7 @@
 1. [My B2C application has more than one user-flow/policy. How do I work with multiple policies in MSAL.js?](#my-b2c-application-has-more-than-one-user-flowpolicy-how-do-i-work-with-multiple-policies-in-msaljs)
 1. [I get this error "Access to fetch at [url] has been blocked by CORS policy"](#i-get-this-error-access-to-fetch-at-url-has-been-blocked-by-cors-policy)
 1. [How can I implement password reset user flow in my B2C application with MSAL.js?](#how-can-i-implement-password-reset-user-flow-in-my-b2c-application-with-msaljs)
-1. [I'm using one of your samples on Internet Explorer and I get the error "SignIn() is not defined"](#im-using-one-of-your-samples-on-internet-explorer-and-it-get-the-error-signin-is-not-defined)
+1. [I'm using one of your samples on Internet Explorer and I get the error "SignIn() is not defined"](#im-using-one-of-your-samples-on-internet-explorer-and-i-get-the-error-signin-is-not-defined)
 1. [In the samples, I see scopes passed in `loginRequest` and `tokenRequest` objects. What is the difference between passing scopes during login vs. passing scopes during token acquisition?](#in-the-samples-i-see-scopes-passed-in-loginrequest-and-tokenrequest-objects-what-is-the-difference-between-passing-scopes-during-login-vs-passing-scopes-during-token-acquisition)
 1. [I'm seeing scopes `openid`, `profile`, `email`, `offline_access` in my tokens, even though I haven't requested them. What are they?](#im-seeing-scopes-openid-profile-email-offline_access-and-userread-in-my-tokens-even-though-i-havent-requested-them-what-are-they)
 
