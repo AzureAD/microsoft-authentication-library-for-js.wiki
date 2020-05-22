@@ -19,3 +19,5 @@ By default the ITP setting is enabled on Safari browser. You can disable this se
 
 You will need to handle the acquireTokenSilent failures with an interactive acquire token call which will prompt the user to sign in.
 To avoid repeated sign ins, an approach you can implement is to handle the acquireTokenSilent failure and provide the user an option to disable the ITP setting in Safari before proceeding with the interactive call. Once the setting is disabled, subsequent silent token renewals should succeed.
+
+Read more about how to solve this issue [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/reference-third-party-cookies-spas).
