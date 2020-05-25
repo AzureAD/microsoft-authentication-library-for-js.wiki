@@ -40,7 +40,7 @@
 ### Tenancy & Audience
 
 1. [What do I need to make my app multi-tenant?]()
-1. [How do I provide admin consent for an app that has no user-interaction capability, like a web API?]
+1. [How do I provide admin consent for an app that has no user-interaction capability, like a web API?]()
 1. [What are the differences between supported audiences and account types?]()
 
 ### Errors
