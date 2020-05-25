@@ -5,6 +5,7 @@
 
 1. [What browsers are supported by MSAL.js?](#what-browsers-are-supported-by-msaljs)
 1. [I am moving from ADAL.js to MSAL.js. What should I know?](#i-am-moving-from-adaljs-to-msaljs-what-should-i-know)
+1. [I am moving from MSAL.js 1.x to MSAL.js to 2.x. What should I know?]()
 
 ### Authentication
 
@@ -17,7 +18,8 @@
 
 ### Configuration
 1. [How do I pass custom state parameter value in MSAL.js authentication request? For example: When you want to pass the page the user is on or custom info to your `redirect_uri`](#how-do-i-pass-custom-state-parameter-value-in-msaljs-authentication-request-for-example-when-you-want-to-pass-the-page-the-user-is-on-or-custom-info-to-your-redirect_uri)
-1. [What is the difference between `sessionStorage` and `localStorage`?]()
+1. [What is the difference between `sessionStorage` and `localStorage`?](#what-is-the-difference-between-sessionstorage-and-localstorage)
+1. [What are the possible configuration options?]()
 
 ### Tokens
 
@@ -433,3 +435,9 @@ The scope `User.Read`, on the other hand, is an MS Graph API scope. It is also a
 ## What is the difference between `sessionStorage` and `localStorage`?
 
 We offer two methods of storage for Msal, `localStorage` and `sessionStorage`.  Our recommendation is to use `sessionStorage` because it is more secure in storing tokens that are acquired by your users, but `localStorage` will give you Single Sign On accross tabs and user sessions.  We encourage you to explore the options and make the best decision for your application.
+
+## What are the possible configuration options?
+For MSAL.js 2.x, please review [this document](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-browser/docs/configuration.md).
+
+## I am moving from MSAL.js 1.x to MSAL.js to 2.x. What should I know?
+Please refer to our migration guide [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-browser/docs/v1-migration.md).
