@@ -6,6 +6,7 @@
 1. [What browsers are supported by MSAL.js?](#what-browsers-are-supported-by-msaljs)
 1. [I am moving from ADAL.js to MSAL.js. What should I know?](#i-am-moving-from-adaljs-to-msaljs-what-should-i-know)
 1. [I am moving from MSAL.js 1.x to MSAL.js to 2.x. What should I know?](i-am-moving-from-msaljs-1x-to-msaljs-to-2x-what-should-i-know)
+1. [I am moving from MSAL-Angular 0.x to MSAL-Angular 1.x. What should I know?]()
 
 ### Authentication
 
@@ -445,3 +446,6 @@ Please refer to our migration guide [here](https://github.com/AzureAD/microsoft-
 
 ## How do I acquire an access token? How do I use it?
 Please refer to token guide [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-browser/docs/acquire-token.md). 
+
+## I am moving from MSAL-Angular 0.x to MSAL-Angular 1.x. What should I know?
+Please refer to our migration guide [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-angular/docs/0.x-1.x-upgrade-guide.md).
