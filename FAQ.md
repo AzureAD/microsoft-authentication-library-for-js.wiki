@@ -5,7 +5,7 @@
 
 1. [What browsers are supported by MSAL.js?](#what-browsers-are-supported-by-msaljs)
 1. [I am moving from ADAL.js to MSAL.js. What should I know?](#i-am-moving-from-adaljs-to-msaljs-what-should-i-know)
-1. [I am moving from MSAL.js 1.x to MSAL.js to 2.x. What should I know?]()
+1. [I am moving from MSAL.js 1.x to MSAL.js to 2.x. What should I know?](i-am-moving-from-msaljs-1x-to-msaljs-to-2x-what-should-i-know)
 
 ### Authentication
 
@@ -19,7 +19,7 @@
 ### Configuration
 1. [How do I pass custom state parameter value in MSAL.js authentication request? For example: When you want to pass the page the user is on or custom info to your `redirect_uri`](#how-do-i-pass-custom-state-parameter-value-in-msaljs-authentication-request-for-example-when-you-want-to-pass-the-page-the-user-is-on-or-custom-info-to-your-redirect_uri)
 1. [What is the difference between `sessionStorage` and `localStorage`?](#what-is-the-difference-between-sessionstorage-and-localstorage)
-1. [What are the possible configuration options?]()
+1. [What are the possible configuration options?](#what-are-the-possible-configuration-options)
 
 ### Tokens
 
