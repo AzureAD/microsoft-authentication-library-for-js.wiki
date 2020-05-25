@@ -11,6 +11,7 @@
 ### Authentication
 
 1. [I don't understand the redirect flow. How does the handleRedirectCallback function works?](i-dont-understand-the-redirect-flow-how-does-the-handleredirectcallback-function-works)
+1. [How can I support authentication with personal Microsoft accounts only?]()
 
 ### Single Sign-On
 
@@ -21,6 +22,7 @@
 1. [How do I pass custom state parameter value in MSAL.js authentication request? For example: When you want to pass the page the user is on or custom info to your `redirect_uri`](#how-do-i-pass-custom-state-parameter-value-in-msaljs-authentication-request-for-example-when-you-want-to-pass-the-page-the-user-is-on-or-custom-info-to-your-redirect_uri)
 1. [What is the difference between `sessionStorage` and `localStorage`?](#what-is-the-difference-between-sessionstorage-and-localstorage)
 1. [What are the possible configuration options?](#what-are-the-possible-configuration-options)
+1. [Where is the `authority` string on Azure AD Portal?]()
 
 ### Tokens
 
@@ -36,6 +38,10 @@
 1. [My application has multiple resources it needs to access to. How should I handle scopes for access tokens?](#my-application-has-multiple-resources-it-needs-to-access-to-how-should-i-handle-scopes-for-access-tokens)
 
 ### Tenancy & Audience
+
+1. [What do I need to make my app multi-tenant?]()
+1. [How do I provide admin consent for an app that has no user-interaction capability, like a web API?]
+1. [What are the differences between supported audiences and account types?]()
 
 ### Errors
 
@@ -449,3 +455,13 @@ Please refer to token guide [here](https://github.com/AzureAD/microsoft-authenti
 
 ## I am moving from MSAL-Angular 0.x to MSAL-Angular 1.x. What should I know?
 Please refer to our migration guide [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-angular/docs/0.x-1.x-upgrade-guide.md).
+
+## What do I need to make my app multi-tenant?
+
+## How do I provide admin consent for an app that has no user-interaction capability, like a web API?
+
+## How can I support authentication with personal Microsoft accounts only?
+
+## Where is the `authority` string on Azure AD Portal?
+
+## What are the differences between supported audiences and account types?
