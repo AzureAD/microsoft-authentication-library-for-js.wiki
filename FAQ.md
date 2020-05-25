@@ -1,10 +1,24 @@
 # Table of Contents
 
 ***
+### Compatibility
 
 1. [What browsers are supported by MSAL.js?](#what-browsers-are-supported-by-msaljs)
 1. [I am moving from ADAL.js to MSAL.js. What should I know?](#i-am-moving-from-adaljs-to-msaljs-what-should-i-know)
+
+### Authentication
+### Single Sign-On
+
+1. [How to get single sign-on in my application with MSAL.js?](#how-to-get-single-sign-on-in-my-application-with-msaljs)
+### Configuration
+### Tokens
+
 1. [How do I renew tokens with MSAL.js?](#how-do-i-renew-tokens-with-msaljs)
+
+### Scopes & Resources
+### Tenancy & Audience
+### B2C 
+
 1. [How to get single sign-on in my application with MSAL.js?](#how-to-get-single-sign-on-in-my-application-with-msaljs)
 1. [How to avoid page reloads when acquiring and renewing tokens silently?](#how-to-avoid-page-reloads-when-acquiring-and-renewing-tokens-silently)
 1. [I get this error "Refused to display ... in a frame because it set 'X-Frame-Options' to 'DENY'"](#i-get-this-error-refused-to-display--in-a-frame-because-it-set-x-frame-options-to-deny)
