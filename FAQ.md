@@ -23,6 +23,7 @@
 
 ### Tokens
 
+1. [How do I acquire an access token? How do I use it?](##how-do-i-acquire-an-access-token-how-do-i-use-it)
 1. [How do I renew tokens with MSAL.js?](#how-do-i-renew-tokens-with-msaljs)
 1. [How to avoid page reloads when acquiring and renewing tokens silently?](#how-to-avoid-page-reloads-when-acquiring-and-renewing-tokens-silently)
 1. [How do I prevent MSAL from going into infinite loop when renewing token and creates nested iframes?](#how-do-i-prevent-msal-from-going-into-infinite-loop-when-renewing-token-and-creates-nested-iframes)
@@ -441,3 +442,6 @@ For MSAL.js 2.x, please review [this document](https://github.com/AzureAD/micros
 
 ## I am moving from MSAL.js 1.x to MSAL.js to 2.x. What should I know?
 Please refer to our migration guide [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-browser/docs/v1-migration.md).
+
+## How do I acquire an access token? How do I use it?
+Please refer to token guide [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-browser/docs/acquire-token.md). 
