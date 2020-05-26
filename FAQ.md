@@ -10,7 +10,7 @@
 
 ### Authentication
 
-1. [I don't understand the redirect flow. How does the handleRedirectCallback function works?](i-dont-understand-the-redirect-flow-how-does-the-handleredirectcallback-function-works)
+1. [I don't understand the redirect flow. How does the `handleRedirectCallback` function works?](i-dont-understand-the-redirect-flow-how-does-the-handleredirectcallback-function-works)
 1. [How can I support authentication with personal Microsoft accounts only?]()
 
 ### Single Sign-On
