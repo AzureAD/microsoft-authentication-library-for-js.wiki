@@ -34,6 +34,7 @@
 1. [How do I prevent MSAL from going into infinite loop when renewing token and creates nested iframes?](#how-do-i-prevent-msal-from-going-into-infinite-loop-when-renewing-token-and-creates-nested-iframes)
 1. [In the samples, I see scopes passed in `loginRequest` and `tokenRequest` objects. What is the difference between passing scopes during login vs. passing scopes during token acquisition?](#in-the-samples-i-see-scopes-passed-in-loginrequest-and-tokenrequest-objects-what-is-the-difference-between-passing-scopes-during-login-vs-passing-scopes-during-token-acquisition)
 1. [I'm seeing scopes `openid`, `profile`, `email`, `offline_access` in my tokens, even though I haven't requested them. What are they?](#im-seeing-scopes-openid-profile-email-offline_access-and-userread-in-my-tokens-even-though-i-havent-requested-them-what-are-they)
+1. [How can I get a token of type v1.0/v2.0?]()
 
 ### Scopes & Resources
 
@@ -470,3 +471,5 @@ Please refer to our migration guide [here](https://github.com/AzureAD/microsoft-
 
 ## How can I acquire tokens faster?
 Please refer to our performance guide [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-core/docs/performance.md)
+
+## How can I get a token of type v1.0/v2.0?
