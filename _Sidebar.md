@@ -19,7 +19,7 @@
 
 ### FAQ & Common Issues
 
-- [FAQ](FAQ)
+- [FAQs](FAQs)
 - [Scopes when acquiring tokens for APIs](api-scopes)
 - [Token renewal pattern](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q3-how-to-renew-tokens-with-msaljs)
 - [Microsoft Edge & IE issues](Known-issues-on-IE-and-Edge-Browser)
