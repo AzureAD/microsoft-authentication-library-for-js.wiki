@@ -35,6 +35,7 @@
 1. [In the samples, I see scopes passed in `loginRequest` and `tokenRequest` objects. What is the difference between passing scopes during login vs. passing scopes during token acquisition?](#in-the-samples-i-see-scopes-passed-in-loginrequest-and-tokenrequest-objects-what-is-the-difference-between-passing-scopes-during-login-vs-passing-scopes-during-token-acquisition)
 1. [I'm seeing scopes `openid`, `profile`, `email`, `offline_access` in my tokens, even though I haven't requested them. What are they?](#im-seeing-scopes-openid-profile-email-offline_access-and-userread-in-my-tokens-even-though-i-havent-requested-them-what-are-they)
 1. [How can I get a token of type v1.0/v2.0?]()
+1. [How long do tokens lasts? How long are they valid for?]()
 
 ### Scopes & Resources
 
@@ -473,3 +474,8 @@ Please refer to our migration guide [here](https://github.com/AzureAD/microsoft-
 Please refer to our performance guide [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-core/docs/performance.md)
 
 ## How can I get a token of type v1.0/v2.0?
+
+
+## How long do tokens lasts? How long are they valid for?
+
+Token lifetimes are 1 hour and the session lifetime is 24 hours. This means that if no requests have been made in 24 hours, you will need to login again before requesting a new token. Refreshing the page will not trigger this on it's own, you will likely receive an I`nteractionRequiredError` the next time you try to call an `acquireToken` method and need to call `loginRedirect` or `loginPopup`.
