@@ -44,4 +44,4 @@
 
 ### Other resources
 
-- [Azure AD Developer guide](https://aka.ms/aaddevv2)
+- [Microsoft Identity Platform](https://aka.ms/aaddevv2)
