@@ -14,6 +14,7 @@ Sample | Features | Level | Description
 [b2c-javascript-angular-spa](https://github.com/Azure-Samples/active-directory-javascript-singlepageapp-angular)| msal-angular | Basic | B2C Angular single-page application calling a web API protected by Azure AD B2C.
 [javascript-angular-spa-aspnetcore-webapi](https://github.com/Azure-Samples/ms-identity-javascript-angular-spa-aspnetcore-webapi)| msal-angular | Intermediate | Angular single-page application which authenticates users with Azure AD and calls a protected ASP.NET Core web API.
 [javascript-react-spa-dotnetcore-webapi-obo](https://github.com/Azure-Samples/ms-identity-javascript-react-spa-dotnetcore-webapi-obo)| msal-core | Intermediate | React single-page application which authorizes an ASP.NET Core web API to call MS Graph API on its behalf.
+[ms-identity-javascript-angular-spa-dotnetcore-webapi-roles-groups](https://github.com/Azure-Samples/ms-identity-javascript-angular-spa-dotnetcore-webapi-roles-groups)| msal-angular | Advanced | Angular Single-Page Application (SPA) calling .NET Core Web API using App Roles and Security Groups for Implementing Role-Based Access Control (RBAC).
 [ms-identity-javascript-angular-spa-aspnet-webapi-multitenant](https://github.com/Azure-Samples/ms-identity-javascript-angular-spa-aspnet-webapi-multitenant)| msal-angular | Advanced | Multi-tenancy tutorial demonstrating how to expose your app to users from other tenants, provide consent as admin and deploy it on Azure App Services.
 
 ## Other Featured Samples
