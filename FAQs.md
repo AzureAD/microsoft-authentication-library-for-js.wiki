@@ -389,6 +389,7 @@ Unfortunately, MSAL.js does not support multiple B2C policies _out-of-the-box_ a
 
 
 ## I get this error "Access to fetch at [url] has been blocked by CORS policy"
+
 This error occurs with MSAL.js v2.x and is due to improper configuration during **App Registration** on **Azure Portal**. In particular, you should not have both `Web` and `Single-page application` added as a platform under the **Authentication** blade in your App Registration.
 
 ## How can I implement password reset user flow in my B2C application with MSAL.js?
@@ -409,7 +410,6 @@ Our samples use [ES6](http://www.ecma-international.org/ecma-262/6.0/) conventio
 ```
 
 For **arrow functions** and **template literals**, you need to transpile them to old JavaScript. You can use [this tool](https://babeljs.io/repl) to help with the process.
-
 
 ## In the samples, I see scopes passed in `loginRequest` and `tokenRequest` objects. What is the difference between passing scopes during login vs. passing scopes during token acquisition?
 
@@ -437,7 +437,6 @@ In the above code snippet, the user will consent to `User.Read` scope once s/he 
 
 See the documentation on [Permissions and Consent](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-permissions-and-consent) for a longer treatment of this subject
 
-
 ## I'm seeing scopes `openid`, `profile`, `email`, `offline_access` and `User.Read` in my tokens, even though I haven't requested them. What are they?
 
 The first four (`openid`, `profile`, `email` and `offline_access`) are called **default scopes**. They are added to Azure AD as part of Azure AD - OAuth 2.0/OpenID Connect compliance. They are **not** part of any particular API. You can read more about them [here](https://openid.net/specs/openid-connect-core-1_0.html). 
@@ -449,12 +448,15 @@ The scope `User.Read`, on the other hand, is an MS Graph API scope. It is also a
 We offer two methods of storage for Msal, `localStorage` and `sessionStorage`.  Our recommendation is to use `sessionStorage` because it is more secure in storing tokens that are acquired by your users, but `localStorage` will give you Single Sign On accross tabs and user sessions.  We encourage you to explore the options and make the best decision for your application.
 
 ## What are the possible configuration options?
+
 For MSAL.js 2.x, please review [this document](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-browser/docs/configuration.md).
 
 ## I am moving from MSAL.js 1.x to MSAL.js to 2.x. What should I know?
+
 Please refer to our migration guide [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-browser/docs/v1-migration.md).
 
 ## How do I acquire an access token? How do I use it?
+
 Please refer to token guide [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-browser/docs/acquire-token.md). 
 
 ## I am moving from MSAL-Angular 0.x to MSAL-Angular 1.x. What should I know?
@@ -462,15 +464,34 @@ Please refer to our migration guide [here](https://github.com/AzureAD/microsoft-
 
 ## What do I need to make my app multi-tenant?
 
+Please see the [MSAL.js Multi-tenant Application sample](https://github.com/Azure-Samples/ms-identity-javascript-angular-spa-aspnet-webapi-multitenant).
+
 ## How do I provide admin consent for an app that has no user-interaction capability, like a web API?
+
+The solution for this is to allow the user (in this case, an admin-user) to consent to web API at the same time they consent to the front-end application i.e. give a _combined consent_. `/.default` scope can be used to this effect, allowing you to consent to many different scopes at one step. 
+
+> **The .default scope**: This is a built-in scope for every application that refers to the static list of permissions configured on the application registration. Basically, it bundles all the permissions in one scope. The `/.default` scope can be used in any OAuth 2.0 flow, but is necessary when using the v2.0 `/adminconsent` endpoint to request application permissions.
+
+But how could the web API know that the consent comes from a recognized front-end application, as opposed to some foreign application? The answer is to use the `KnownClientApplications` feature.
+
+> **KnownClientApplications**: an attribute in application manifest. It is used for bundling consent if you have a solution that contains two (or more) parts: a client app and a custom web API. If you enter the appID (clientID) of the client app into this array, the user will only have to consent only once to the client app. Azure AD will know that consenting to the client means implicitly consenting to the web API. It will automatically provision service principals for both the client and web API at the same time. Both the client and the web API app must be registered in the same tenant.
+
+To use it, find the KnownClientApplications in application manifest, and add the Application (client) ID of the TodoListSPA application KnownClient witApplications: `["your-client-id-for-TodoListSPA"]`. Once you do that, your web API will be able to correctly identify your front-end and the combined consent will be successfully carried out.
 
 ## How can I support authentication with personal Microsoft accounts only?
 
-## Where is the `authority` string on Azure AD Portal?
+Simply set your `authority` in your MSAL app configuration to **consumers** tenant e.g. https://login.microsoftonline.com/consumers.
+
+## Where is the `authority` domain string on Azure AD Portal?
+
+The `authority` string that you need to supplant to MSAL app configuration is not explicitly listed among the **Endpoint** links on `Azure Portal/AzureAD/App Registration/Overview` page. It is simply the domain part of a `/token` or `/authorize` endpoint, followed by the tenant name or ID e.g. `https://login.microsoftonline.com/common`.
 
 ## What are the differences between supported audiences and account types?
 
+Please see the documentation on [Tenancy in Azure Active Directory](https://docs.microsoft.com/azure/active-directory/develop/single-and-multi-tenant-apps#who-can-sign-in-to-your-app)
+
 ## How can I acquire tokens faster?
+
 Please refer to our performance guide [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-core/docs/performance.md)
 
 ## How can I get a token of type v1.0/v2.0?
