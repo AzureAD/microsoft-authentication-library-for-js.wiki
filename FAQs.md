@@ -470,11 +470,11 @@ The solution for this is to allow the user (in this case, an admin-user) to cons
 
 > **The .default scope**: This is a built-in scope for every application that refers to the static list of permissions configured on the application registration. Basically, it bundles all the permissions in one scope. The `/.default` scope can be used in any OAuth 2.0 flow, but is necessary when using the v2.0 `/adminconsent` endpoint to request application permissions.
 
-But how could the web API know that the consent comes from a recognized front-end application, as opposed to some foreign application? The answer is to use the `KnownClientApplications` feature.
+The remaining problem is to configure the web API know that the consent comes from a recognized front-end application, as opposed to some foreign application? For this, you can use the `KnownClientApplications` feature.
 
 > **KnownClientApplications**: an attribute in application manifest. It is used for bundling consent if you have a solution that contains two (or more) parts: a client app and a custom web API. If you enter the appID (clientID) of the client app into this array, the user will only have to consent only once to the client app. Azure AD will know that consenting to the client means implicitly consenting to the web API. It will automatically provision service principals for both the client and web API at the same time. Both the client and the web API app must be registered in the same tenant.
 
-To use it, find the KnownClientApplications in application manifest, and add the Application (client) ID of the TodoListSPA application KnownClient witApplications: `["your-client-id-for-TodoListSPA"]`. Once you do that, your web API will be able to correctly identify your front-end and the combined consent will be successfully carried out.
+To use it, find the KnownClientApplications in your application manifest (on Azure Portal/App Registration), and add the Application (client) ID of the client application `KnownClientApplications: ["your-client-id-for-client-application"]`. Once you do that, your web API will be able to correctly identify your front-end and the combined consent will be successfully carried out.
 
 ## How can I support authentication with personal Microsoft accounts only?
 
