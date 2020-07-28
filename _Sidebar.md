@@ -19,7 +19,8 @@
 
 ### FAQ & Common Issues
 
-- [FAQs](FAQs)
+- [FAQs msal-browser](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-browser/FAQ.md)
+- [FAQs msal@1.x](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-core/docs/FAQ.md)
 - [Scopes when acquiring tokens for APIs](api-scopes)
 - [Token renewal pattern](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q3-how-to-renew-tokens-with-msaljs)
 - [Microsoft Edge & IE issues](Known-issues-on-IE-and-Edge-Browser)
