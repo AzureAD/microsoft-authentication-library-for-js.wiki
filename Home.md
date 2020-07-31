@@ -40,6 +40,7 @@ TBD | Not Started | MSAL React Preview | Preview version of a client side librar
 
 Date | Release | Announcement | Main features
 ------| ------- | ---------| ---------
+July 6th, 2020 | MSAL Node 1.0.0-alpha.0 | [Readme](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-node) | The current alpha version supports the **auth code grant (w/ pkce)**, **device code grant**, **refresh token grant** and **silent flow**.
 May 03, 2020 | MSAL Angular 1.0.0 | [Readme](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angular) | Production ready version is now GA supporting Angular versions 6, 7, 8 and 9.
 April 28, 2020 | MSAL.js 1.3.0 | [Release notes](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases/tag/v1.3.0) | `ssoSilent` API added, registering a `handleRedirectCallback` function is now optional.
 January 14, 2020 | MSAL.js 1.2.1 | [Release notes](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases/tag/v1.2.1) | `allow-forms` added for sandboxed iframes, removing isAngular for redirect use cases.
