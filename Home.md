@@ -26,9 +26,9 @@ To sign-in users and acquire access tokens:
 Timeline | Status | Release | Main features
 | ------- | ------- | ------- | ---------
 Dec 2019 | Complete | MSAL.js 1.2.X| (Production release) Authentication support for nested iframes, conditional access and sovereign clouds(specific to first party customers only). Checkout the latest [MSAL.js 1.2.1](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases/tag/v1.2.1).
-Apr 2020 | In Progress (Beta Released) |  MSAL.js 2.0.0 | Supporting [Authorization Code Flow with PKCE](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-auth-code-flow) for Single Page Applications.
 Apr 2020 | In Progress | MSAL.js 1.3.X| ssoSilent API / Integration / Unit testing improvements. Checkout the latest [MSAL.js 1.3.0](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases/tag/v1.3.0).
 May 2020 | Complete | MSAL Angular 1.0.0| Bringing MSAL-Angular up to date with msal-core 1.0.0 and ready to GA. Improvements and feature enhancements for MSAL Angular wrapper based on preview feedback. Please refer to list of [known issues and requests](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues?q=is%3Aopen+is%3Aissue+label%3Aangular). 
+July 2020 | Complete |  MSAL.js 2.0.0 | Supporting [Authorization Code Flow with PKCE](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-auth-code-flow) for Single Page Applications.
 TBD | In Progress | MSAL.js B2C Enhancements |  Enhancements to usage of MSAL.js with Azure AD B2C. Please refer to list of [known issues and requests](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues?q=is%3Aopen+is%3Aissue+label%3AB2C).
 TBD | In Progress | MSAL Node.js Preview | Preview version of a server side authentication library for node.js.  Support of Oauth2 auth-code and device-code flow.
 TBD | Not Started | MSAL React Preview | Preview version of a client side library for adding authentication to React applications.
