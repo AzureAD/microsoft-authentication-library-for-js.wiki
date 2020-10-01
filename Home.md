@@ -36,4 +36,4 @@ TBD | Not Started | MSAL React Preview | Preview version of a client side librar
 
 ## Releases
 
-*See [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases)
+* See [here](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases)
