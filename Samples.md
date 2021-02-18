@@ -7,7 +7,6 @@ Samples here provide a more friendly introduction for setup and running, as well
 
 Sample | Features | Level | Description 
 | ------- | ------- | ----- | -------
-
 [ms-identity-node](https://github.com/Azure-Samples/ms-identity-node) | msal-node| Basic | Node.js & Express web application authenticating users against Azure AD.
 [javascript-nodejs-desktop](https://github.com/Azure-Samples/ms-identity-javascript-nodejs-desktop) | msal-node| Basic | Electron desktop application authenticating users against Azure AD and calling Microsoft Graph.
 [javascript-nodejs-console](https://github.com/Azure-Samples/ms-identity-javascript-nodejs-console) | msal-node| Basic | Node.js console daemon application using client-credentials flow to call Microsoft Graph.
