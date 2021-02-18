@@ -7,12 +7,18 @@ Samples here provide a more friendly introduction for setup and running, as well
 
 Sample | Features | Level | Description 
 | ------- | ------- | ----- | -------
+
+[ms-identity-node](https://github.com/Azure-Samples/ms-identity-node) | msal-node| Basic | Node.js & Express web application authenticating users against Azure AD.
+[javascript-nodejs-desktop](https://github.com/Azure-Samples/ms-identity-javascript-nodejs-desktop) | msal-node| Basic | Electron desktop application authenticating users against Azure AD and calling Microsoft Graph.
+[javascript-nodejs-console](https://github.com/Azure-Samples/ms-identity-javascript-nodejs-console) | msal-node| Basic | Node.js console daemon application using client-credentials flow to call Microsoft Graph.
 [javascript-graphapi-v2](https://github.com/Azure-Samples/active-directory-javascript-graphapi-v2) | msal-core | Basic | VanillaJS single-page application calling the Microsoft Graph using msal.js (Azure AD V2 endpoint).
 [javascript-v2](https://github.com/Azure-Samples/ms-identity-javascript-v2) | msal-browser | Basic | VanillaJS single-page application using MSAL.js v2.x and OAuth 2.0 Authorization Code Flow with PKCE on Microsoft identity platform.
 [b2c-javascript-msal-singlepageapp](https://github.com/Azure-Samples/active-directory-b2c-javascript-msal-singlepageapp)| msal-core | Basic | B2C single-page application calling a web API protected by Azure AD B2C.
 [b2c-javascript-spa](https://github.com/Azure-Samples/active-directory-b2c-javascript-spa)| msal-browser | Basic | B2C single-page application calling a web API using the OAuth 2.0 Authorization Code Flow with PKCE.
 [javascript-singlepageapp-angular](https://github.com/Azure-Samples/active-directory-javascript-singlepageapp-angular)| msal-angular | Basic | Angular single-page application demonstrating how to login, logout, protect a route, and acquire an access token for a protected resource such as Microsoft Graph.
+[javascript-angular-spa](https://github.com/Azure-Samples/ms-identity-javascript-angular-spa)| msal-angular-v2 | Basic | Angular single-page application demonstrating how to login, logout, protect a route, and acquire an access token for a protected resource such as Microsoft Graph.
 [b2c-javascript-angular-spa](https://github.com/Azure-Samples/active-directory-javascript-singlepageapp-angular)| msal-angular | Basic | B2C Angular single-page application calling a web API protected by Azure AD B2C.
+[javascript-react-spa](https://github.com/Azure-Samples/ms-identity-javascript-react-spa)| msal-react | Basic | React single-page application demonstrating how to login, logout, protect a route, and acquire an access token for a protected resource such as Microsoft Graph.
 [javascript-angular-spa-aspnetcore-webapi](https://github.com/Azure-Samples/ms-identity-javascript-angular-spa-aspnetcore-webapi)| msal-angular | Intermediate | Angular single-page application which authenticates users with Azure AD and calls a protected ASP.NET Core web API.
 [javascript-react-spa-dotnetcore-webapi-obo](https://github.com/Azure-Samples/ms-identity-javascript-react-spa-dotnetcore-webapi-obo)| msal-core | Intermediate | React single-page application which authorizes an ASP.NET Core web API to call MS Graph API on its behalf.
 [ms-identity-javascript-angular-spa-dotnetcore-webapi-roles-groups](https://github.com/Azure-Samples/ms-identity-javascript-angular-spa-dotnetcore-webapi-roles-groups)| msal-angular | Advanced | Angular Single-Page Application (SPA) calling .NET Core Web API using App Roles and Security Groups for Implementing Role-Based Access Control (RBAC).
