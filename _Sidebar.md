@@ -32,12 +32,6 @@
 - [Bugs and feature requests](https://github.com/AzureAD/microsoft-authentication-library-for-js/issues)
 - [Help with development questions](https://docs.microsoft.com/en-us/azure/active-directory/develop/developer-support-help-options)
 
-
-### Contribute
-
-- [Build & Run Tests](Build-and-run-tests)
-- [Contribution guidelines](Contribution-guidelines)
-
 ### News
 - [Token configuration in Azure AD app registrations](https://developer.microsoft.com/en-us/identity/blogs/token-configuration-in-azure-ad-app-registrations-now-generally-available/)
 - [Impact on Authentication from SameSite changes in Chrome](https://developer.microsoft.com/en-us/identity/blogs/impact-on-authentication-from-samesite-changes-in-chrome/)
