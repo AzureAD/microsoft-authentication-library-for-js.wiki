@@ -18,6 +18,7 @@ Sample | Features | Level | Description
 [ms-identity-javascript-tutorial](https://github.com/Azure-Samples/ms-identity-javascript-tutorial)| msal-browser | Comprehensive | A chapterwise tutorial that will take you through the fundamentals of authentication with Microsoft identity platform in Vanilla JavaScript.
 [ms-identity-javascript-angular-tutorial](https://github.com/Azure-Samples/ms-identity-javascript-angular-tutorial)| msal-angular | Comprehensive | A chapterwise tutorial that will take you through the fundamentals of authentication with Microsoft identity platform in Angular.
 [ms-identity-javascript-react-tutorial](https://github.com/Azure-Samples/ms-identity-javascript-react-tutorial)| msal-react | Comprehensive | A chapterwise tutorial that will take you through the fundamentals of authentication with Microsoft identity platform in React.
+[ms-identity-javascript-nodejs-tutorial](https://github.com/Azure-Samples/ms-identity-javascript-nodejs-tutorial)| msal-node | Comprehensive | A chapterwise tutorial that will take you through the fundamentals of authentication with Microsoft identity platform in Node.
 
 ## Other Featured Samples
 For a full list MSAL code samples targeting JavaScript, .NET, Java, Python, Node, iOS, Android and other platforms, please refer to [Microsoft identity platform code samples](https://docs.microsoft.com/en-us/azure/active-directory/develop/sample-v2-code).
