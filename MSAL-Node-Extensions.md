@@ -67,7 +67,7 @@ PersistenceCreator
 All the arguments for the persistence configuration are explained below:
 | Field Name | Description | Required For |
 | ---------- | ----------- | ------------ |
-| cachePath  | This is the path to the lock file the library uses to synchronize the reads and the writes | Windows, Mac, Linux |
+| cachePath  | This is the path to the lock file the library uses to synchronize the reads and the writes | Windows, Mac and Linux |
 | dataProtectionScope | Specifies the scope of the data protection on Windows either the current user or the local machine. | Windows |
 | serviceName | This specifies the service name to be used on Mac and/or Linux | Mac and Linux |
 | accountName | This specifies the account name to be used on Mac and/or Linux | Mac and Linux |
