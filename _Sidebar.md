@@ -1,6 +1,5 @@
 ### Getting started
 - [Home](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki)
-- [MSAL.js Basics](MSAL-Basics)
 - [Using MSAL.js with B2C](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-b2c-overview)
 - [MSAL.js Samples](Samples)
 - [MSAL.js API reference](https://azuread.github.io/microsoft-authentication-library-for-js/ref/)
@@ -20,8 +19,6 @@
 
 - [FAQs msal-browser](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-browser/FAQ.md)
 - [FAQs msal@1.x](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-core/docs/FAQ.md)
-- [Scopes when acquiring tokens for APIs](api-scopes)
-- [Token renewal pattern](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q3-how-to-renew-tokens-with-msaljs)
 - [Safari issues](Known-issue-on-Safari)
 - [Azure AD Error Codes](https://docs.microsoft.com/azure/active-directory/develop/reference-aadsts-error-codes)
 
