@@ -4,7 +4,6 @@
 - [Using MSAL.js with B2C](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-b2c-overview)
 - [MSAL.js Samples](Samples)
 - [MSAL.js API reference](https://azuread.github.io/microsoft-authentication-library-for-js/ref/)
-- [MSAL.js CDN URL and SRI hashes](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-JS-CDN-URL-and-SRI-Hash)
 
 ### Advanced topics
 
