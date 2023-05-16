@@ -24,7 +24,6 @@
 - [FAQs msal@1.x](https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-core/docs/FAQ.md)
 - [Scopes when acquiring tokens for APIs](api-scopes)
 - [Token renewal pattern](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/FAQs#q3-how-to-renew-tokens-with-msaljs)
-- [Microsoft Edge & IE issues](Known-issues-on-IE-and-Edge-Browser)
 - [Safari issues](Known-issue-on-Safari)
 - [Azure AD Error Codes](https://docs.microsoft.com/azure/active-directory/develop/reference-aadsts-error-codes)
 
@@ -36,7 +35,6 @@
 ### News
 - [Token configuration in Azure AD app registrations](https://developer.microsoft.com/en-us/identity/blogs/token-configuration-in-azure-ad-app-registrations-now-generally-available/)
 - [Impact on Authentication from SameSite changes in Chrome](https://developer.microsoft.com/en-us/identity/blogs/impact-on-authentication-from-samesite-changes-in-chrome/)
-- [Implicit grant with Microsoft Identity](https://developer.microsoft.com/en-us/identity/blogs/our-thoughts-on-implicit-grant-with-microsoft-identity/)
 
 ### Other resources
 
