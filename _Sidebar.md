@@ -16,7 +16,6 @@
 - [Scopes, Permissions and Consent](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-permissions-and-consent)
 - [Handle conditional access](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-handling-exceptions?tabs=javascript#javascript-1)
 - [Using MSAL.js in National clouds](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-national-cloud?tabs=javascript)
-- [MSAL Node Extensions](https://github.com/AzureAD/microsoft-authentication-library-for-js/wiki/MSAL-Node-Extensions)
 
 ### FAQ & Common Issues
 
