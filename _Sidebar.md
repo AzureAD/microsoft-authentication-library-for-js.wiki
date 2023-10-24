@@ -6,7 +6,7 @@
 
 ### Advanced topics
 
-- [Logging](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-logging?tabs=javascript)
+- [Logging](https://learn.microsoft.com/en-us/entra/identity-platform/msal-logging-js)
 - [Error handling](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-handling-exceptions?tabs=javascript)
 - [Single Sign-on (SSO)](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-js-sso)
 - [Prompt Behavior](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-js-prompt-behavior)
